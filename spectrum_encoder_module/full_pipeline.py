@@ -1,5 +1,6 @@
 """Stream per-spectrum CASMI evaluation with resumable CUDA inference."""
 
+import argparse
 from collections import Counter, deque
 from concurrent.futures import ProcessPoolExecutor
 from contextlib import closing, nullcontext
@@ -21,6 +22,9 @@ from SMILES_decoder_module.generate import (
     MODEL_DIR, MSGPTDecoder, normalize_sample, rank_candidates, resolve_device, supports_formula,
 )
 
+from .casmi_scoring import (
+    RANK_LIMIT, RDKIT_VERSION, connectivity_key, normalize_competition_sample, score_reading, summarize_readings,
+)
 from .data import FORMULA_COLUMN, LABEL_COLUMNS, PEAK_COLUMNS
 from .evaluate import score_candidates
 from .metrics import fingerprint_metrics
@@ -93,7 +97,8 @@ class CandidateCache:
         return [pools[key] for key in keys]
 
 
-def _encode_batch(rows, encoder, reference_fingerprint, threshold, formula_supported):
+def _encode_batch(rows, encoder, reference_fingerprint, threshold, formula_supported, *,
+                  competition=False, allow_negative=False):
     from .mist_encoder import spectrum_to_mist
 
     results, features, accepted = [], [], []
@@ -101,12 +106,19 @@ def _encode_batch(rows, encoder, reference_fingerprint, threshold, formula_suppo
         key, smiles = (row[name] for name in LABEL_COLUMNS)
         formula = row[FORMULA_COLUMN]
         result = {"inchikey14": key, "provided_formula": formula}
+        if competition:
+            key = connectivity_key(smiles)
+            result.update(
+                competition_key=key, reference_smiles=smiles, adduct=row["adduct"],
+                instrument_type=row["instrument_type"],
+            )
         results.append(result)
         target = reference_fingerprint(smiles) if key and smiles else None
         if target is None:
-            result["status"] = "invalid_reference" if key and smiles else "missing_reference"
+            has_reference = bool(smiles) if competition else bool(key and smiles)
+            result["status"] = "invalid_reference" if has_reference else "missing_reference"
             continue
-        feature, reason = spectrum_to_mist(row)
+        feature, reason = spectrum_to_mist(row, allow_negative=allow_negative)
         if reason:
             result["status"] = reason
             continue
@@ -131,7 +143,7 @@ def _encode_batch(rows, encoder, reference_fingerprint, threshold, formula_suppo
         targets.append(target)
         formulas.append(formula)
 
-    return results, eligible, fingerprints, targets, formulas
+    return results, eligible, fingerprints, None if competition else targets, formulas
 
 
 def _oracle_batch(rows):
@@ -253,6 +265,37 @@ def _summary(config, progress):
     }
 
 
+def _competition_summary(connection, config, progress):
+    complete = progress["phase"] == "done"
+    overall, by_adduct = summarize_readings(connection, config["samples"], complete)
+    if overall["rows"] != progress["next_row"] or (complete and overall["rows"] != config["target_rows"]):
+        raise RuntimeError("The saved reading count does not match the evaluation progress.")
+    eligible = overall["decoder_eligible"]
+    unique = progress["unique_decoder_inputs"]
+    elapsed = progress["elapsed_seconds"]
+    return {
+        **config,
+        "phase": progress["phase"],
+        "rows_scanned": overall["rows"],
+        "overall": overall,
+        "by_adduct": by_adduct,
+        "unique_decoder_inputs": unique,
+        "decoded_inputs": progress["decoded_inputs"],
+        "decoder_calls_avoided": eligible - unique,
+        "decoder_reuse_rate": (eligible - unique) / eligible if eligible else None,
+        "elapsed_seconds": elapsed,
+        "rows_per_second": overall["rows"] / elapsed if elapsed else None,
+        "peak_cuda_allocated_mib": progress["peak_cuda_bytes"] / 1024 ** 2,
+        "timings_seconds": {
+            key.removesuffix("_seconds"): progress.get(key, 0.0)
+            for key in (
+                "encoder_setup_seconds", "encoder_seconds", "decoder_setup_seconds",
+                "candidate_generation_seconds", "scoring_seconds",
+            )
+        },
+    }
+
+
 def _save_batch(connection, progress, previous, began):
     progress["elapsed_seconds"] += perf_counter() - began
     progress["peak_cuda_bytes"] = max(progress["peak_cuda_bytes"], torch.cuda.max_memory_allocated())
@@ -278,9 +321,10 @@ def _stage_inputs(connection, first, results, eligible, fingerprints, targets, f
 
     if eligible:
         predicted_ids = [None] * len(eligible) if fingerprints is None else input_ids(fingerprints)
+        oracle_ids = [None] * len(eligible) if targets is None else input_ids(targets)
         connection.executemany(
             "INSERT INTO spectrum_inputs VALUES (?, ?, ?)",
-            zip((first + index for index in eligible), predicted_ids, input_ids(targets), strict=True),
+            zip((first + index for index in eligible), predicted_ids, oracle_ids, strict=True),
         )
     connection.executemany(
         "INSERT INTO spectra VALUES (?, ?, ?)",
@@ -297,6 +341,7 @@ def _decode_batches(connection, config, progress, decoder, workers):
     last_id = progress["last_input_id"]
     batch_size = config["decoder_batch_size"]
     samples = config["samples"]
+    normalize = normalize_competition_sample if "competition_scoring" in config else normalize_sample
     pending = deque()
     in_flight = {}
     executor = (
@@ -325,7 +370,7 @@ def _decode_batches(connection, config, progress, decoder, workers):
             futures = {}
             for sequence in unique:
                 if sequence not in in_flight:
-                    in_flight[sequence] = pool.submit(normalize_sample, sequence)
+                    in_flight[sequence] = pool.submit(normalize, sequence)
                 futures[sequence] = in_flight[sequence]
             pending.append((ids, formulas, sequences, futures))
             # Bound the backlog while allowing a slow molecule to overlap several GPU batches.
@@ -352,6 +397,8 @@ def _run_staged(source, connection, config, progress, previous, encode_only, ran
     stop, batch_size = config["target_rows"], config["batch_size"]
     decoder_batch_size = config["decoder_batch_size"]
     oracle_only = config.get("oracle_only", False)
+    competition = "competition_scoring" in config
+    allow_negative = config.get("allow_negative", False)
     arms = ("oracle",) if oracle_only else ARMS
     columns = ORACLE_COLUMNS if oracle_only else COLUMNS
     stage_name = "Oracle fingerprints" if oracle_only else "MIST"
@@ -363,7 +410,7 @@ def _run_staged(source, connection, config, progress, previous, encode_only, ran
         )
         connection.execute(
             "CREATE TABLE IF NOT EXISTS spectrum_inputs (row_index INTEGER PRIMARY KEY, "
-            "predicted_id INTEGER, oracle_id INTEGER NOT NULL)"
+            "predicted_id INTEGER, oracle_id INTEGER)"
         )
 
     if progress["phase"] == "encode":
@@ -374,9 +421,16 @@ def _run_staged(source, connection, config, progress, previous, encode_only, ran
             if not oracle_only:
                 from .mist_encoder import MistEncoder
 
-                encoder = MistEncoder(config["mist_checkpoint"]["path"], config["device"])
+                began = perf_counter()
+                encoder = MistEncoder(
+                    config["mist_checkpoint"]["path"], config["device"], allow_negative=allow_negative,
+                )
                 if config["compile_backend"] != "eager":
                     encoder.model.compile(backend=config["compile_backend"], dynamic=True)
+                if competition:
+                    with connection:
+                        progress["encoder_setup_seconds"] += perf_counter() - began
+                        previous = _save_batch(connection, progress, previous, began)
             for first, rows in _batches(source, start, stop, batch_size, columns):
                 began = perf_counter()
                 with rdBase.BlockLogs():
@@ -385,6 +439,7 @@ def _run_staged(source, connection, config, progress, previous, encode_only, ran
                     else:
                         encoded = _encode_batch(
                             rows, encoder, _reference_fingerprint, config["threshold"], supports_formula,
+                            competition=competition, allow_negative=allow_negative,
                         )
                 last = first + len(rows)
                 with connection:
@@ -403,12 +458,14 @@ def _run_staged(source, connection, config, progress, previous, encode_only, ran
             previous = _save_batch(connection, progress, previous, began)
         print(f"{stage_name} complete | {progress['unique_decoder_inputs']:,} unique inputs", flush=True)
 
-    if encode_only:
-        return _summary(config, progress)
-
-    if progress["phase"] == "decode":
+    if not encode_only and progress["phase"] == "decode":
         total = progress["unique_decoder_inputs"]
+        began = perf_counter()
         decoder = _load_decoder(config, decoder_batch_size) if progress["decoded_inputs"] < total else None
+        if competition and decoder is not None:
+            with connection:
+                progress["decoder_setup_seconds"] += perf_counter() - began
+                previous = _save_batch(connection, progress, previous, began)
         print(f"MS-GPT | {progress['decoded_inputs']:,}/{total:,} unique inputs decoded", flush=True)
         began = perf_counter()
         for ids, candidates in _decode_batches(connection, config, progress, decoder, ranking_workers):
@@ -437,7 +494,7 @@ def _run_staged(source, connection, config, progress, previous, encode_only, ran
             progress["phase"] = "score"
             previous = _save_batch(connection, progress, previous, perf_counter())
 
-    if progress["phase"] == "score":
+    if not encode_only and progress["phase"] == "score":
         totals = Counter(progress["totals"])
         while progress["scored_row"] < stop:
             began = perf_counter()
@@ -454,7 +511,13 @@ def _run_staged(source, connection, config, progress, previous, encode_only, ran
             results, updates = [], []
             for index, payload, predicted, oracle in rows:
                 result = json.loads(payload)
-                if result["status"] == "evaluated":
+                if competition:
+                    candidates = json.loads(predicted) if result["status"] == "evaluated" else []
+                    result["predicted"] = score_reading(
+                        candidates, result["competition_key"], result["provided_formula"],
+                    )
+                    updates.append((json.dumps(result), index))
+                elif result["status"] == "evaluated":
                     pools = (oracle,) if oracle_only else (predicted, oracle)
                     for arm, pool in zip(arms, pools, strict=True):
                         result[arm] = score_candidates(
@@ -462,25 +525,31 @@ def _run_staged(source, connection, config, progress, previous, encode_only, ran
                         )
                     updates.append((json.dumps(result), index))
                 results.append(result)
-            _accumulate(totals, results, arms)
+            if not competition:
+                _accumulate(totals, results, arms)
             with connection:
                 connection.executemany("UPDATE spectra SET result = ? WHERE row_index = ?", updates)
                 progress.update(scored_row=last, totals=totals, phase="done" if last == stop else "score")
+                if competition:
+                    progress["scoring_seconds"] += perf_counter() - began
                 previous = _save_batch(connection, progress, previous, began)
         if stop == 0:
             with connection:
                 progress["phase"] = "done"
                 _save_batch(connection, progress, previous, perf_counter())
+    if competition:
+        return _competition_summary(connection, config, progress)
     return _summary(config, progress)
 
 
 def run_pipeline(data, checkpoint, database, *, max_rows=None, threshold=0.20, samples=4,
                  batch_size=16, seed=42, compile_backend="inductor", cached_generation=True,
                  reuse_candidates=False, decoder_batch_size=32, cuda_graph=False,
-                 staged=False, encode_only=False, oracle_only=False, prefix_attention=False, ranking_workers=0):
+                 staged=False, encode_only=False, oracle_only=False, prefix_attention=False, ranking_workers=0,
+                 competition=False, expected_rows=None, allow_negative=True):
     """Evaluate selected rows with resumable batches. Oracle-only runs accept checkpoint=None."""
     device = resolve_device("cuda")
-    staged = staged or oracle_only
+    staged = staged or oracle_only or competition
     if ((not oracle_only and not 0 < threshold < 1)
             or min(samples, batch_size, decoder_batch_size) < 1 or seed < 0
             or (max_rows is not None and max_rows < 1)):
@@ -493,6 +562,12 @@ def run_pipeline(data, checkpoint, database, *, max_rows=None, threshold=0.20, s
         raise ValueError("encode_only requires staged evaluation.")
     if ranking_workers < 0 or (ranking_workers and not staged):
         raise ValueError("ranking_workers requires staged evaluation and a nonnegative count.")
+    if competition and (oracle_only or max_rows is not None):
+        raise ValueError("Competition evaluation uses only MIST fingerprints and includes the whole input file.")
+    if competition and rdBase.rdkitVersion != RDKIT_VERSION:
+        raise ValueError(f"Competition evaluation requires RDKit {RDKIT_VERSION}, found {rdBase.rdkitVersion}.")
+    if expected_rows is not None and expected_rows < 1:
+        raise ValueError("The expected reading count must be positive.")
     torch.set_num_threads(min(4, torch.get_num_threads()))
     database = Path(database)
     database.parent.mkdir(parents=True, exist_ok=True)
@@ -501,6 +576,10 @@ def run_pipeline(data, checkpoint, database, *, max_rows=None, threshold=0.20, s
         if missing:
             raise ValueError(f"Missing CASMI columns: {', '.join(sorted(missing))}")
         total = source.metadata.num_rows
+        if expected_rows is not None and total != expected_rows:
+            raise ValueError(f"Expected {expected_rows:,} readings, but the input has {total:,}.")
+        if competition and not total:
+            raise ValueError("Competition evaluation requires at least one reading.")
         stop = total if max_rows is None else min(max_rows, total)
         config = {
             "data": _file_identity(data),
@@ -526,6 +605,12 @@ def run_pipeline(data, checkpoint, database, *, max_rows=None, threshold=0.20, s
         if staged:
             config["staged"] = True
             initial.update(phase="encode", encoder_seconds=0.0, decoded_inputs=0, last_input_id=0, scored_row=0)
+        if competition:
+            config.update(
+                competition_scoring={"rank_limit": RANK_LIMIT, "rdkit_version": RDKIT_VERSION, "unit": "reading"},
+                allow_negative=allow_negative,
+            )
+            initial.update(encoder_setup_seconds=0.0, decoder_setup_seconds=0.0, scoring_seconds=0.0)
         config_json = json.dumps(config, sort_keys=True)
         with connection:
             connection.execute("CREATE TABLE IF NOT EXISTS run (id INTEGER PRIMARY KEY, config TEXT, progress TEXT)")
@@ -547,7 +632,7 @@ def run_pipeline(data, checkpoint, database, *, max_rows=None, threshold=0.20, s
         torch.cuda.reset_peak_memory_stats()
         from .mist_encoder import MistEncoder
 
-        encoder = MistEncoder(checkpoint, device)
+        encoder = MistEncoder(checkpoint, device, allow_negative=False)
         if compile_backend != "eager":
             encoder.model.compile(backend=compile_backend, dynamic=True)
         decoder = _load_decoder(config, decoder_batch_size if reuse_candidates else batch_size)
@@ -603,3 +688,50 @@ def run_pipeline(data, checkpoint, database, *, max_rows=None, threshold=0.20, s
                 rate = last / progress["elapsed_seconds"]
                 print(f"{last:,}/{stop:,} | {totals['status.evaluated']:,} decoded | {rate:.1f} rows/s", flush=True)
         return _summary(config, progress)
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Evaluate MIST and frozen MS-GPT on held-out CASMI readings.")
+    parser.add_argument("--data", type=Path, required=True)
+    parser.add_argument("--checkpoint", type=Path, required=True)
+    parser.add_argument("--database", type=Path, required=True, help="Resumable per-reading SQLite results")
+    parser.add_argument("--summary", type=Path, required=True)
+    parser.add_argument("--expected-rows", type=int, default=5000)
+    parser.add_argument("--batch-size", type=int, default=32, help="MIST feature and inference batch size")
+    parser.add_argument("--decoder-batch-size", type=int, default=8)
+    parser.add_argument("--samples", type=int, default=25, help="MS-GPT sampling attempts per unique input")
+    parser.add_argument("--threshold", type=float, default=0.20)
+    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--compile-backend", default="eager")
+    parser.add_argument("--ranking-workers", type=int, default=4)
+    parser.add_argument("--generation", choices=("cached_cross_attention", "cuda_graph", "cuda_graph_prefix",
+                                                  "uncached"), default="cuda_graph_prefix")
+    parser.add_argument("--legacy-positive-only", action="store_true")
+    parser.add_argument("--encode-only", action="store_true")
+    args = parser.parse_args()
+
+    try:
+        summary = run_pipeline(
+            args.data, args.checkpoint, args.database,
+            competition=True, expected_rows=args.expected_rows, threshold=args.threshold, samples=args.samples,
+            batch_size=args.batch_size, decoder_batch_size=args.decoder_batch_size, seed=args.seed,
+            compile_backend=args.compile_backend, cached_generation=args.generation != "uncached",
+            cuda_graph=args.generation.startswith("cuda_graph"), prefix_attention=args.generation == "cuda_graph_prefix",
+            encode_only=args.encode_only, ranking_workers=args.ranking_workers,
+            allow_negative=not args.legacy_positive_only,
+        )
+    except (ValueError, FileNotFoundError) as error:
+        parser.error(str(error))
+    args.summary.parent.mkdir(parents=True, exist_ok=True)
+    temporary = args.summary.with_name(args.summary.name + ".tmp")
+    temporary.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    temporary.replace(args.summary)
+    overall = summary["overall"]
+    if summary["phase"] == "done":
+        print(f"MRR@25 {overall['mrr_at_25']:.6f} | "
+              f"{overall['hits_at_25']:,}/{overall['rows']:,} readings recovered.", flush=True)
+    print(f"Saved {summary['phase']} summary to {args.summary}", flush=True)
+
+
+if __name__ == "__main__":
+    main()

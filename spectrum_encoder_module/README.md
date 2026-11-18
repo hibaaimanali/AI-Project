@@ -34,9 +34,29 @@ The run writes `spectrum_encoder_module/artifacts/mist_smoke_candidates.json` wi
 
 The earlier peak-transformer training entry point remains available as `python -m spectrum_encoder_module.train` for baseline experiments. The evaluation entry point now takes a released MIST checkpoint.
 
-## Oracle fingerprint notebook evaluation
+## Local fine-tuning and held-out evaluation
 
-`Pipeline.ipynb` evaluates the first 0.1% of labeled rows, rounded down. It derives Morgan fingerprints from the reference SMILES and passes them to MS-GPT with the supplied formulas. The oracle run requires the CASMI data and MS-GPT assets. It does not load MIST or read spectrum peaks.
+`Pipeline.ipynb` scores the fine-tuned MIST encoder and frozen MS-GPT on the saved 5,000-reading CASMI holdout. The notebook reads the validation-calibrated fingerprint threshold from the training report and reuses the supervisor's evaluation database. Each distinct fingerprint and molecular formula pair is decoded once.
+
+Run the experiment from the project root with the [synthetic-augmented MSG checkpoint](https://zenodo.org/records/23303289/files/mist_msg_aug.ckpt?download=1), pinned RDKit 2026.03.3, decoder assets, and CUDA available. The pilot writes its compatibility metrics before the timed run. Keep the same output directory, checkpoint, and settings when resuming an interrupted experiment.
+
+```powershell
+$env:OMP_NUM_THREADS = '1'
+$env:MKL_NUM_THREADS = '1'
+$env:OPENBLAS_NUM_THREADS = '1'
+$env:TOKENIZERS_PARALLELISM = 'false'
+$mistData = 'enveda-CASMI26-molecule-id-mass-spectra/train.parquet'
+$mistOutput = 'spectrum_encoder_module/artifacts/mist_casmi_9h'
+$mistCheckpoint = 'spectrum_encoder_module/artifacts/mist_msg_aug.ckpt'
+& .\.venv\Scripts\python.exe -X utf8 -m spectrum_encoder_module.finetune_mist pilot --data $mistData --output $mistOutput --checkpoint $mistCheckpoint
+& .\.venv\Scripts\python.exe -X utf8 -m spectrum_encoder_module.mist_experiment --data $mistData --output $mistOutput --checkpoint $mistCheckpoint
+```
+
+After the pilot passes, the supervisor prepares the 40% training sample and runs nine hours of training with `[M-H]-` support. It evaluates the selected EMA checkpoint and the released baseline on the same holdout. `experiment_status.json` records the current stage, `training_status.json` reports timed progress, and `REPORT.md` summarizes MRR@25, hit rates, adduct coverage, and decoder reuse after both evaluations finish.
+
+## Oracle fingerprint comparison
+
+The `run_pipeline` API can also evaluate an oracle fingerprint derived from each reference SMILES and decode it with the supplied formula.
 
 SQLite stores a single candidate pool per exact fingerprint and formula pair, so rows with identical inputs share the same draws. Each stage resumes from its last committed batch. `DECODER_BATCH_SIZE` controls the number of unique inputs in one CUDA graph batch. Changing the batch size changes which draws each input receives.
 
