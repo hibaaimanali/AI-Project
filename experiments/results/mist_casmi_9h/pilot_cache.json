@@ -1,0 +1,21 @@
+{
+  "selected_spectra": 15000,
+  "usable_spectra": 11662,
+  "usable_by_adduct": {
+    "[M+Na]+": 709,
+    "[M+H]+": 7673,
+    "[M-H]-": 2747,
+    "[M+NH4]+": 292,
+    "[M+K]+": 92,
+    "[M]+": 20,
+    "[M-H2O+H]+": 129
+  },
+  "skip_counts": {
+    "unsupported_adduct": 2916,
+    "no_assigned_fragments": 317,
+    "negative:no_assigned_fragments": 36,
+    "unsupported_formula": 51,
+    "invalid_peaks": 54
+  },
+  "seconds": 19.207821400021203
+}

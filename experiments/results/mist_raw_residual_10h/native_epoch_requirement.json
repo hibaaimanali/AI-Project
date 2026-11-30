@@ -1,0 +1,10 @@
+{
+  "minimum_full_primary_epochs": 3,
+  "eligible_training_readings": 2265688,
+  "primary_readings_per_update": 42,
+  "minimum_primary_exposures_per_arm": 6797064,
+  "first_eligible_update_per_arm": 161835,
+  "counting_rule": "Complete each seeded permutation of all primary training rows. Auxiliary teacher draws do not count.",
+  "stage": "complete",
+  "selected_update_per_arm": 288094
+}

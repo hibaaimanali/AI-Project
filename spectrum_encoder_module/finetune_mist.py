@@ -48,6 +48,16 @@ def tensor_batch(cache, indices, device):
             torch.as_tensor(target, device=device))
 
 
+def formula_only_batch(cache, indices, device):
+    batch, target = tensor_batch(cache, indices, device)
+    rows = torch.arange(len(target), device=device)
+    precursor = batch["num_peaks"] - 1
+    for key in ("form_vec", "intens", "types", "ion_vec"):
+        batch[key] = batch[key][rows, precursor].unsqueeze(1)
+    batch["num_peaks"].fill_(1)
+    return batch, target
+
+
 def optimizer_for(model):
     return torch.optim.AdamW(model.parameters(), lr=LEARNING_RATE,
                              weight_decay=WEIGHT_DECAY, fused=True)

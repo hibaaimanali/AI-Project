@@ -1,0 +1,121 @@
+
+2026-11-23T12:03:37.101174+05:00 | attempt 1
+Benchmarking eager | 240 seconds remain
+Benchmarking inductor | 229 seconds remain
+W1123 12:04:28.876000 22636 .venv\Lib\site-packages\torch\_inductor\utils.py:1679] [0/0_2] Not enough SMs to use max_autotune_gemm mode
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "spectrum_encoder_module\benchmark_expanded.py", line 127, in <module>
+    main()
+    ~~~~^^
+  File "spectrum_encoder_module\benchmark_expanded.py", line 121, in main
+    _worker(args)
+    ~~~~~~~^^^^^^
+  File "spectrum_encoder_module\benchmark_expanded.py", line 31, in _worker
+    probabilities, targets = collect_predictions(forward, validation, args.batch_size, device, run.batch_fn)
+                             ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "spectrum_encoder_module\encoder_validation.py", line 44, in collect_predictions
+    probability, _ = model(batch)
+                     ~~~~~^^^^^^^
+  File ".venv\Lib\site-packages\torch\_dynamo\eval_frame.py", line 465, in __call__
+    return super().__call__(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ".venv\Lib\site-packages\torch\nn\modules\module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File ".venv\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File ".venv\Lib\site-packages\torch\_dynamo\eval_frame.py", line 967, in compile_wrapper
+    raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv\Lib\site-packages\torch\_inductor\compile_fx.py", line 1019, in _compile_fx_inner
+    raise InductorError(e, currentframe()).with_traceback(
+        e.__traceback__
+    ) from None
+  File ".venv\Lib\site-packages\torch\_inductor\compile_fx.py", line 1003, in _compile_fx_inner
+    mb_compiled_graph = fx_codegen_and_compile(
+        gm, example_inputs, inputs_to_check, **graph_kwargs
+    )
+  File ".venv\Lib\site-packages\torch\_inductor\compile_fx.py", line 1766, in fx_codegen_and_compile
+    return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv\Lib\site-packages\torch\_inductor\compile_fx.py", line 1537, in codegen_and_compile
+    compiled_module = graph.compile_to_module()
+  File ".venv\Lib\site-packages\torch\_inductor\graph.py", line 2416, in compile_to_module
+    return self._compile_to_module()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File ".venv\Lib\site-packages\torch\_inductor\graph.py", line 2422, in _compile_to_module
+    self.codegen_with_cpp_wrapper() if self.cpp_wrapper else self.codegen()
+                                                             ~~~~~~~~~~~~^^
+  File ".venv\Lib\site-packages\torch\_inductor\graph.py", line 2358, in codegen
+    self.scheduler.codegen()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File ".venv\Lib\site-packages\torch\_inductor\scheduler.py", line 6019, in codegen
+    self._codegen_partitions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File ".venv\Lib\site-packages\torch\_inductor\scheduler.py", line 6161, in _codegen_partitions
+    self._codegen(partition)
+    ~~~~~~~~~~~~~^^^^^^^^^^^
+  File ".venv\Lib\site-packages\torch\_inductor\scheduler.py", line 6266, in _codegen
+    self.get_backend(device).codegen_node(node)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File ".venv\Lib\site-packages\torch\_inductor\codegen\cuda_combined_scheduling.py", line 130, in codegen_node
+    return self._triton_scheduling.codegen_node(node)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File ".venv\Lib\site-packages\torch\_inductor\codegen\simd.py", line 1822, in codegen_node
+    return self._codegen_nodes(nodes, coalesce_analysis)  # type: ignore[arg-type]
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv\Lib\site-packages\torch\_inductor\codegen\simd.py", line 1795, in _codegen_nodes
+    return self.codegen_node_schedule(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        SIMDKernelFeatures(node_schedule, numel, rnumel, coalesce_analysis)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ".venv\Lib\site-packages\torch\_inductor\codegen\simd.py", line 1885, in codegen_node_schedule
+    src_code = kernel.codegen_kernel()
+  File ".venv\Lib\site-packages\torch\_inductor\codegen\triton.py", line 5295, in codegen_kernel
+    **self.inductor_meta_common(),
+      ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File ".venv\Lib\site-packages\torch\_inductor\codegen\triton.py", line 5097, in inductor_meta_common
+    "backend_hash": torch.utils._triton.triton_hash_with_backend(),
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File ".venv\Lib\site-packages\torch\utils\_triton.py", line 200, in triton_hash_with_backend
+    backend = triton_backend()
+  File ".venv\Lib\site-packages\torch\utils\_triton.py", line 192, in triton_backend
+    target = driver.active.get_current_target()
+             ^^^^^^^^^^^^^
+  File ".venv\Lib\site-packages\triton\runtime\driver.py", line 28, in active
+    self._active = self.default
+                   ^^^^^^^^^^^^
+  File ".venv\Lib\site-packages\triton\runtime\driver.py", line 22, in default
+    self._default = _create_driver()
+                    ~~~~~~~~~~~~~~^^
+  File ".venv\Lib\site-packages\triton\runtime\driver.py", line 10, in _create_driver
+    return active_drivers[0]()
+           ~~~~~~~~~~~~~~~~~^^
+  File ".venv\Lib\site-packages\triton\backends\nvidia\driver.py", line 759, in __init__
+    self.utils = CudaUtils()  # TODO: make static
+                 ~~~~~~~~~^^
+  File ".venv\Lib\site-packages\triton\backends\nvidia\driver.py", line 73, in __init__
+    mod = compile_module_from_src(
+        src=Path(os.path.join(dirname, "driver.c")).read_text(),
+    ...<3 lines>...
+        libraries=libraries,
+    )
+  File ".venv\Lib\site-packages\triton\runtime\build.py", line 170, in compile_module_from_src
+    cache = get_cache_manager(key)
+  File ".venv\Lib\site-packages\triton\runtime\cache.py", line 260, in get_cache_manager
+    return cls(_base32(key))
+  File ".venv\Lib\site-packages\triton\runtime\cache.py", line 59, in __init__
+    os.makedirs(self.cache_dir, exist_ok=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 236, in makedirs
+torch._inductor.exc.InductorError: PermissionError: [WinError 5] Access is denied: '\\\\?\\C:\\Users\\Mustafa\\.triton\\cache\\HSVP4FQGJCGRKXPQYXVW6R5F3P22WONZPRCWYGUBFJY76GRWRFHA'
+
+Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"
+
+Benchmark worker_failed | recommended backend eager

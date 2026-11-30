@@ -15,7 +15,12 @@ from SMILES_decoder_module.fingerprint import FP_BITS, MORGAN, achiral_molecule
 
 
 ARTIFACTS = Path(__file__).resolve().parent / "artifacts"
-DEFAULT_DATA = ARTIFACTS / "train.parquet"
+CASMI_DATA = ARTIFACTS.parents[1] / "enveda-CASMI26-molecule-id-mass-spectra"
+DEFAULT_DATA = CASMI_DATA / "train.parquet"
+if not DEFAULT_DATA.is_file():
+    legacy_data = ARTIFACTS / "train.parquet"
+    if legacy_data.is_file():
+        DEFAULT_DATA = legacy_data
 PEAK_COLUMNS = ("ms2_mzs", "ms2_normalized_intensities")
 NUMERIC_COLUMNS = ("precursor_mz", "collision_energy_ev")
 CATEGORY_COLUMNS = ("adduct", "ionization_mode")

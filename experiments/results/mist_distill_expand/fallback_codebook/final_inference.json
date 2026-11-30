@@ -1,0 +1,6 @@
+{
+  "checkpoint": "spectrum_encoder_module\\artifacts\\mist_distill_expand\\fallback_codebook\\final_encoder.ckpt",
+  "data": "enveda-CASMI26-molecule-id-mass-spectra\\test.parquet",
+  "predictions": "spectrum_encoder_module\\artifacts\\mist_distill_expand\\fallback_codebook\\competition_fingerprints.npz",
+  "auxiliary_selected": true
+}

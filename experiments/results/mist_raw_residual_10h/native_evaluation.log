@@ -1,0 +1,9 @@
+Minimum-epoch checkpoint saved | 288,094 paired updates | from native_eligible_pair.pt
+Frozen selection | residual | common step 288,094
+Heldout control | 0.374017 Tanimoto on 5,000 readings
+Heldout control_blank_peaks | 0.154171 Tanimoto on 5,000 readings
+Heldout residual | 0.388101 Tanimoto on 5,000 readings
+Heldout residual_blank_peaks | 0.174699 Tanimoto on 5,000 readings
+Heldout binned_baseline | 0.309714 Tanimoto on 5,000 readings
+Heldout binned_baseline_blank_peaks | 0.113478 Tanimoto on 5,000 readings
+Predicted 1,213/1,213 fingerprints | spectrum_encoder_module\artifacts\mist_raw_residual_10h\competition_fingerprints.npz

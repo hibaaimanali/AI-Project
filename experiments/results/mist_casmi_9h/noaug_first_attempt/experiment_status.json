@@ -1,0 +1,5 @@
+{
+  "checkpoint": "resume.pt",
+  "stage": "diagnosing_constant_fingerprints",
+  "local_time": "2026-11-18T01:14:53.7745099+05:00"
+}

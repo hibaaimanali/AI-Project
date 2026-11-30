@@ -1,0 +1,211 @@
+[{"stream_name":"stderr","time":8.874000260999999,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.874045468,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.87404995,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.87405261,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.49789183,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.497920675,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.497925628,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.4979298,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.156259252,"data":"Looking in links: /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels\n"}
+,{"stream_name":"stdout","time":14.176315513,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/antlr4_python3_runtime-4.9.3-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 1))\n"}
+,{"stream_name":"stdout","time":14.225865708,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/datamol-0.12.5-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 2))\n"}
+,{"stream_name":"stdout","time":14.309451548,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/evaluate-0.4.6-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 3))\n"}
+,{"stream_name":"stdout","time":14.358476811,"data":"Looking in links: /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels\n"}
+,{"stream_name":"stdout","time":14.358511398,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/antlr4_python3_runtime-4.9.3-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 1))\n"}
+,{"stream_name":"stdout","time":14.358517476,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/datamol-0.12.5-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 2))\n"}
+,{"stream_name":"stdout","time":14.358523476,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/evaluate-0.4.6-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 3))\n"}
+,{"stream_name":"stdout","time":14.397255957,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/huggingface_hub-0.36.2-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 4))\n"}
+,{"stream_name":"stdout","time":14.46935947,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/loguru-0.8.0-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 5))\n"}
+,{"stream_name":"stdout","time":14.523748373,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/omegaconf-2.3.0-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 6))\n"}
+,{"stream_name":"stdout","time":14.592771745,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/peft-0.19.1-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 7))\n"}
+,{"stream_name":"stdout","time":14.599446012,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/huggingface_hub-0.36.2-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 4))\n"}
+,{"stream_name":"stdout","time":14.59946535,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/loguru-0.8.0-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 5))\n"}
+,{"stream_name":"stdout","time":14.59946999,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/omegaconf-2.3.0-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 6))\n"}
+,{"stream_name":"stdout","time":14.599473936999999,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/peft-0.19.1-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 7))\n"}
+,{"stream_name":"stdout","time":14.670350465,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 8))\n"}
+,{"stream_name":"stdout","time":14.873615658,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 8))\n"}
+,{"stream_name":"stdout","time":15.107473068000001,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/safe_mol-0.1.14-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 9))\n"}
+,{"stream_name":"stdout","time":15.201467477,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/selfies-2.2.0-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 10))\n"}
+,{"stream_name":"stdout","time":15.279468689,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 11))\n"}
+,{"stream_name":"stdout","time":15.309757659,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/safe_mol-0.1.14-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 9))\n"}
+,{"stream_name":"stdout","time":15.309786135,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/selfies-2.2.0-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 10))\n"}
+,{"stream_name":"stdout","time":15.309791869,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 11))\n"}
+,{"stream_name":"stdout","time":15.361842357,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/transformers-4.57.6-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 12))\n"}
+,{"stream_name":"stdout","time":15.564275074,"data":"Processing /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/transformers-4.57.6-py3-none-any.whl (from -r /kaggle/input/notebooks/strictsphagetti/casmi-offline-wheels/wheels/casmi-wheel-lock.txt (line 12))\n"}
+,{"stream_name":"stdout","time":15.77299224,"data":"Installing collected packages: rdkit, antlr4-python3-runtime, transformers, tokenizers, selfies, safe-mol, peft, omegaconf, loguru, huggingface_hub, evaluate, datamol\n"}
+,{"stream_name":"stdout","time":15.975442824,"data":"Installing collected packages: rdkit, antlr4-python3-runtime, transformers, tokenizers, selfies, safe-mol, peft, omegaconf, loguru, huggingface_hub, evaluate, datamol\n"}
+,{"stream_name":"stdout","time":17.257085594,"data":"  Attempting uninstall: transformers\n"}
+,{"stream_name":"stdout","time":17.284030468,"data":"    Found existing installation: transformers 5.20.2\n"}
+,{"stream_name":"stdout","time":17.459715397,"data":"  Attempting uninstall: transformers\n"}
+,{"stream_name":"stdout","time":17.45974112,"data":"    Found existing installation: transformers 5.20.2\n"}
+,{"stream_name":"stdout","time":17.824396475,"data":"    Uninstalling transformers-5.20.2:\n"}
+,{"stream_name":"stdout","time":18.027259606,"data":"    Uninstalling transformers-5.20.2:\n"}
+,{"stream_name":"stdout","time":20.109113603,"data":"      Successfully uninstalled transformers-5.20.2\n"}
+,{"stream_name":"stdout","time":20.311568556,"data":"      Successfully uninstalled transformers-5.20.2\n"}
+,{"stream_name":"stdout","time":28.325157839,"data":"  Attempting uninstall: tokenizers\n"}
+,{"stream_name":"stdout","time":28.351668269,"data":"    Found existing installation: tokenizers 0.23.3\n"}
+,{"stream_name":"stdout","time":28.36119039,"data":"    Uninstalling tokenizers-0.23.3:\n"}
+,{"stream_name":"stdout","time":28.423217296,"data":"      Successfully uninstalled tokenizers-0.23.3\n"}
+,{"stream_name":"stdout","time":28.52775473,"data":"  Attempting uninstall: tokenizers\n"}
+,{"stream_name":"stdout","time":28.52778078,"data":"    Found existing installation: tokenizers 0.23.3\n"}
+,{"stream_name":"stdout","time":28.52778415,"data":"    Uninstalling tokenizers-0.23.3:\n"}
+,{"stream_name":"stdout","time":28.527813613,"data":"      Successfully uninstalled tokenizers-0.23.3\n"}
+,{"stream_name":"stdout","time":28.617559415,"data":"  Attempting uninstall: peft\n"}
+,{"stream_name":"stdout","time":28.646329452,"data":"    Found existing installation: peft 0.21.2\n"}
+,{"stream_name":"stdout","time":28.695539451,"data":"    Uninstalling peft-0.21.2:\n"}
+,{"stream_name":"stdout","time":28.820365623,"data":"  Attempting uninstall: peft\n"}
+,{"stream_name":"stdout","time":28.820398239,"data":"    Found existing installation: peft 0.21.2\n"}
+,{"stream_name":"stdout","time":28.82040341,"data":"    Uninstalling peft-0.21.2:\n"}
+,{"stream_name":"stdout","time":28.916456909,"data":"      Successfully uninstalled peft-0.21.2\n"}
+,{"stream_name":"stdout","time":29.118611627,"data":"      Successfully uninstalled peft-0.21.2\n"}
+,{"stream_name":"stdout","time":29.386400744,"data":"  Attempting uninstall: omegaconf\n"}
+,{"stream_name":"stdout","time":29.410780676,"data":"    Found existing installation: omegaconf 2.4.0\n"}
+,{"stream_name":"stdout","time":29.428686743,"data":"    Uninstalling omegaconf-2.4.0:\n"}
+,{"stream_name":"stdout","time":29.496769253,"data":"      Successfully uninstalled omegaconf-2.4.0\n"}
+,{"stream_name":"stdout","time":29.588984632,"data":"  Attempting uninstall: omegaconf\n"}
+,{"stream_name":"stdout","time":29.589009701,"data":"    Found existing installation: omegaconf 2.4.0\n"}
+,{"stream_name":"stdout","time":29.589026206,"data":"    Uninstalling omegaconf-2.4.0:\n"}
+,{"stream_name":"stdout","time":29.589030915,"data":"      Successfully uninstalled omegaconf-2.4.0\n"}
+,{"stream_name":"stdout","time":29.656206922,"data":"  Attempting uninstall: huggingface_hub\n"}
+,{"stream_name":"stdout","time":29.692704863,"data":"    Found existing installation: huggingface_hub 1.33.0\n"}
+,{"stream_name":"stdout","time":29.715880429,"data":"    Uninstalling huggingface_hub-1.33.0:\n"}
+,{"stream_name":"stdout","time":29.858592719,"data":"  Attempting uninstall: huggingface_hub\n"}
+,{"stream_name":"stdout","time":29.858616751,"data":"    Found existing installation: huggingface_hub 1.33.0\n"}
+,{"stream_name":"stdout","time":29.858621878,"data":"    Uninstalling huggingface_hub-1.33.0:\n"}
+,{"stream_name":"stdout","time":29.885495759,"data":"      Successfully uninstalled huggingface_hub-1.33.0\n"}
+,{"stream_name":"stdout","time":30.087799517,"data":"      Successfully uninstalled huggingface_hub-1.33.0\n"}
+,{"stream_name":"stdout","time":30.421902424,"data":"\n"}
+,{"stream_name":"stdout","time":30.504497675,"data":"Successfully installed antlr4-python3-runtime-4.9.3 datamol-0.12.5 evaluate-0.4.6 huggingface_hub-0.36.2 loguru-0.8.0 omegaconf-2.3.0 peft-0.19.1 rdkit-2026.3.3 safe-mol-0.1.14 selfies-2.2.0 tokenizers-0.22.2 transformers-4.57.6\n"}
+,{"stream_name":"stdout","time":30.624254937,"data":"\n"}
+,{"stream_name":"stdout","time":30.624280773,"data":"Successfully installed antlr4-python3-runtime-4.9.3 datamol-0.12.5 evaluate-0.4.6 huggingface_hub-0.36.2 loguru-0.8.0 omegaconf-2.3.0 peft-0.19.1 rdkit-2026.3.3 safe-mol-0.1.14 selfies-2.2.0 tokenizers-0.22.2 transformers-4.57.6\n"}
+,{"stream_name":"stderr","time":80.854112875,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":80.854145611,"data":"I0000 00:00:1796020242.218327      62 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":81.059023616,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":81.05905271,"data":"I0000 00:00:1796020242.218327      62 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":81.059056986,"data":"\n"}
+,{"stream_name":"stderr","time":81.059060231,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":81.05906356,"data":"I0000 00:00:1796020242.218327      62 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":87.107254685,"data":"🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /usr/local/lib/python3.13/dist-packages/safe/trainer/model.py.\n"}
+,{"stream_name":"stdout","time":87.107284571,"data":"CASMI_RUNTIME 2.11.0+cu130 2026.03.3 4.57.6 Tesla T4\n"}
+,{"stream_name":"stdout","time":87.31012254,"data":"🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /usr/local/lib/python3.13/dist-packages/safe/trainer/model.py.\n"}
+,{"stream_name":"stdout","time":87.310166037,"data":"CASMI_RUNTIME 2.11.0+cu130 2026.03.3 4.57.6 Tesla T4\n"}
+,{"stream_name":"stdout","time":98.287239935,"data":"Predicted 1,213/1,213 fingerprints | /kaggle/working/casmi_inference/competition_fingerprints.npz\n"}
+,{"stream_name":"stdout","time":98.294704395,"data":"CASMI_INPUTS 400 molecules, 1213 spectra, 1213 usable fingerprints\n"}
+,{"stream_name":"stdout","time":98.489780076,"data":"Predicted 1,213/1,213 fingerprints | /kaggle/working/casmi_inference/competition_fingerprints.npz\n"}
+,{"stream_name":"stdout","time":98.489813652,"data":"CASMI_INPUTS 400 molecules, 1213 spectra, 1213 usable fingerprints\n"}
+,{"stream_name":"stderr","time":133.776895219,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":133.776932534,"data":"I0000 00:00:1796020295.141187      66 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":133.981457872,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":133.981506157,"data":"I0000 00:00:1796020295.141187      66 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":133.981514526,"data":"\n"}
+,{"stream_name":"stderr","time":133.981520119,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":133.981525679,"data":"I0000 00:00:1796020295.141187      66 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":135.326183591,"data":"🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /usr/local/lib/python3.13/dist-packages/safe/trainer/model.py.\n"}
+,{"stream_name":"stdout","time":135.528452011,"data":"🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /usr/local/lib/python3.13/dist-packages/safe/trainer/model.py.\n"}
+,{"stream_name":"stdout","time":140.141912983,"data":"Inferred measured-mass hypotheses for 50/400 molecules\n"}
+,{"stream_name":"stdout","time":140.344467668,"data":"Inferred measured-mass hypotheses for 50/400 molecules\n"}
+,{"stream_name":"stdout","time":142.193816029,"data":"Inferred measured-mass hypotheses for 100/400 molecules\n"}
+,{"stream_name":"stdout","time":142.396426441,"data":"Inferred measured-mass hypotheses for 100/400 molecules\n"}
+,{"stream_name":"stdout","time":143.989074557,"data":"Inferred measured-mass hypotheses for 150/400 molecules\n"}
+,{"stream_name":"stdout","time":144.192461498,"data":"Inferred measured-mass hypotheses for 150/400 molecules\n"}
+,{"stream_name":"stdout","time":145.885268639,"data":"Inferred measured-mass hypotheses for 200/400 molecules\n"}
+,{"stream_name":"stdout","time":146.088127002,"data":"Inferred measured-mass hypotheses for 200/400 molecules\n"}
+,{"stream_name":"stdout","time":147.721348798,"data":"Inferred measured-mass hypotheses for 250/400 molecules\n"}
+,{"stream_name":"stdout","time":147.923994054,"data":"Inferred measured-mass hypotheses for 250/400 molecules\n"}
+,{"stream_name":"stdout","time":149.655724684,"data":"Inferred measured-mass hypotheses for 300/400 molecules\n"}
+,{"stream_name":"stdout","time":149.858349194,"data":"Inferred measured-mass hypotheses for 300/400 molecules\n"}
+,{"stream_name":"stdout","time":151.656624434,"data":"Inferred measured-mass hypotheses for 350/400 molecules\n"}
+,{"stream_name":"stdout","time":151.859218883,"data":"Inferred measured-mass hypotheses for 350/400 molecules\n"}
+,{"stream_name":"stdout","time":153.599055213,"data":"Inferred measured-mass hypotheses for 400/400 molecules\n"}
+,{"stream_name":"stdout","time":153.801430637,"data":"Inferred measured-mass hypotheses for 400/400 molecules\n"}
+,{"stream_name":"stderr","time":153.875157154,"data":"2026-11-30 06:31:55.239 +00:00 | INFO     | safe.tokenizer:from_pretrained:598 - Offline mode: forcing local_files_only=True\n"}
+,{"stream_name":"stderr","time":154.077675421,"data":"2026-11-30 06:31:55.239 +00:00 | INFO     | safe.tokenizer:from_pretrained:598 - Offline mode: forcing local_files_only=True\n"}
+,{"stream_name":"stderr","time":154.077705517,"data":"\n"}
+,{"stream_name":"stderr","time":154.077709664,"data":"2026-11-30 06:31:55.239 +00:00 | INFO     | safe.tokenizer:from_pretrained:598 - Offline mode: forcing local_files_only=True\n"}
+,{"stream_name":"stderr","time":155.484247558,"data":"/tmp/casmi_recursive_source/SMILES_decoder_module/.upstream/src/ms_gpt/models/conditional_mlm.py:75: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True\n"}
+,{"stream_name":"stderr","time":155.484280519,"data":"  self.self_attn = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)\n"}
+,{"stream_name":"stderr","time":155.686642761,"data":"/tmp/casmi_recursive_source/SMILES_decoder_module/.upstream/src/ms_gpt/models/conditional_mlm.py:75: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True\n"}
+,{"stream_name":"stderr","time":155.68669366,"data":"  self.self_attn = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)\n"}
+,{"stream_name":"stderr","time":155.686699193,"data":"\n"}
+,{"stream_name":"stderr","time":155.686702691,"data":"/tmp/casmi_recursive_source/SMILES_decoder_module/.upstream/src/ms_gpt/models/conditional_mlm.py:75: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True\n"}
+,{"stream_name":"stderr","time":155.686706921,"data":"  self.self_attn = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)\n"}
+,{"stream_name":"stderr","time":187.044743552,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":187.044806874,"data":"I0000 00:00:1796020348.408816      78 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":187.069495399,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":187.069522194,"data":"I0000 00:00:1796020348.434012      79 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":187.258811092,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":187.258844644,"data":"I0000 00:00:1796020348.408816      78 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":187.25885168,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":187.258856954,"data":"I0000 00:00:1796020348.434012      79 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":187.258862211,"data":"\n"}
+,{"stream_name":"stderr","time":187.258866932,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":187.258871937,"data":"I0000 00:00:1796020348.408816      78 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":187.258877283,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":187.258892029,"data":"I0000 00:00:1796020348.434012      79 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":187.621932664,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":187.623592851,"data":"I0000 00:00:1796020348.986259      80 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":187.639602869,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":187.642582075,"data":"I0000 00:00:1796020349.004131      75 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":187.82633194,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":187.826365254,"data":"I0000 00:00:1796020348.986259      80 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":187.826371016,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":187.826375007,"data":"I0000 00:00:1796020349.004131      75 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":187.826379188,"data":"\n"}
+,{"stream_name":"stderr","time":187.826383006,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":187.826386529,"data":"I0000 00:00:1796020348.986259      80 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":187.826390356,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":187.826394028,"data":"I0000 00:00:1796020349.004131      75 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":402.567633524,"data":"Decoded 336/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":402.782104778,"data":"Decoded 336/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":555.58229301,"data":"Decoded 648/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":555.796863026,"data":"Decoded 648/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":707.563716604,"data":"Decoded 960/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":707.780407081,"data":"Decoded 960/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":862.667299328,"data":"Decoded 1,296/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":862.882409036,"data":"Decoded 1,296/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":1005.681018215,"data":"Decoded 1,608/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":1005.893900916,"data":"Decoded 1,608/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":1158.101523726,"data":"Decoded 1,920/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":1158.316096601,"data":"Decoded 1,920/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":1322.522478538,"data":"Decoded 2,256/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":1322.742207573,"data":"Decoded 2,256/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":1475.011288548,"data":"Decoded 2,568/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":1475.227065407,"data":"Decoded 2,568/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":1627.709844146,"data":"Decoded 2,880/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":1627.926822149,"data":"Decoded 2,880/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":1791.531599517,"data":"Decoded 3,216/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":1791.751667908,"data":"Decoded 3,216/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":1944.055510968,"data":"Decoded 3,528/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":1944.274215059,"data":"Decoded 3,528/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":2096.635485842,"data":"Decoded 3,840/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":2096.849374162,"data":"Decoded 3,840/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":2251.451629134,"data":"Decoded 4,176/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":2251.667697864,"data":"Decoded 4,176/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":2394.210674488,"data":"Decoded 4,488/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":2394.425474617,"data":"Decoded 4,488/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":2546.163630523,"data":"Decoded 4,800/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":2546.378610269,"data":"Decoded 4,800/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":2710.95556143,"data":"Decoded 5,136/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":2711.170773288,"data":"Decoded 5,136/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":2746.794437981,"data":"Decoded 5,375/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":2746.797520837,"data":"🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /usr/local/lib/python3.13/dist-packages/safe/trainer/model.py.\n"}
+,{"stream_name":"stdout","time":2746.797544004,"data":"🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /usr/local/lib/python3.13/dist-packages/safe/trainer/model.py.\n"}
+,{"stream_name":"stdout","time":2746.797549377,"data":"🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /usr/local/lib/python3.13/dist-packages/safe/trainer/model.py.\n"}
+,{"stream_name":"stdout","time":2746.797553965,"data":"🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /usr/local/lib/python3.13/dist-packages/safe/trainer/model.py.\n"}
+,{"stream_name":"stdout","time":2747.007519434,"data":"Decoded 5,375/5,375 fingerprint/formula inputs\n"}
+,{"stream_name":"stdout","time":2747.007550275,"data":"🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /usr/local/lib/python3.13/dist-packages/safe/trainer/model.py.\n"}
+,{"stream_name":"stdout","time":2747.007556781,"data":"🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /usr/local/lib/python3.13/dist-packages/safe/trainer/model.py.\n"}
+,{"stream_name":"stdout","time":2747.007561585,"data":"🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /usr/local/lib/python3.13/dist-packages/safe/trainer/model.py.\n"}
+,{"stream_name":"stdout","time":2747.007597528,"data":"🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in /usr/local/lib/python3.13/dist-packages/safe/trainer/model.py.\n"}
+,{"stream_name":"stdout","time":3274.058519192,"data":"Verified 400 molecules and 10,000 candidates in /kaggle/working/casmi_inference/submission.csv\n"}
+,{"stream_name":"stdout","time":3274.264327907,"data":"Verified 400 molecules and 10,000 candidates in /kaggle/working/casmi_inference/submission.csv\n"}
+,{"stream_name":"stdout","time":3276.58572487,"data":"CASMI_SUBMISSION_READY {\"submission\": \"/kaggle/working/casmi_inference/submission.csv\", \"submission_sha256\": \"906836ebb0e877fa6578ba6fc9dfbc5c83d8d2743d03fd0bd5ee4d853d4bcb57\", \"rows\": 400, \"candidate_count\": 10000, \"min_candidates_per_molecule\": 25, \"max_candidates_per_molecule\": 25, \"molecules_with_25_candidates\": 400, \"valid_smiles_and_unique_tautomer_connectivity\": true, \"exact_sample_order\": true, \"settings\": {\"test_sha256\": \"2fa29c4aa06e93b48e0cd6619fd2de3f4e956f0019d242141678b7287f2b43e0\", \"training_sha256\": \"9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98\", \"sample_sha256\": \"34c45718efeb03b9d130c7f1ed5a1a72f92c8818479a49d5feef08b5a9f18e04\", \"fingerprints_sha256\": \"b1b7ac1c01c863b89bd3a03d31f2c918eebee1e802fee7866ce84c4170042029\", \"encoder_sha256\": \"2e59c6b8e7c1503f802903ba68bc0c4176318bfa45262e71c084417c7acdd500\", \"decoder_sha256\": \"e6ac34e9b1767b130ae4d51e39c0fc8921c3ca458d3b69d514ba636ee7883e55\", \"formula_limit\": 5, \"fingerprints_per_molecule\": 3, \"seed\": 42, \"samples_per_prompt\": 24, \"decoder_batch_size\": 24, \"rdkit\": \"2026.03.3\", \"device\": \"cuda\"}, \"test_spectra\": 1213, \"decoded_prompts\": 5375, \"prompts\": 5375, \"decoding_draws\": 129000, \"candidate_within_15_ppm\": 301, \"first_candidate_within_15_ppm\": 296, \"method\": \"Neutral adduct-corrected measured masses; official training formula counts and de novo formulas; fragment support; MS-GPT generation from aggregate/representative widened fingerprints; Tanimoto and exact-mass ranking.\", \"official_sources\": [\"https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/overview\", \"https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/rules\", \"https://www.kaggle.com/code/metric/casmi-mean-reciprocal-rank\"], \"seconds\": 3180.21013626}\n"}
+,{"stream_name":"stderr","time":3279.157046762,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3279.157082565,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3279.321104792,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3279.321151949,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3280.197052252,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3280.28072201,"data":"[NbConvertApp] Writing 71697 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3283.120035128,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3283.668527384,"data":"[NbConvertApp] Writing 365100 bytes to __results__.html\n"}
+]

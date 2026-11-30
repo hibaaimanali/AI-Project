@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "exit_code": 17,
+  "interrupt_after_step": 3,
+  "fallback_checkpoint_step": 4,
+  "final_step": 6,
+  "identical_model_optimizer_ema_and_rng": true
+}

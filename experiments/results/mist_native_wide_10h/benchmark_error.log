@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "spectrum_encoder_module\wide_native_benchmark.py", line 173, in <module>
+    main()
+    ~~~~^^
+  File "spectrum_encoder_module\wide_native_benchmark.py", line 169, in main
+    (worker if args.worker else benchmark)(args)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "spectrum_encoder_module\wide_native_benchmark.py", line 141, in benchmark
+    raise RuntimeError("No eager batch size passed the GPU headroom test")
+RuntimeError: No eager batch size passed the GPU headroom test

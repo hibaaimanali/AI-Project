@@ -1,0 +1,64 @@
+{
+  "threshold": 0.4,
+  "spectra": 1004,
+  "tanimoto": 0.5249956498787801,
+  "precision": 0.7360876657819562,
+  "recall": 0.6106972145749247,
+  "predicted_bits": 37.75,
+  "true_bits": 45.993027888446214,
+  "per_adduct": {
+    "[M+H]+": {
+      "spectra": 438,
+      "tanimoto": 0.551157401025234,
+      "precision": 0.7643387265375632,
+      "recall": 0.6343292845076892,
+      "predicted_bits": 38.13926940639269,
+      "true_bits": 46.381278538812786
+    },
+    "[M+K]+": {
+      "spectra": 9,
+      "tanimoto": 0.2406254492696368,
+      "precision": 0.43573686747317125,
+      "recall": 0.3354774340698453,
+      "predicted_bits": 34.333333333333336,
+      "true_bits": 41.44444444444444
+    },
+    "[M+NH4]+": {
+      "spectra": 9,
+      "tanimoto": 0.5656760321782441,
+      "precision": 0.722560469654729,
+      "recall": 0.6518262998635329,
+      "predicted_bits": 46.888888888888886,
+      "true_bits": 53.0
+    },
+    "[M+Na]+": {
+      "spectra": 35,
+      "tanimoto": 0.43580437093849056,
+      "precision": 0.6281424469291638,
+      "recall": 0.523821043639532,
+      "predicted_bits": 39.17142857142857,
+      "true_bits": 47.457142857142856
+    },
+    "[M-H2O+H]+": {
+      "spectra": 7,
+      "tanimoto": 0.301919614929509,
+      "precision": 0.4918480512721242,
+      "recall": 0.4115742288092518,
+      "predicted_bits": 35.0,
+      "true_bits": 40.57142857142857
+    },
+    "[M-H]-": {
+      "spectra": 506,
+      "tanimoto": 0.515939500412763,
+      "precision": 0.7280613758617678,
+      "recall": 0.6031685515502128,
+      "predicted_bits": 37.25098814229249,
+      "true_bits": 45.58695652173913
+    }
+  },
+  "teacher_minus_student_tanimoto": 0.0005879503289573096,
+  "within_teacher_margin": true,
+  "threshold_source": "CPU student validation",
+  "parameters": 39005732,
+  "checkpoint": "spectrum_encoder_module\\artifacts\\mist_distill_expand\\fallback_codebook\\student.ckpt"
+}

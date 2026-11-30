@@ -1,0 +1,58 @@
+{
+  "config": {
+    "batch_size": 256,
+    "compile_backend": "eager",
+    "data": {
+      "bytes": 3033286496,
+      "modified_ns": 1794242106357717700,
+      "path": "spectrum_encoder_module\\artifacts\\train.parquet"
+    },
+    "decoder_batch_size": 32,
+    "decoder_checkpoint": {
+      "bytes": 600506954,
+      "modified_ns": 1794239783552847000,
+      "path": "SMILES_decoder_module\\MS-GPT\\ms_gpt_mlm.pt"
+    },
+    "device": "cuda",
+    "generation": "cuda_graph",
+    "gpu": "NVIDIA GeForce RTX 4060",
+    "mist_checkpoint": {
+      "bytes": 289222619,
+      "modified_ns": 1794500909987775700,
+      "path": "mist_msg_noaug.ckpt"
+    },
+    "reuse_candidates": "exact_conditioning",
+    "samples": 4,
+    "seed": 42,
+    "source_rows": 2539608,
+    "target_rows": 1536,
+    "threshold": 0.2,
+    "torch": "2.10.0+cu128"
+  },
+  "progress": {
+    "next_row": 1536,
+    "totals": {
+      "status.evaluated": 1499,
+      "encoded": 1499,
+      "fingerprint.tanimoto": 283.160740971808,
+      "fingerprint.precision": 550.5,
+      "fingerprint.recall": 451.4354234572475,
+      "fingerprint.predicted_bits": 47968.0,
+      "fingerprint.true_bits": 63077.0,
+      "predicted.top1": 0,
+      "predicted.recovered": 0,
+      "predicted.has_formula_match": 145,
+      "predicted.valid_samples": 3903,
+      "oracle.top1": 1295,
+      "oracle.recovered": 1313,
+      "oracle.has_formula_match": 1467,
+      "oracle.valid_samples": 5959,
+      "status.no_assigned_fragments": 18,
+      "status.unsupported_formula": 15,
+      "status.unsupported_adduct": 4
+    },
+    "elapsed_seconds": 291.0775271000166,
+    "peak_cuda_bytes": 2574597632
+  },
+  "stored_readings": 1536
+}

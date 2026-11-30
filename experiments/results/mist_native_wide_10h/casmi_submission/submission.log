@@ -1,0 +1,23 @@
+🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in .venv\Lib\site-packages\safe\trainer\model.py.
+Inferred measured-mass hypotheses for 50/400 molecules
+Inferred measured-mass hypotheses for 100/400 molecules
+Inferred measured-mass hypotheses for 150/400 molecules
+Inferred measured-mass hypotheses for 200/400 molecules
+Inferred measured-mass hypotheses for 250/400 molecules
+Inferred measured-mass hypotheses for 300/400 molecules
+Inferred measured-mass hypotheses for 350/400 molecules
+Inferred measured-mass hypotheses for 400/400 molecules
+Decoded 336/5,375 fingerprint/formula inputs
+Decoded 648/5,375 fingerprint/formula inputs
+Decoded 960/5,375 fingerprint/formula inputs
+Decoded 1,296/5,375 fingerprint/formula inputs
+Decoded 1,608/5,375 fingerprint/formula inputs
+Decoded 1,920/5,375 fingerprint/formula inputs
+Decoded 2,256/5,375 fingerprint/formula inputs
+Decoded 2,568/5,375 fingerprint/formula inputs
+Decoded 2,880/5,375 fingerprint/formula inputs
+Decoded 3,216/5,375 fingerprint/formula inputs
+🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in .venv\Lib\site-packages\safe\trainer\model.py.
+🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in .venv\Lib\site-packages\safe\trainer\model.py.
+🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in .venv\Lib\site-packages\safe\trainer\model.py.
+🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in .venv\Lib\site-packages\safe\trainer\model.py.

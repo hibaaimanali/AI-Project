@@ -174,12 +174,13 @@ def _target(smiles):
     return np.packbits(fingerprint_array(MORGAN.GetFingerprint(achiral_molecule(smiles or ""))))
 
 
-def _prepare_chunk(rows):
+def _prepare_chunk(rows, *, include_positions=False):
     records = np.empty(len(rows), dtype=DTYPE)
     records[...] = 0
     skipped, used = Counter(), Counter()
+    positions = []
     count = 0
-    for row in rows:
+    for position, row in enumerate(rows):
         feature, reason = spectrum_to_mist(row)
         if reason:
             skipped[reason] += 1
@@ -203,8 +204,11 @@ def _prepare_chunk(rows):
         record["length"] = size
         record["target"] = target
         used[row["adduct"]] += 1
+        if include_positions:
+            positions.append(position)
         count += 1
-    return records[:count], skipped, used
+    result = records[:count], skipped, used
+    return (*result, positions) if include_positions else result
 
 
 def _chunk_rows(data, indices):

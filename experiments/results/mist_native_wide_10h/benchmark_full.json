@@ -1,0 +1,110 @@
+{
+  "results": [
+    {
+      "mode": "full",
+      "batch_size": 128,
+      "paired_per_batch": 16,
+      "measured_steps": 24,
+      "spectra_per_second": 1447.0808606063465,
+      "seconds": 2.122894499974791,
+      "compile_and_eval_seconds": 39.380178799969144,
+      "warmup_and_backward_seconds": 110.76723589998437,
+      "final_loss": 0.9060225486755371,
+      "warmup_loss": 0.9046784043312073,
+      "widening_max_absolute_fp32_delta": 1.1920928955078125e-06,
+      "compiled_prediction_parity": {
+        "max_abs": 0.01953125,
+        "mean_abs": 4.5406042772810906e-05,
+        "locked_fingerprint_agreement": 0.9999771118164062
+      },
+      "peak_allocated_gib": 2.542229652404785,
+      "peak_reserved_gib": 2.859375,
+      "total_device_gib": 7.99560546875,
+      "adequate_headroom": true,
+      "rank_ledger": {
+        "target_stored_learned_scalars": 72298020,
+        "inherited_active_scalars": 27376896,
+        "adapter_scalars": 292162,
+        "added_residual_scalars": 44628962,
+        "stored_learned_scalars": 72298020,
+        "inherited_effective_dense_scalars": 70892800,
+        "effective_dense_scalars": 115813924,
+        "layers": [
+          {
+            "block": "Block 3 attention",
+            "layer": 0,
+            "rank": 2098,
+            "input_width": 1024,
+            "output_width": 1024,
+            "learned_scalars": 4301874
+          },
+          {
+            "block": "Block 3 attention",
+            "layer": 1,
+            "rank": 2098,
+            "input_width": 1024,
+            "output_width": 1024,
+            "learned_scalars": 4301874
+          },
+          {
+            "block": "Block 3 attention",
+            "layer": 2,
+            "rank": 2098,
+            "input_width": 1024,
+            "output_width": 1024,
+            "learned_scalars": 4301874
+          },
+          {
+            "block": "Block 3 attention",
+            "layer": 3,
+            "rank": 2098,
+            "input_width": 1024,
+            "output_width": 1024,
+            "learned_scalars": 4301874
+          },
+          {
+            "block": "Block 4 unfolding",
+            "layer": 0,
+            "rank": 2131,
+            "input_width": 1024,
+            "output_width": 256,
+            "learned_scalars": 2732115
+          },
+          {
+            "block": "Block 4 unfolding",
+            "layer": 1,
+            "rank": 2108,
+            "input_width": 1024,
+            "output_width": 512,
+            "learned_scalars": 3242556
+          },
+          {
+            "block": "Block 4 unfolding",
+            "layer": 2,
+            "rank": 2098,
+            "input_width": 1024,
+            "output_width": 1024,
+            "learned_scalars": 4301874
+          },
+          {
+            "block": "Block 4 unfolding",
+            "layer": 3,
+            "rank": 2098,
+            "input_width": 1024,
+            "output_width": 2048,
+            "learned_scalars": 6451250
+          },
+          {
+            "block": "Block 4 unfolding",
+            "layer": 4,
+            "rank": 2087,
+            "input_width": 1024,
+            "output_width": 4096,
+            "learned_scalars": 10693671
+          }
+        ],
+        "difference_from_target": 0
+      }
+    }
+  ]
+}

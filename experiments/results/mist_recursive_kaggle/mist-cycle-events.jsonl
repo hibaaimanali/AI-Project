@@ -1,0 +1,154 @@
+{"event": "MIST_RUN_START", "training": 2265688, "validation": 8192, "batch": 1024, "devices": ["Tesla T4", "Tesla T4"]}
+{"event": "MIST_INITIAL_VALIDATION", "tanimoto": 0.3715837423203478, "threshold": 0.4, "spectra": 8192}
+{"event": "MIST_DISTILL_START", "cycle": 1, "denominator": 3, "student_parameters": 48199223, "parent_score": 0.3715837423203478, "minimum_score": 0.3530045552043304}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 1, "skipped": 0, "loss": 0.9074349403381348, "spectra_per_second": 31.4}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 25, "skipped": 0, "loss": 0.8734992146492004, "spectra_per_second": 76.6}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 213, "skipped": 0, "loss": 0.8381274938583374, "spectra_per_second": 343.7}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 646, "skipped": 0, "loss": 0.8167750239372253, "spectra_per_second": 707.4}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 1093, "skipped": 0, "loss": 0.8283153772354126, "spectra_per_second": 906.1}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 1540, "skipped": 0, "loss": 0.8483742475509644, "spectra_per_second": 1027.1}
+{"event": "MIST_PHASE_END", "phase": "distill", "updates": 1816, "skipped": 0, "spectra": 1859584, "elapsed": 1720.5, "minimum_student_spectra": 98304}
+{"event": "MIST_DISTILL_DECISION", "cycle": 1, "accepted": true, "enough_training": true, "ratio": 0.9963083788672771, "tanimoto": 0.37021199592462173, "threshold": 0.4, "spectra": 8192}
+{"event": "MIST_REGROW_PARITY", "cycle": 1, "max_abs_delta": 1.9669532775878906e-06}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 1, "skipped": 0, "loss": 0.8588348031044006, "spectra_per_second": 1024.0}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 551, "skipped": 0, "loss": 0.8426347374916077, "spectra_per_second": 1873.3}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 1101, "skipped": 0, "loss": 0.8467444777488708, "spectra_per_second": 1873.8}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 1650, "skipped": 0, "loss": 0.8301181793212891, "spectra_per_second": 1873.5}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 2199, "skipped": 0, "loss": 0.7700537443161011, "spectra_per_second": 1873.5}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 2748, "skipped": 0, "loss": 0.8006964921951294, "spectra_per_second": 1873.0}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 3297, "skipped": 0, "loss": 0.8018261194229126, "spectra_per_second": 1872.7}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 3845, "skipped": 0, "loss": 0.8092626929283142, "spectra_per_second": 1872.3}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 4393, "skipped": 0, "loss": 0.7962911128997803, "spectra_per_second": 1871.9}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 4941, "skipped": 0, "loss": 0.7885382175445557, "spectra_per_second": 1871.5}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 5489, "skipped": 0, "loss": 0.8041987419128418, "spectra_per_second": 1871.3}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 6037, "skipped": 0, "loss": 0.8146691918373108, "spectra_per_second": 1871.1}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 6585, "skipped": 0, "loss": 0.8139192461967468, "spectra_per_second": 1870.8}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 7133, "skipped": 0, "loss": 0.7767572402954102, "spectra_per_second": 1870.6}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 7681, "skipped": 0, "loss": 0.8108699321746826, "spectra_per_second": 1870.5}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 8229, "skipped": 0, "loss": 0.7715842723846436, "spectra_per_second": 1870.3}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 8777, "skipped": 0, "loss": 0.7426813244819641, "spectra_per_second": 1870.1}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 9325, "skipped": 0, "loss": 0.7849674224853516, "spectra_per_second": 1870.0}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 9873, "skipped": 0, "loss": 0.7430596947669983, "spectra_per_second": 1869.8}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 10421, "skipped": 0, "loss": 0.7723761200904846, "spectra_per_second": 1869.8}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 10969, "skipped": 0, "loss": 0.7150081992149353, "spectra_per_second": 1869.7}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 11517, "skipped": 0, "loss": 0.743664026260376, "spectra_per_second": 1869.6}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 12065, "skipped": 0, "loss": 0.7428030371665955, "spectra_per_second": 1869.5}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 12612, "skipped": 0, "loss": 0.7308584451675415, "spectra_per_second": 1869.3}
+{"event": "MIST_PHASE_END", "phase": "expanded", "updates": 12992, "skipped": 0, "spectra": 13303808, "elapsed": 7117.0, "minimum_student_spectra": 98304}
+{"event": "MIST_CYCLE_DECISION", "cycle": 1, "advanced": true, "student_accepted": true, "next_denominator": 3, "tanimoto": 0.37254363498913623, "threshold": 0.4, "spectra": 8192}
+{"event": "MIST_CHECKPOINT_RELOAD", "cycle": 1, "tanimoto": 0.37254363498913623, "threshold": 0.4, "spectra": 8192}
+{"event": "MIST_DISTILL_START", "cycle": 2, "denominator": 3, "student_parameters": 48199223, "parent_score": 0.37254363498913623, "minimum_score": 0.3539164532396794}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 1, "skipped": 0, "loss": 0.7908306121826172, "spectra_per_second": 1024.0}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 448, "skipped": 0, "loss": 0.8541557788848877, "spectra_per_second": 1522.7}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 895, "skipped": 0, "loss": 0.8462902307510376, "spectra_per_second": 1523.7}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 1340, "skipped": 0, "loss": 0.7922678589820862, "spectra_per_second": 1521.2}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 1785, "skipped": 0, "loss": 0.836946964263916, "spectra_per_second": 1520.1}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 2232, "skipped": 0, "loss": 0.8232527375221252, "spectra_per_second": 1521.1}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 2678, "skipped": 0, "loss": 0.7931728959083557, "spectra_per_second": 1521.1}
+{"event": "MIST_PHASE_END", "phase": "distill", "updates": 2752, "skipped": 0, "spectra": 2818048, "elapsed": 1852.8, "minimum_student_spectra": 98304}
+{"event": "MIST_DISTILL_DECISION", "cycle": 2, "accepted": true, "enough_training": true, "ratio": 0.9970817644408074, "tanimoto": 0.3714564649061601, "threshold": 0.4, "spectra": 8192}
+{"event": "MIST_REGROW_PARITY", "cycle": 2, "max_abs_delta": 4.112720489501953e-06}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 1, "skipped": 0, "loss": 0.7880245447158813, "spectra_per_second": 1024.0}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 550, "skipped": 0, "loss": 0.7587162852287292, "spectra_per_second": 1871.7}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 1099, "skipped": 0, "loss": 0.7882364392280579, "spectra_per_second": 1872.1}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 1649, "skipped": 0, "loss": 0.7540897130966187, "spectra_per_second": 1872.9}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 2198, "skipped": 0, "loss": 0.7353425025939941, "spectra_per_second": 1872.6}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 2746, "skipped": 0, "loss": 0.8094853758811951, "spectra_per_second": 1871.8}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 3295, "skipped": 0, "loss": 0.7585961222648621, "spectra_per_second": 1871.9}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 3844, "skipped": 0, "loss": 0.7698001265525818, "spectra_per_second": 1871.9}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 4392, "skipped": 0, "loss": 0.7641369104385376, "spectra_per_second": 1871.7}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 4941, "skipped": 0, "loss": 0.7670112252235413, "spectra_per_second": 1871.5}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 5489, "skipped": 0, "loss": 0.7381916046142578, "spectra_per_second": 1871.3}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 6038, "skipped": 0, "loss": 0.7431950569152832, "spectra_per_second": 1871.3}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 6585, "skipped": 0, "loss": 0.7449334859848022, "spectra_per_second": 1870.8}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 7133, "skipped": 0, "loss": 0.7034105658531189, "spectra_per_second": 1870.6}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 7681, "skipped": 0, "loss": 0.6947367191314697, "spectra_per_second": 1870.4}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 8229, "skipped": 0, "loss": 0.7655952572822571, "spectra_per_second": 1870.3}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 8777, "skipped": 0, "loss": 0.7398936152458191, "spectra_per_second": 1870.1}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 9325, "skipped": 0, "loss": 0.7191310524940491, "spectra_per_second": 1870.0}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 9873, "skipped": 0, "loss": 0.7398602366447449, "spectra_per_second": 1869.9}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 10421, "skipped": 0, "loss": 0.7532980442047119, "spectra_per_second": 1869.8}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 10968, "skipped": 0, "loss": 0.7660067677497864, "spectra_per_second": 1869.5}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 11515, "skipped": 0, "loss": 0.7560715079307556, "spectra_per_second": 1869.4}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 12063, "skipped": 0, "loss": 0.7589746117591858, "spectra_per_second": 1869.3}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 12610, "skipped": 0, "loss": 0.7307572364807129, "spectra_per_second": 1869.2}
+{"event": "MIST_PHASE_END", "phase": "expanded", "updates": 12984, "skipped": 0, "spectra": 13295616, "elapsed": 7113.5, "minimum_student_spectra": 98304}
+{"event": "MIST_CYCLE_DECISION", "cycle": 2, "advanced": true, "student_accepted": true, "next_denominator": 3, "tanimoto": 0.37298383852012906, "threshold": 0.4, "spectra": 8192}
+{"event": "MIST_CHECKPOINT_RELOAD", "cycle": 2, "tanimoto": 0.37298383852012906, "threshold": 0.4, "spectra": 8192}
+{"event": "MIST_DISTILL_START", "cycle": 3, "denominator": 3, "student_parameters": 48199223, "parent_score": 0.37298383852012906, "minimum_score": 0.3543346465941226}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 1, "skipped": 0, "loss": 0.7858706712722778, "spectra_per_second": 1024.0}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 447, "skipped": 0, "loss": 0.7660238742828369, "spectra_per_second": 1522.0}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 893, "skipped": 0, "loss": 0.7802945375442505, "spectra_per_second": 1522.0}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 1339, "skipped": 0, "loss": 0.8031526803970337, "spectra_per_second": 1521.5}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 1784, "skipped": 0, "loss": 0.7770982384681702, "spectra_per_second": 1520.7}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 2231, "skipped": 0, "loss": 0.7594401836395264, "spectra_per_second": 1521.2}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 2677, "skipped": 0, "loss": 0.7469922304153442, "spectra_per_second": 1520.9}
+{"event": "MIST_PHASE_END", "phase": "distill", "updates": 2760, "skipped": 0, "spectra": 2826240, "elapsed": 1858.2, "minimum_student_spectra": 98304}
+{"event": "MIST_DISTILL_DECISION", "cycle": 3, "accepted": true, "enough_training": true, "ratio": 0.9971964731503843, "tanimoto": 0.37193816831436516, "threshold": 0.4, "spectra": 8192}
+{"event": "MIST_REGROW_PARITY", "cycle": 3, "max_abs_delta": 3.039836883544922e-06}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 1, "skipped": 0, "loss": 0.7928582429885864, "spectra_per_second": 1024.0}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 551, "skipped": 0, "loss": 0.7357693314552307, "spectra_per_second": 1873.4}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 1100, "skipped": 0, "loss": 0.7358646392822266, "spectra_per_second": 1872.8}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 1650, "skipped": 0, "loss": 0.7640142440795898, "spectra_per_second": 1873.3}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 2199, "skipped": 0, "loss": 0.7136558294296265, "spectra_per_second": 1872.9}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 2747, "skipped": 0, "loss": 0.7655556797981262, "spectra_per_second": 1872.4}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 3295, "skipped": 0, "loss": 0.7562341094017029, "spectra_per_second": 1872.1}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 3844, "skipped": 0, "loss": 0.7762426137924194, "spectra_per_second": 1872.0}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 4392, "skipped": 0, "loss": 0.7345072627067566, "spectra_per_second": 1871.7}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 4940, "skipped": 0, "loss": 0.7202281951904297, "spectra_per_second": 1871.4}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 5488, "skipped": 0, "loss": 0.7776217460632324, "spectra_per_second": 1871.2}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 6036, "skipped": 0, "loss": 0.6925966143608093, "spectra_per_second": 1871.0}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 6584, "skipped": 0, "loss": 0.7497986555099487, "spectra_per_second": 1870.8}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 7132, "skipped": 0, "loss": 0.7309030294418335, "spectra_per_second": 1870.5}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 7680, "skipped": 0, "loss": 0.694767951965332, "spectra_per_second": 1870.4}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 8228, "skipped": 0, "loss": 0.7328835725784302, "spectra_per_second": 1870.3}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 8776, "skipped": 0, "loss": 0.6812649369239807, "spectra_per_second": 1870.2}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 9324, "skipped": 0, "loss": 0.7255439758300781, "spectra_per_second": 1870.1}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 9872, "skipped": 0, "loss": 0.7250942587852478, "spectra_per_second": 1870.0}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 10420, "skipped": 0, "loss": 0.74021315574646, "spectra_per_second": 1869.9}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 10968, "skipped": 0, "loss": 0.7047767639160156, "spectra_per_second": 1869.7}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 11516, "skipped": 0, "loss": 0.6837371587753296, "spectra_per_second": 1869.6}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 12064, "skipped": 0, "loss": 0.6854100823402405, "spectra_per_second": 1869.6}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 12612, "skipped": 0, "loss": 0.6804606914520264, "spectra_per_second": 1869.5}
+{"event": "MIST_PHASE_END", "phase": "expanded", "updates": 12984, "skipped": 0, "spectra": 13295616, "elapsed": 7112.1, "minimum_student_spectra": 98304}
+{"event": "MIST_CYCLE_DECISION", "cycle": 3, "advanced": true, "student_accepted": true, "next_denominator": 3, "tanimoto": 0.3732252647391655, "threshold": 0.4, "spectra": 8192}
+{"event": "MIST_CHECKPOINT_RELOAD", "cycle": 3, "tanimoto": 0.3732252647391655, "threshold": 0.4, "spectra": 8192}
+{"event": "MIST_DISTILL_START", "cycle": 4, "denominator": 3, "student_parameters": 48199223, "parent_score": 0.3732252647391655, "minimum_score": 0.35456400150220724}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 1, "skipped": 0, "loss": 0.7276609539985657, "spectra_per_second": 1024.0}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 447, "skipped": 0, "loss": 0.7601111531257629, "spectra_per_second": 1518.7}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 894, "skipped": 0, "loss": 0.7502952814102173, "spectra_per_second": 1522.0}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 1339, "skipped": 0, "loss": 0.7533833384513855, "spectra_per_second": 1520.3}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 1787, "skipped": 0, "loss": 0.8019090890884399, "spectra_per_second": 1521.8}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 2233, "skipped": 0, "loss": 0.7286315560340881, "spectra_per_second": 1521.4}
+{"event": "MIST_PHASE_PROGRESS", "phase": "distill", "updates": 2679, "skipped": 0, "loss": 0.7474608421325684, "spectra_per_second": 1521.3}
+{"event": "MIST_PHASE_END", "phase": "distill", "updates": 2760, "skipped": 0, "spectra": 2826240, "elapsed": 1858.1, "minimum_student_spectra": 98304}
+{"event": "MIST_DISTILL_DECISION", "cycle": 4, "accepted": true, "enough_training": true, "ratio": 0.9966958376641656, "tanimoto": 0.3719920678766325, "threshold": 0.4, "spectra": 8192}
+{"event": "MIST_REGROW_PARITY", "cycle": 4, "max_abs_delta": 3.0994415283203125e-06}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 1, "skipped": 0, "loss": 0.7043190002441406, "spectra_per_second": 1024.0}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 550, "skipped": 0, "loss": 0.7158054113388062, "spectra_per_second": 1872.9}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 1099, "skipped": 0, "loss": 0.7111878395080566, "spectra_per_second": 1872.9}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 1648, "skipped": 0, "loss": 0.7329043745994568, "spectra_per_second": 1872.6}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 2196, "skipped": 0, "loss": 0.7773969173431396, "spectra_per_second": 1872.0}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 2744, "skipped": 0, "loss": 0.7034252882003784, "spectra_per_second": 1871.4}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 3293, "skipped": 0, "loss": 0.7103005647659302, "spectra_per_second": 1871.3}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 3841, "skipped": 0, "loss": 0.7445263862609863, "spectra_per_second": 1871.1}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 4389, "skipped": 0, "loss": 0.7322165369987488, "spectra_per_second": 1870.9}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 4936, "skipped": 0, "loss": 0.7068960070610046, "spectra_per_second": 1870.4}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 5484, "skipped": 0, "loss": 0.7101374268531799, "spectra_per_second": 1870.1}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 6032, "skipped": 0, "loss": 0.6972962021827698, "spectra_per_second": 1869.9}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 6579, "skipped": 0, "loss": 0.745986819267273, "spectra_per_second": 1869.6}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 7126, "skipped": 0, "loss": 0.7046147584915161, "spectra_per_second": 1869.4}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 7674, "skipped": 0, "loss": 0.7022861242294312, "spectra_per_second": 1869.2}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 8222, "skipped": 0, "loss": 0.6944047808647156, "spectra_per_second": 1869.2}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 8770, "skipped": 0, "loss": 0.7184122800827026, "spectra_per_second": 1869.1}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 9318, "skipped": 0, "loss": 0.6767409443855286, "spectra_per_second": 1869.1}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 9866, "skipped": 0, "loss": 0.7392683625221252, "spectra_per_second": 1869.0}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 10413, "skipped": 0, "loss": 0.7160529494285583, "spectra_per_second": 1868.9}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 10961, "skipped": 0, "loss": 0.7139279842376709, "spectra_per_second": 1868.9}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 11509, "skipped": 0, "loss": 0.6862125992774963, "spectra_per_second": 1868.8}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 12057, "skipped": 0, "loss": 0.6740522980690002, "spectra_per_second": 1868.8}
+{"event": "MIST_PHASE_PROGRESS", "phase": "expanded", "updates": 12604, "skipped": 0, "loss": 0.7061739563941956, "spectra_per_second": 1868.7}
+{"event": "MIST_PHASE_END", "phase": "expanded", "updates": 12984, "skipped": 0, "spectra": 13295616, "elapsed": 7115.0, "minimum_student_spectra": 98304}
+{"event": "MIST_CYCLE_DECISION", "cycle": 4, "advanced": false, "student_accepted": true, "next_denominator": 3, "tanimoto": 0.3719806022930605, "threshold": 0.4, "spectra": 8192}
+{"event": "MIST_CHECKPOINT_RELOAD", "cycle": 4, "tanimoto": 0.3732252647391655, "threshold": 0.4, "spectra": 8192}
+{"event": "MIST_RUN_COMPLETE", "rehearsal": false, "elapsed_seconds": 35873.0, "tanimoto": 0.3732252647391655, "threshold": 0.4, "spectra": 8192}

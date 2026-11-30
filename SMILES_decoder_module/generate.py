@@ -1,7 +1,6 @@
 import argparse
 from collections import Counter
 from functools import lru_cache
-from itertools import batched
 from pathlib import Path
 import sys
 
@@ -180,7 +179,9 @@ class MSGPTDecoder:
                 num_samples=samples,
             ).cpu().tolist()
 
-        return list(batched(token_batches, samples, strict=True))
+        if len(token_batches) != len(formulas) * samples:
+            raise RuntimeError("MS-GPT returned an incomplete group of samples")
+        return [token_batches[start:start + samples] for start in range(0, len(token_batches), samples)]
 
     def _rank_samples(self, token_batches, formula):
         return rank_candidates(

@@ -1,0 +1,6 @@
+{
+  "stage": "complete",
+  "checkpoint": "spectrum_encoder_module\\artifacts\\mist_native_wide_10h\\selected.ckpt",
+  "report": "spectrum_encoder_module\\artifacts\\mist_native_wide_10h\\test_report.json",
+  "competition_fingerprints": "spectrum_encoder_module\\artifacts\\mist_native_wide_10h\\competition_fingerprints.npz"
+}

@@ -1,0 +1,1 @@
+{"step": 33922, "mode": "residual_tail", "passed": true, "compiled_l2": 2.254361391067505, "eager_l2": 2.2596969604492188, "sampled_gradient_cosine": 0.999981164932251, "absolute_loss_delta": 2.2530555725097656e-05}

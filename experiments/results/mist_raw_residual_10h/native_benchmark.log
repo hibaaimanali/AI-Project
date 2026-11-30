@@ -1,0 +1,1 @@
+Benchmark batch 48 | {'control': 774.4036366418934, 'residual': 657.182923931316} | peak CUDA 2.25 GiB | parity 0

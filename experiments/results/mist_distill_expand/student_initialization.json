@@ -1,0 +1,46 @@
+{
+  "teacher": {
+    "path": "spectrum_encoder_module\\artifacts\\mist_casmi_9h\\mist_finetuned.ckpt",
+    "bytes": 289230116,
+    "modified_ns": 1794995754571840500
+  },
+  "retained_layers": [
+    0,
+    2,
+    3
+  ],
+  "candidates": [
+    {
+      "retained_layers": [
+        1,
+        2,
+        3
+      ],
+      "tanimoto": 0.2043213512491638
+    },
+    {
+      "retained_layers": [
+        0,
+        2,
+        3
+      ],
+      "tanimoto": 0.34822778661263293
+    },
+    {
+      "retained_layers": [
+        0,
+        1,
+        3
+      ],
+      "tanimoto": 0.32608393634654337
+    },
+    {
+      "retained_layers": [
+        0,
+        1,
+        2
+      ],
+      "tanimoto": 0.06902024779533848
+    }
+  ]
+}

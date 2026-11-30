@@ -1,0 +1,18 @@
+{
+  "stage": "training",
+  "settings": {
+    "batch_size": 64,
+    "seconds_budget": 32400.0,
+    "learning_rate": 1e-05,
+    "ema_decay": 0.9995,
+    "seed": 42
+  },
+  "training_seconds": 4775.964975700015,
+  "optimizer_steps": 89835,
+  "spectrum_exposures": 5749405,
+  "usable_spectra": 786107,
+  "completed_passes": 7.313768990735358,
+  "seconds_remaining": 27624.035022099968,
+  "spectra_per_second": 1203.8205952624908,
+  "last_loss": 1.4490960836410522
+}

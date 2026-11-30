@@ -1,0 +1,39 @@
+{
+  "submission": "spectrum_encoder_module\\artifacts\\mist_native_wide_10h\\casmi_submission\\submission.csv",
+  "submission_sha256": "2ad76ecc57997d2051ec915182e47058163a4661435db266b1e33e366226a86c",
+  "rows": 400,
+  "candidate_count": 10000,
+  "min_candidates_per_molecule": 25,
+  "max_candidates_per_molecule": 25,
+  "molecules_with_25_candidates": 400,
+  "valid_smiles_and_unique_tautomer_connectivity": true,
+  "exact_sample_order": true,
+  "settings": {
+    "test_sha256": "2fa29c4aa06e93b48e0cd6619fd2de3f4e956f0019d242141678b7287f2b43e0",
+    "training_sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98",
+    "sample_sha256": "34c45718efeb03b9d130c7f1ed5a1a72f92c8818479a49d5feef08b5a9f18e04",
+    "fingerprints_sha256": "a2ffa9be9d093019e12b90673e1e41ffe5acabededcda74edf94f888fbc2ce1e",
+    "encoder_sha256": "c3a385574c8a5e0a1f794f51533ed5900154ce30a22cc7bea42e8795cc22cf2b",
+    "decoder_sha256": "e6ac34e9b1767b130ae4d51e39c0fc8921c3ca458d3b69d514ba636ee7883e55",
+    "formula_limit": 5,
+    "fingerprints_per_molecule": 3,
+    "seed": 42,
+    "samples_per_prompt": 24,
+    "decoder_batch_size": 24,
+    "rdkit": "2026.03.3",
+    "device": "cuda"
+  },
+  "test_spectra": 1213,
+  "decoded_prompts": 5375,
+  "prompts": 5375,
+  "decoding_draws": 129000,
+  "candidate_within_15_ppm": 300,
+  "first_candidate_within_15_ppm": 293,
+  "method": "Neutral adduct-corrected measured masses; official training formula counts and de novo formulas; fragment support; MS-GPT generation from aggregate/representative widened fingerprints; Tanimoto and exact-mass ranking.",
+  "official_sources": [
+    "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/overview",
+    "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/rules",
+    "https://www.kaggle.com/code/metric/casmi-mean-reciprocal-rank"
+  ],
+  "seconds": 972.8857317999937
+}

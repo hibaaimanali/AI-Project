@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "spectrum_encoder_module\wide_native_benchmark.py", line 173, in <module>
+    main()
+    ~~~~^^
+  File "spectrum_encoder_module\wide_native_benchmark.py", line 169, in main
+    (worker if args.worker else benchmark)(args)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "spectrum_encoder_module\wide_native_benchmark.py", line 100, in worker
+    result = initialized(args, data, size, args.worker, device)
+  File "spectrum_encoder_module\wide_native_benchmark.py", line 51, in initialized
+    raise RuntimeError(f"Function-preserving widening failed: max abs delta {widening_error}")
+RuntimeError: Function-preserving widening failed: max abs delta 0.00012546777725219727
+eager 48 710.0645548719324
+eager 64 866.8013068163121
+eager 96 1038.4983602235375
+eager 128 1150.274832188721

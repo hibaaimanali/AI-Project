@@ -1,0 +1,718 @@
+
+2026-11-24T08:36:34.424459+05:00 | attempt 1
+Widened validation | step 0 | Tanimoto 0.36320 | MIST rejected 0.27460 | primary epochs 0
+Training full | batch 128 (112 primary) | first eligible step 60,689
+Widened step 1 | 0.000 primary passes | 13 spectra/s | 10.00 h remaining
+Widened step 675 | 0.033 primary passes | 1233 spectra/s | 9.98 h remaining
+Widened step 1,349 | 0.067 primary passes | 1327 spectra/s | 9.96 h remaining
+Widened step 2,024 | 0.100 primary passes | 1363 spectra/s | 9.95 h remaining
+Widened step 2,699 | 0.133 primary passes | 1381 spectra/s | 9.93 h remaining
+Widened step 3,330 | 0.165 primary passes | 1343 spectra/s | 9.91 h remaining
+Widened step 4,005 | 0.198 primary passes | 1358 spectra/s | 9.90 h remaining
+Widened step 4,680 | 0.231 primary passes | 1369 spectra/s | 9.88 h remaining
+Widened step 5,354 | 0.265 primary passes | 1378 spectra/s | 9.86 h remaining
+Widened step 6,028 | 0.298 primary passes | 1384 spectra/s | 9.85 h remaining
+Widened step 6,698 | 0.331 primary passes | 1365 spectra/s | 9.83 h remaining
+Widened step 7,373 | 0.364 primary passes | 1372 spectra/s | 9.81 h remaining
+Widened step 8,047 | 0.398 primary passes | 1377 spectra/s | 9.79 h remaining
+Widened step 8,722 | 0.431 primary passes | 1382 spectra/s | 9.78 h remaining
+Widened step 9,396 | 0.464 primary passes | 1385 spectra/s | 9.76 h remaining
+Widened validation | step 9,825 | Tanimoto 0.36629 | MIST rejected 0.27591 | primary epochs 0
+Widened step 9,884 | 0.489 primary passes | 1363 spectra/s | 9.74 h remaining
+Widened step 10,556 | 0.522 primary passes | 1367 spectra/s | 9.73 h remaining
+Widened step 11,222 | 0.555 primary passes | 1370 spectra/s | 9.71 h remaining
+Widened step 11,891 | 0.588 primary passes | 1373 spectra/s | 9.69 h remaining
+Widened step 12,557 | 0.621 primary passes | 1376 spectra/s | 9.68 h remaining
+Widened step 13,161 | 0.651 primary passes | 1366 spectra/s | 9.66 h remaining
+Widened step 13,827 | 0.684 primary passes | 1368 spectra/s | 9.64 h remaining
+Widened step 14,491 | 0.716 primary passes | 1370 spectra/s | 9.62 h remaining
+Widened step 15,155 | 0.749 primary passes | 1372 spectra/s | 9.61 h remaining
+Widened step 15,821 | 0.782 primary passes | 1374 spectra/s | 9.59 h remaining
+Widened step 16,487 | 0.815 primary passes | 1367 spectra/s | 9.57 h remaining
+Widened step 17,158 | 0.848 primary passes | 1369 spectra/s | 9.55 h remaining
+Widened step 17,829 | 0.881 primary passes | 1371 spectra/s | 9.54 h remaining
+Widened step 18,500 | 0.915 primary passes | 1373 spectra/s | 9.52 h remaining
+Widened step 19,167 | 0.947 primary passes | 1375 spectra/s | 9.50 h remaining
+Widened validation | step 19,471 | Tanimoto 0.36639 | MIST rejected 0.27704 | primary epochs 0
+Widened step 19,649 | 0.971 primary passes | 1364 spectra/s | 9.49 h remaining
+Widened step 20,307 | 1.004 primary passes | 1365 spectra/s | 9.47 h remaining
+Widened step 20,967 | 1.036 primary passes | 1366 spectra/s | 9.45 h remaining
+Widened step 21,628 | 1.069 primary passes | 1367 spectra/s | 9.44 h remaining
+Widened step 22,288 | 1.102 primary passes | 1369 spectra/s | 9.42 h remaining
+Widened step 22,821 | 1.128 primary passes | 1362 spectra/s | 9.40 h remaining
+Widened step 23,482 | 1.161 primary passes | 1363 spectra/s | 9.39 h remaining
+Widened step 24,142 | 1.193 primary passes | 1365 spectra/s | 9.37 h remaining
+Widened step 24,802 | 1.226 primary passes | 1366 spectra/s | 9.35 h remaining
+Widened step 25,463 | 1.259 primary passes | 1367 spectra/s | 9.34 h remaining
+Widened step 26,066 | 1.289 primary passes | 1362 spectra/s | 9.32 h remaining
+Widened step 26,728 | 1.321 primary passes | 1363 spectra/s | 9.30 h remaining
+Widened step 27,388 | 1.354 primary passes | 1364 spectra/s | 9.29 h remaining
+Widened step 28,048 | 1.386 primary passes | 1365 spectra/s | 9.27 h remaining
+Widened step 28,709 | 1.419 primary passes | 1366 spectra/s | 9.25 h remaining
+Widened validation | step 29,010 | Tanimoto 0.36491 | MIST rejected 0.27336 | primary epochs 1
+Widened step 29,191 | 1.443 primary passes | 1358 spectra/s | 9.24 h remaining
+Widened step 29,852 | 1.476 primary passes | 1359 spectra/s | 9.22 h remaining
+Widened step 30,513 | 1.508 primary passes | 1361 spectra/s | 9.20 h remaining
+Widened step 31,174 | 1.541 primary passes | 1361 spectra/s | 9.19 h remaining
+Widened step 31,834 | 1.574 primary passes | 1362 spectra/s | 9.17 h remaining
+Widened step 32,372 | 1.600 primary passes | 1358 spectra/s | 9.15 h remaining
+Widened step 33,033 | 1.633 primary passes | 1359 spectra/s | 9.14 h remaining
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "spectrum_encoder_module\wide_native_train.py", line 217, in <module>
+    torch.manual_seed(SEED)
+    ^^
+  File "spectrum_encoder_module\wide_native_train.py", line 213, in main
+    raise RunInUse(f"The existing experiment launcher (PID {legacy[0]}) is still running")
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "spectrum_encoder_module\wide_native_train.py", line 173, in train
+    batch = data.batch(primary.indices(steps), paired.indices(steps), device)
+                  ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "spectrum_encoder_module\wide_native_model.py", line 89, in step
+    torch.nn.utils.clip_grad_norm_(model.parameters(), 5, error_if_nonfinite=True)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv\Lib\site-packages\torch\nn\utils\clip_grad.py", line 42, in _no_grad_wrapper
+    return func(*args, **kwargs)
+  File ".venv\Lib\site-packages\torch\nn\utils\clip_grad.py", line 231, in clip_grad_norm_
+    total_norm = _get_total_norm(grads, norm_type, error_if_nonfinite, foreach)
+  File ".venv\Lib\site-packages\torch\nn\utils\clip_grad.py", line 42, in _no_grad_wrapper
+    return func(*args, **kwargs)
+  File ".venv\Lib\site-packages\torch\nn\utils\clip_grad.py", line 111, in _get_total_norm
+    raise RuntimeError(
+    ...<4 lines>...
+    )
+RuntimeError: The total norm of order 2.0 for gradients from `parameters` is non-finite, so it cannot be clipped. To disable this error and scale the gradients by the non-finite norm anyway, set `error_if_nonfinite=False`
+
+2026-11-24T09:28:43.630229+05:00 | attempt 2
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "spectrum_encoder_module\wide_native_train.py", line 222, in <module>
+    main()
+    ~~~~^^
+  File "spectrum_encoder_module\wide_native_train.py", line 213, in main
+    raise RunInUse(f"The existing experiment launcher (PID {legacy[0]}) is still running")
+spectrum_encoder_module.wide_native_lock.RunInUse: The existing experiment launcher (PID 11384) is still running
+
+2026-11-24T09:32:07.782663+05:00 | attempt 1
+Resumed step 32,308 from resume.pt after 0.843 active hours
+Preserved 77.0 active seconds from the last heartbeat
+Training full | batch 128 (112 primary) | first eligible step 60,689
+Widened step 32,309 | 1.597 primary passes | 36 spectra/s | 9.13 h remaining
+Widened step 32,938 | 1.628 primary passes | 1269 spectra/s | 9.12 h remaining
+Widened step 33,567 | 1.659 primary passes | 1304 spectra/s | 9.10 h remaining
+Rejected BF16 update 33,902: Nonfinite gradient norm: inf. Retrying the same batch in eager FP32.
+Recovered update 33,902 in eager FP32 (1 microbatch(es))
+Rejected BF16 update 33,906: Nonfinite gradient norm: inf. Retrying the same batch in eager FP32.
+Recovered update 33,906 in eager FP32 (1 microbatch(es))
+Rejected BF16 update 33,908: Nonfinite gradient norm: inf. Retrying the same batch in eager FP32.
+Recovered update 33,908 in eager FP32 (1 microbatch(es))
+Rejected BF16 update 33,911: Nonfinite gradient norm: inf. Retrying the same batch in eager FP32.
+Recovered update 33,911 in eager FP32 (1 microbatch(es))
+Rejected BF16 update 33,913: Nonfinite gradient norm: inf. Retrying the same batch in eager FP32.
+Recovered update 33,913 in eager FP32 (1 microbatch(es))
+Rejected BF16 update 33,917: Nonfinite gradient norm: inf. Retrying the same batch in eager FP32.
+Recovered update 33,917 in eager FP32 (1 microbatch(es))
+Rejected BF16 update 33,919: Nonfinite gradient norm: inf. Retrying the same batch in eager FP32.
+Recovered update 33,919 in eager FP32 (1 microbatch(es))
+Rejected BF16 update 33,921: Nonfinite gradient norm: inf. Retrying the same batch in eager FP32.
+Recovered update 33,921 in eager FP32 (1 microbatch(es))
+Rejected BF16 update 33,923: Nonfinite gradient norm: inf. Retrying the same batch in eager FP32.
+Numerical recovery exhausted without a new optimizer or EMA update: Nonfinite recovery limit: more than 8 numerical faults in 256 steps
+
+2026-11-24T09:35:07.517562+05:00 | attempt 2
+Resumed step 33,922 from resume.pt after 0.909 active hours
+Preserved 10.8 active seconds from the last heartbeat
+Training full | batch 128 (112 primary) | first eligible step 60,689
+Rejected BF16 update 33,923: Nonfinite gradient norm: inf. Retrying the same batch in eager FP32.
+Numerical recovery exhausted without a new optimizer or EMA update: Nonfinite recovery limit: more than 8 numerical faults in 256 steps
+
+2026-11-24T09:39:34.306020+05:00 | attempt 1
+Resumed step 33,922 from resume.pt after 0.913 active hours
+Preserved 10.5 active seconds from the last heartbeat
+Widened validation | step 33,922 | Tanimoto 0.27819 | MIST rejected 0.23085 | primary epochs 1
+Training residual_tail | batch 128 (112 primary) | first eligible step 60,689
+Widened step 33,923 | 1.677 primary passes | 16 spectra/s | 9.08 h remaining
+Widened step 34,416 | 1.701 primary passes | 931 spectra/s | 9.07 h remaining
+
+2026-11-24T09:42:23.880909+05:00 | attempt 1
+Restarted primary training lineage from healthy warm weights; carrying 3377.4 spent active seconds
+Widened validation | step 0 | Tanimoto 0.36320 | MIST rejected 0.27460 | primary epochs 0
+Training residual_tail | batch 128 (112 primary) | first eligible step 60,689
+Widened step 1 | 0.000 primary passes | 9 spectra/s | 9.06 h remaining
+Widened step 494 | 0.024 primary passes | 857 spectra/s | 9.04 h remaining
+Widened step 988 | 0.049 primary passes | 945 spectra/s | 9.02 h remaining
+Widened step 1,482 | 0.073 primary passes | 978 spectra/s | 9.01 h remaining
+Widened step 1,976 | 0.098 primary passes | 996 spectra/s | 8.99 h remaining
+Widened step 2,452 | 0.121 primary passes | 972 spectra/s | 8.97 h remaining
+Widened step 2,945 | 0.146 primary passes | 984 spectra/s | 8.96 h remaining
+Widened step 3,439 | 0.170 primary passes | 994 spectra/s | 8.94 h remaining
+Widened step 3,932 | 0.194 primary passes | 1001 spectra/s | 8.92 h remaining
+Widened step 4,424 | 0.219 primary passes | 1006 spectra/s | 8.91 h remaining
+Widened step 4,913 | 0.243 primary passes | 994 spectra/s | 8.89 h remaining
+Widened step 5,406 | 0.267 primary passes | 999 spectra/s | 8.87 h remaining
+Widened step 5,899 | 0.292 primary passes | 1003 spectra/s | 8.85 h remaining
+Widened step 6,390 | 0.316 primary passes | 1007 spectra/s | 8.84 h remaining
+Widened step 6,883 | 0.340 primary passes | 1010 spectra/s | 8.82 h remaining
+Widened validation | step 7,207 | Tanimoto 0.36597 | MIST rejected 0.27360 | primary epochs 0
+Widened step 7,208 | 0.356 primary passes | 981 spectra/s | 8.80 h remaining
+Widened step 7,700 | 0.381 primary passes | 985 spectra/s | 8.78 h remaining
+Widened step 8,193 | 0.405 primary passes | 989 spectra/s | 8.77 h remaining
+Widened step 8,686 | 0.429 primary passes | 992 spectra/s | 8.75 h remaining
+Widened step 9,179 | 0.454 primary passes | 995 spectra/s | 8.73 h remaining
+Widened step 9,666 | 0.478 primary passes | 990 spectra/s | 8.71 h remaining
+Widened step 10,146 | 0.502 primary passes | 991 spectra/s | 8.70 h remaining
+Widened step 10,627 | 0.525 primary passes | 993 spectra/s | 8.68 h remaining
+Widened step 11,107 | 0.549 primary passes | 994 spectra/s | 8.66 h remaining
+Widened step 11,590 | 0.573 primary passes | 995 spectra/s | 8.65 h remaining
+Widened step 12,080 | 0.597 primary passes | 990 spectra/s | 8.63 h remaining
+Widened step 12,571 | 0.621 primary passes | 992 spectra/s | 8.61 h remaining
+Widened step 13,064 | 0.646 primary passes | 994 spectra/s | 8.59 h remaining
+Widened step 13,557 | 0.670 primary passes | 996 spectra/s | 8.58 h remaining
+Widened step 14,050 | 0.695 primary passes | 998 spectra/s | 8.56 h remaining
+Widened validation | step 14,266 | Tanimoto 0.36603 | MIST rejected 0.27212 | primary epochs 0
+Widened step 14,306 | 0.707 primary passes | 984 spectra/s | 8.54 h remaining
+Widened step 14,797 | 0.731 primary passes | 986 spectra/s | 8.53 h remaining
+Widened step 15,290 | 0.756 primary passes | 988 spectra/s | 8.51 h remaining
+Widened step 15,784 | 0.780 primary passes | 989 spectra/s | 8.49 h remaining
+Widened step 16,277 | 0.805 primary passes | 991 spectra/s | 8.48 h remaining
+Widened step 16,726 | 0.827 primary passes | 988 spectra/s | 8.46 h remaining
+Widened step 17,219 | 0.851 primary passes | 990 spectra/s | 8.44 h remaining
+Widened step 17,712 | 0.876 primary passes | 991 spectra/s | 8.43 h remaining
+Widened step 18,204 | 0.900 primary passes | 993 spectra/s | 8.41 h remaining
+Widened step 18,696 | 0.924 primary passes | 994 spectra/s | 8.39 h remaining
+Widened step 19,184 | 0.948 primary passes | 991 spectra/s | 8.37 h remaining
+Widened step 19,677 | 0.973 primary passes | 992 spectra/s | 8.36 h remaining
+Widened step 20,170 | 0.997 primary passes | 993 spectra/s | 8.34 h remaining
+Widened step 20,660 | 1.021 primary passes | 995 spectra/s | 8.32 h remaining
+Widened step 21,153 | 1.046 primary passes | 996 spectra/s | 8.31 h remaining
+Widened validation | step 21,364 | Tanimoto 0.36647 | MIST rejected 0.27374 | primary epochs 1
+Widened step 21,424 | 1.059 primary passes | 987 spectra/s | 8.29 h remaining
+Widened step 21,918 | 1.083 primary passes | 988 spectra/s | 8.27 h remaining
+Widened step 22,411 | 1.108 primary passes | 989 spectra/s | 8.26 h remaining
+Widened step 22,902 | 1.132 primary passes | 991 spectra/s | 8.24 h remaining
+Widened step 23,395 | 1.156 primary passes | 992 spectra/s | 8.22 h remaining
+Widened step 23,825 | 1.178 primary passes | 989 spectra/s | 8.21 h remaining
+Widened step 24,318 | 1.202 primary passes | 990 spectra/s | 8.19 h remaining
+Widened step 24,809 | 1.226 primary passes | 991 spectra/s | 8.17 h remaining
+Widened step 25,302 | 1.251 primary passes | 992 spectra/s | 8.16 h remaining
+Widened step 25,795 | 1.275 primary passes | 993 spectra/s | 8.14 h remaining
+Widened step 26,284 | 1.299 primary passes | 991 spectra/s | 8.12 h remaining
+Widened step 26,776 | 1.324 primary passes | 992 spectra/s | 8.10 h remaining
+Widened step 27,269 | 1.348 primary passes | 993 spectra/s | 8.09 h remaining
+Widened step 27,762 | 1.372 primary passes | 994 spectra/s | 8.07 h remaining
+Widened step 28,256 | 1.397 primary passes | 995 spectra/s | 8.05 h remaining
+Widened validation | step 28,475 | Tanimoto 0.36689 | MIST rejected 0.27451 | primary epochs 1
+Widened step 28,532 | 1.410 primary passes | 989 spectra/s | 8.04 h remaining
+Widened step 29,024 | 1.435 primary passes | 990 spectra/s | 8.02 h remaining
+Widened step 29,517 | 1.459 primary passes | 990 spectra/s | 8.00 h remaining
+Widened step 30,009 | 1.483 primary passes | 991 spectra/s | 7.99 h remaining
+Widened step 30,500 | 1.508 primary passes | 992 spectra/s | 7.97 h remaining
+Widened step 30,932 | 1.529 primary passes | 990 spectra/s | 7.95 h remaining
+Widened step 31,425 | 1.553 primary passes | 991 spectra/s | 7.93 h remaining
+Widened step 31,918 | 1.578 primary passes | 992 spectra/s | 7.92 h remaining
+Widened step 32,411 | 1.602 primary passes | 993 spectra/s | 7.90 h remaining
+Widened step 32,902 | 1.626 primary passes | 994 spectra/s | 7.88 h remaining
+Widened step 33,392 | 1.651 primary passes | 992 spectra/s | 7.86 h remaining
+Widened step 33,885 | 1.675 primary passes | 993 spectra/s | 7.85 h remaining
+Widened step 34,378 | 1.699 primary passes | 993 spectra/s | 7.83 h remaining
+Widened step 34,869 | 1.724 primary passes | 994 spectra/s | 7.81 h remaining
+Widened step 35,362 | 1.748 primary passes | 995 spectra/s | 7.80 h remaining
+Widened validation | step 35,584 | Tanimoto 0.36757 | MIST rejected 0.27581 | primary epochs 1
+Widened step 35,635 | 1.762 primary passes | 990 spectra/s | 7.78 h remaining
+Widened step 36,128 | 1.786 primary passes | 990 spectra/s | 7.76 h remaining
+Widened step 36,621 | 1.810 primary passes | 991 spectra/s | 7.75 h remaining
+Widened step 37,113 | 1.835 primary passes | 992 spectra/s | 7.73 h remaining
+Widened step 37,606 | 1.859 primary passes | 993 spectra/s | 7.71 h remaining
+Widened step 38,045 | 1.881 primary passes | 991 spectra/s | 7.70 h remaining
+Widened step 38,538 | 1.905 primary passes | 992 spectra/s | 7.68 h remaining
+Widened step 39,030 | 1.929 primary passes | 992 spectra/s | 7.66 h remaining
+Widened step 39,523 | 1.954 primary passes | 993 spectra/s | 7.65 h remaining
+Widened step 40,016 | 1.978 primary passes | 994 spectra/s | 7.63 h remaining
+Widened step 40,503 | 2.002 primary passes | 992 spectra/s | 7.61 h remaining
+Widened step 40,995 | 2.027 primary passes | 993 spectra/s | 7.59 h remaining
+Widened step 41,489 | 2.051 primary passes | 994 spectra/s | 7.58 h remaining
+Widened step 41,982 | 2.075 primary passes | 994 spectra/s | 7.56 h remaining
+Widened step 42,475 | 2.100 primary passes | 995 spectra/s | 7.54 h remaining
+Widened validation | step 42,709 | Tanimoto 0.36741 | MIST rejected 0.27234 | primary epochs 2
+Widened step 42,827 | 2.117 primary passes | 992 spectra/s | 7.53 h remaining
+Widened step 43,319 | 2.141 primary passes | 993 spectra/s | 7.51 h remaining
+Widened step 43,813 | 2.166 primary passes | 993 spectra/s | 7.49 h remaining
+Widened step 44,307 | 2.190 primary passes | 994 spectra/s | 7.48 h remaining
+Widened step 44,800 | 2.215 primary passes | 995 spectra/s | 7.46 h remaining
+Widened step 45,208 | 2.235 primary passes | 993 spectra/s | 7.44 h remaining
+Widened step 45,702 | 2.259 primary passes | 994 spectra/s | 7.43 h remaining
+Widened step 46,195 | 2.284 primary passes | 995 spectra/s | 7.41 h remaining
+Widened step 46,688 | 2.308 primary passes | 995 spectra/s | 7.39 h remaining
+Widened step 47,179 | 2.332 primary passes | 996 spectra/s | 7.38 h remaining
+Widened step 47,629 | 2.354 primary passes | 994 spectra/s | 7.36 h remaining
+Widened step 48,122 | 2.379 primary passes | 995 spectra/s | 7.34 h remaining
+Widened step 48,615 | 2.403 primary passes | 995 spectra/s | 7.33 h remaining
+Widened step 49,109 | 2.428 primary passes | 996 spectra/s | 7.31 h remaining
+Widened step 49,601 | 2.452 primary passes | 996 spectra/s | 7.29 h remaining
+Widened validation | step 49,827 | Tanimoto 0.36755 | MIST rejected 0.27175 | primary epochs 2
+Widened step 49,957 | 2.470 primary passes | 994 spectra/s | 7.28 h remaining
+Widened step 50,451 | 2.494 primary passes | 995 spectra/s | 7.26 h remaining
+Widened step 50,945 | 2.518 primary passes | 995 spectra/s | 7.24 h remaining
+Widened step 51,436 | 2.543 primary passes | 996 spectra/s | 7.23 h remaining
+Widened step 51,929 | 2.567 primary passes | 996 spectra/s | 7.21 h remaining
+Widened step 52,338 | 2.587 primary passes | 995 spectra/s | 7.19 h remaining
+Widened step 52,831 | 2.612 primary passes | 996 spectra/s | 7.18 h remaining
+Widened step 53,322 | 2.636 primary passes | 996 spectra/s | 7.16 h remaining
+Widened step 53,815 | 2.660 primary passes | 997 spectra/s | 7.14 h remaining
+Widened step 54,308 | 2.685 primary passes | 997 spectra/s | 7.13 h remaining
+Widened step 54,748 | 2.706 primary passes | 996 spectra/s | 7.11 h remaining
+Widened step 55,241 | 2.731 primary passes | 996 spectra/s | 7.09 h remaining
+Widened step 55,732 | 2.755 primary passes | 997 spectra/s | 7.07 h remaining
+Widened step 56,225 | 2.779 primary passes | 997 spectra/s | 7.06 h remaining
+Widened step 56,717 | 2.804 primary passes | 998 spectra/s | 7.04 h remaining
+Widened validation | step 56,948 | Tanimoto 0.36911 | MIST rejected 0.27561 | primary epochs 2
+Widened step 56,980 | 2.817 primary passes | 994 spectra/s | 7.02 h remaining
+Widened step 57,471 | 2.841 primary passes | 995 spectra/s | 7.01 h remaining
+Widened step 57,964 | 2.865 primary passes | 995 spectra/s | 6.99 h remaining
+Widened step 58,457 | 2.890 primary passes | 995 spectra/s | 6.97 h remaining
+Widened step 58,950 | 2.914 primary passes | 996 spectra/s | 6.96 h remaining
+Widened step 59,407 | 2.937 primary passes | 995 spectra/s | 6.94 h remaining
+Widened step 59,900 | 2.961 primary passes | 995 spectra/s | 6.92 h remaining
+Widened step 60,393 | 2.985 primary passes | 996 spectra/s | 6.91 h remaining
+Widened validation | step 60,689 | Tanimoto 0.36977 | MIST rejected 0.27620 | primary epochs 3
+Widened step 60,719 | 3.002 primary passes | 993 spectra/s | 6.89 h remaining
+Widened step 61,212 | 3.026 primary passes | 994 spectra/s | 6.87 h remaining
+Widened step 61,704 | 3.050 primary passes | 994 spectra/s | 6.86 h remaining
+Widened step 62,198 | 3.075 primary passes | 995 spectra/s | 6.84 h remaining
+Widened step 62,691 | 3.099 primary passes | 995 spectra/s | 6.82 h remaining
+Widened step 63,150 | 3.122 primary passes | 994 spectra/s | 6.80 h remaining
+Widened step 63,642 | 3.146 primary passes | 995 spectra/s | 6.79 h remaining
+Widened step 64,135 | 3.170 primary passes | 995 spectra/s | 6.77 h remaining
+Widened step 64,629 | 3.195 primary passes | 995 spectra/s | 6.75 h remaining
+Widened step 65,122 | 3.219 primary passes | 996 spectra/s | 6.74 h remaining
+Widened step 65,610 | 3.243 primary passes | 995 spectra/s | 6.72 h remaining
+Widened step 66,104 | 3.268 primary passes | 995 spectra/s | 6.70 h remaining
+Widened step 66,597 | 3.292 primary passes | 996 spectra/s | 6.68 h remaining
+Widened step 67,091 | 3.317 primary passes | 996 spectra/s | 6.67 h remaining
+Widened step 67,585 | 3.341 primary passes | 997 spectra/s | 6.65 h remaining
+Widened validation | step 67,813 | Tanimoto 0.36861 | MIST rejected 0.27299 | primary epochs 3
+Widened step 67,939 | 3.358 primary passes | 995 spectra/s | 6.63 h remaining
+Widened step 68,433 | 3.383 primary passes | 995 spectra/s | 6.62 h remaining
+Widened step 68,927 | 3.407 primary passes | 996 spectra/s | 6.60 h remaining
+Widened step 69,420 | 3.432 primary passes | 996 spectra/s | 6.58 h remaining
+Widened step 69,911 | 3.456 primary passes | 996 spectra/s | 6.57 h remaining
+Widened step 70,320 | 3.476 primary passes | 996 spectra/s | 6.55 h remaining
+Widened step 70,814 | 3.501 primary passes | 996 spectra/s | 6.53 h remaining
+Widened step 71,307 | 3.525 primary passes | 996 spectra/s | 6.52 h remaining
+Widened step 71,798 | 3.549 primary passes | 997 spectra/s | 6.50 h remaining
+Widened step 72,291 | 3.574 primary passes | 997 spectra/s | 6.48 h remaining
+Widened step 72,735 | 3.596 primary passes | 996 spectra/s | 6.47 h remaining
+Widened step 73,228 | 3.620 primary passes | 996 spectra/s | 6.45 h remaining
+Widened step 73,721 | 3.644 primary passes | 997 spectra/s | 6.43 h remaining
+Widened step 74,212 | 3.669 primary passes | 997 spectra/s | 6.42 h remaining
+Widened step 74,705 | 3.693 primary passes | 997 spectra/s | 6.40 h remaining
+Widened validation | step 74,932 | Tanimoto 0.37000 | MIST rejected 0.27630 | primary epochs 3
+Widened step 75,036 | 3.709 primary passes | 996 spectra/s | 6.38 h remaining
+Widened step 75,530 | 3.734 primary passes | 996 spectra/s | 6.37 h remaining
+Widened step 76,021 | 3.758 primary passes | 996 spectra/s | 6.35 h remaining
+Widened step 76,514 | 3.782 primary passes | 997 spectra/s | 6.33 h remaining
+Widened step 77,007 | 3.807 primary passes | 997 spectra/s | 6.32 h remaining
+Widened step 77,412 | 3.827 primary passes | 996 spectra/s | 6.30 h remaining
+Widened step 77,904 | 3.851 primary passes | 996 spectra/s | 6.28 h remaining
+Widened step 78,397 | 3.875 primary passes | 997 spectra/s | 6.27 h remaining
+Widened step 78,887 | 3.900 primary passes | 997 spectra/s | 6.25 h remaining
+Widened step 79,380 | 3.924 primary passes | 997 spectra/s | 6.23 h remaining
+Widened step 79,849 | 3.947 primary passes | 997 spectra/s | 6.21 h remaining
+Widened step 80,341 | 3.972 primary passes | 997 spectra/s | 6.20 h remaining
+Widened step 80,834 | 3.996 primary passes | 997 spectra/s | 6.18 h remaining
+Widened step 81,326 | 4.020 primary passes | 998 spectra/s | 6.16 h remaining
+Widened step 81,819 | 4.045 primary passes | 998 spectra/s | 6.15 h remaining
+Widened validation | step 82,049 | Tanimoto 0.37011 | MIST rejected 0.27627 | primary epochs 4
+Widened step 82,145 | 4.061 primary passes | 996 spectra/s | 6.13 h remaining
+Widened step 82,638 | 4.085 primary passes | 996 spectra/s | 6.11 h remaining
+Widened step 83,131 | 4.109 primary passes | 997 spectra/s | 6.10 h remaining
+Widened step 83,624 | 4.134 primary passes | 997 spectra/s | 6.08 h remaining
+Widened step 84,115 | 4.158 primary passes | 997 spectra/s | 6.06 h remaining
+Widened step 84,521 | 4.178 primary passes | 997 spectra/s | 6.05 h remaining
+Widened step 85,009 | 4.202 primary passes | 997 spectra/s | 6.03 h remaining
+Widened step 85,501 | 4.227 primary passes | 997 spectra/s | 6.01 h remaining
+Widened step 85,994 | 4.251 primary passes | 997 spectra/s | 6.00 h remaining
+Widened step 86,485 | 4.275 primary passes | 998 spectra/s | 5.98 h remaining
+Widened step 86,961 | 4.299 primary passes | 997 spectra/s | 5.96 h remaining
+Widened step 87,454 | 4.323 primary passes | 997 spectra/s | 5.94 h remaining
+Widened step 87,946 | 4.347 primary passes | 998 spectra/s | 5.93 h remaining
+Widened step 88,436 | 4.372 primary passes | 998 spectra/s | 5.91 h remaining
+Widened step 88,929 | 4.396 primary passes | 998 spectra/s | 5.89 h remaining
+Widened validation | step 89,156 | Tanimoto 0.36968 | MIST rejected 0.27437 | primary epochs 4
+Widened step 89,286 | 4.414 primary passes | 997 spectra/s | 5.88 h remaining
+Widened step 89,779 | 4.438 primary passes | 997 spectra/s | 5.86 h remaining
+Widened step 90,271 | 4.462 primary passes | 997 spectra/s | 5.84 h remaining
+Widened step 90,765 | 4.487 primary passes | 998 spectra/s | 5.83 h remaining
+Widened step 91,259 | 4.511 primary passes | 998 spectra/s | 5.81 h remaining
+Widened step 91,671 | 4.532 primary passes | 997 spectra/s | 5.79 h remaining
+Widened step 92,162 | 4.556 primary passes | 998 spectra/s | 5.78 h remaining
+Widened step 92,655 | 4.580 primary passes | 998 spectra/s | 5.76 h remaining
+Widened step 93,148 | 4.605 primary passes | 998 spectra/s | 5.74 h remaining
+Widened step 93,641 | 4.629 primary passes | 998 spectra/s | 5.73 h remaining
+Widened step 94,080 | 4.651 primary passes | 998 spectra/s | 5.71 h remaining
+Widened step 94,572 | 4.675 primary passes | 998 spectra/s | 5.69 h remaining
+Widened step 95,065 | 4.699 primary passes | 998 spectra/s | 5.68 h remaining
+Widened step 95,558 | 4.724 primary passes | 999 spectra/s | 5.66 h remaining
+Widened step 96,051 | 4.748 primary passes | 999 spectra/s | 5.64 h remaining
+Widened validation | step 96,286 | Tanimoto 0.37028 | MIST rejected 0.27446 | primary epochs 4
+Widened step 96,351 | 4.763 primary passes | 997 spectra/s | 5.63 h remaining
+Widened step 96,843 | 4.787 primary passes | 997 spectra/s | 5.61 h remaining
+Widened step 97,336 | 4.812 primary passes | 998 spectra/s | 5.59 h remaining
+Widened step 97,829 | 4.836 primary passes | 998 spectra/s | 5.58 h remaining
+Widened step 98,320 | 4.860 primary passes | 998 spectra/s | 5.56 h remaining
+Widened step 98,743 | 4.881 primary passes | 997 spectra/s | 5.54 h remaining
+Widened step 99,232 | 4.905 primary passes | 998 spectra/s | 5.53 h remaining
+Widened step 99,725 | 4.930 primary passes | 998 spectra/s | 5.51 h remaining
+Widened step 100,218 | 4.954 primary passes | 998 spectra/s | 5.49 h remaining
+Widened step 100,709 | 4.978 primary passes | 998 spectra/s | 5.48 h remaining
+Widened step 101,197 | 5.002 primary passes | 998 spectra/s | 5.46 h remaining
+Widened step 101,690 | 5.027 primary passes | 998 spectra/s | 5.44 h remaining
+Widened step 102,183 | 5.051 primary passes | 998 spectra/s | 5.42 h remaining
+Widened step 102,675 | 5.076 primary passes | 999 spectra/s | 5.41 h remaining
+Widened step 103,168 | 5.100 primary passes | 999 spectra/s | 5.39 h remaining
+Widened validation | step 103,367 | Tanimoto 0.37072 | MIST rejected 0.27603 | primary epochs 5
+Widened step 103,501 | 5.116 primary passes | 997 spectra/s | 5.37 h remaining
+Widened step 103,994 | 5.141 primary passes | 998 spectra/s | 5.36 h remaining
+Widened step 104,486 | 5.165 primary passes | 998 spectra/s | 5.34 h remaining
+Widened step 104,980 | 5.189 primary passes | 998 spectra/s | 5.32 h remaining
+Widened step 105,473 | 5.214 primary passes | 998 spectra/s | 5.31 h remaining
+Widened step 105,877 | 5.234 primary passes | 998 spectra/s | 5.29 h remaining
+Widened step 106,370 | 5.258 primary passes | 998 spectra/s | 5.27 h remaining
+Widened step 106,861 | 5.282 primary passes | 998 spectra/s | 5.26 h remaining
+Widened step 107,354 | 5.307 primary passes | 998 spectra/s | 5.24 h remaining
+Widened step 107,848 | 5.331 primary passes | 999 spectra/s | 5.22 h remaining
+Widened step 108,290 | 5.353 primary passes | 998 spectra/s | 5.20 h remaining
+Widened step 108,782 | 5.377 primary passes | 998 spectra/s | 5.19 h remaining
+Widened step 109,275 | 5.402 primary passes | 999 spectra/s | 5.17 h remaining
+Widened step 109,767 | 5.426 primary passes | 999 spectra/s | 5.15 h remaining
+Widened step 110,260 | 5.450 primary passes | 999 spectra/s | 5.14 h remaining
+Widened validation | step 110,485 | Tanimoto 0.36973 | MIST rejected 0.27638 | primary epochs 5
+Widened step 110,612 | 5.468 primary passes | 998 spectra/s | 5.12 h remaining
+Widened step 111,105 | 5.492 primary passes | 998 spectra/s | 5.10 h remaining
+Widened step 111,598 | 5.517 primary passes | 998 spectra/s | 5.09 h remaining
+Widened step 112,091 | 5.541 primary passes | 999 spectra/s | 5.07 h remaining
+Widened step 112,584 | 5.565 primary passes | 999 spectra/s | 5.05 h remaining
+Widened step 112,986 | 5.585 primary passes | 998 spectra/s | 5.04 h remaining
+Widened step 113,480 | 5.610 primary passes | 998 spectra/s | 5.02 h remaining
+Widened step 113,973 | 5.634 primary passes | 999 spectra/s | 5.00 h remaining
+Widened step 114,466 | 5.658 primary passes | 999 spectra/s | 4.99 h remaining
+Widened step 114,951 | 5.682 primary passes | 999 spectra/s | 4.97 h remaining
+Widened step 115,396 | 5.704 primary passes | 998 spectra/s | 4.95 h remaining
+Widened step 115,890 | 5.729 primary passes | 999 spectra/s | 4.94 h remaining
+Widened step 116,383 | 5.753 primary passes | 999 spectra/s | 4.92 h remaining
+Widened step 116,875 | 5.777 primary passes | 999 spectra/s | 4.90 h remaining
+Widened step 117,368 | 5.802 primary passes | 999 spectra/s | 4.89 h remaining
+Widened validation | step 117,591 | Tanimoto 0.37060 | MIST rejected 0.27374 | primary epochs 5
+Widened step 117,722 | 5.819 primary passes | 998 spectra/s | 4.87 h remaining
+Widened step 118,215 | 5.844 primary passes | 999 spectra/s | 4.85 h remaining
+Widened step 118,708 | 5.868 primary passes | 999 spectra/s | 4.84 h remaining
+Widened step 119,200 | 5.892 primary passes | 999 spectra/s | 4.82 h remaining
+Widened step 119,693 | 5.917 primary passes | 999 spectra/s | 4.80 h remaining
+Widened step 120,096 | 5.937 primary passes | 999 spectra/s | 4.79 h remaining
+Widened step 120,589 | 5.961 primary passes | 999 spectra/s | 4.77 h remaining
+Widened step 121,081 | 5.985 primary passes | 999 spectra/s | 4.75 h remaining
+Widened step 121,573 | 6.010 primary passes | 999 spectra/s | 4.74 h remaining
+Widened step 122,066 | 6.034 primary passes | 999 spectra/s | 4.72 h remaining
+Widened step 122,511 | 6.056 primary passes | 999 spectra/s | 4.70 h remaining
+Widened step 123,003 | 6.080 primary passes | 999 spectra/s | 4.68 h remaining
+Widened step 123,496 | 6.105 primary passes | 999 spectra/s | 4.67 h remaining
+Widened step 123,989 | 6.129 primary passes | 999 spectra/s | 4.65 h remaining
+Widened step 124,482 | 6.154 primary passes | 1000 spectra/s | 4.63 h remaining
+Widened validation | step 124,707 | Tanimoto 0.37104 | MIST rejected 0.27276 | primary epochs 6
+Widened step 124,815 | 6.170 primary passes | 999 spectra/s | 4.62 h remaining
+Widened step 125,306 | 6.194 primary passes | 999 spectra/s | 4.60 h remaining
+Widened step 125,800 | 6.219 primary passes | 999 spectra/s | 4.58 h remaining
+Widened step 126,293 | 6.243 primary passes | 999 spectra/s | 4.57 h remaining
+Widened step 126,786 | 6.267 primary passes | 999 spectra/s | 4.55 h remaining
+Widened step 127,187 | 6.287 primary passes | 999 spectra/s | 4.53 h remaining
+Widened step 127,681 | 6.312 primary passes | 999 spectra/s | 4.52 h remaining
+Widened step 128,174 | 6.336 primary passes | 999 spectra/s | 4.50 h remaining
+Widened step 128,668 | 6.360 primary passes | 999 spectra/s | 4.48 h remaining
+Widened step 129,160 | 6.385 primary passes | 1000 spectra/s | 4.47 h remaining
+Widened step 129,628 | 6.408 primary passes | 999 spectra/s | 4.45 h remaining
+Widened step 130,121 | 6.432 primary passes | 999 spectra/s | 4.43 h remaining
+Widened step 130,614 | 6.457 primary passes | 1000 spectra/s | 4.42 h remaining
+Widened step 131,106 | 6.481 primary passes | 1000 spectra/s | 4.40 h remaining
+Widened step 131,599 | 6.505 primary passes | 1000 spectra/s | 4.38 h remaining
+Widened validation | step 131,830 | Tanimoto 0.37125 | MIST rejected 0.27425 | primary epochs 6
+Widened step 131,922 | 6.521 primary passes | 999 spectra/s | 4.37 h remaining
+Widened step 132,415 | 6.546 primary passes | 999 spectra/s | 4.35 h remaining
+Widened step 132,908 | 6.570 primary passes | 999 spectra/s | 4.33 h remaining
+Widened step 133,400 | 6.594 primary passes | 999 spectra/s | 4.32 h remaining
+Widened step 133,893 | 6.619 primary passes | 999 spectra/s | 4.30 h remaining
+Widened step 134,298 | 6.639 primary passes | 999 spectra/s | 4.28 h remaining
+Widened step 134,791 | 6.663 primary passes | 999 spectra/s | 4.27 h remaining
+Widened step 135,282 | 6.687 primary passes | 999 spectra/s | 4.25 h remaining
+Widened step 135,775 | 6.712 primary passes | 1000 spectra/s | 4.23 h remaining
+Widened step 136,268 | 6.736 primary passes | 1000 spectra/s | 4.22 h remaining
+Widened step 136,749 | 6.760 primary passes | 999 spectra/s | 4.20 h remaining
+Widened step 137,238 | 6.784 primary passes | 999 spectra/s | 4.18 h remaining
+Widened step 137,715 | 6.808 primary passes | 999 spectra/s | 4.16 h remaining
+Widened step 138,207 | 6.832 primary passes | 1000 spectra/s | 4.15 h remaining
+Widened step 138,700 | 6.856 primary passes | 1000 spectra/s | 4.13 h remaining
+Widened validation | step 138,913 | Tanimoto 0.37169 | MIST rejected 0.27362 | primary epochs 6
+Widened step 139,031 | 6.873 primary passes | 999 spectra/s | 4.11 h remaining
+Widened step 139,523 | 6.897 primary passes | 999 spectra/s | 4.10 h remaining
+Widened step 140,016 | 6.921 primary passes | 999 spectra/s | 4.08 h remaining
+Widened step 140,509 | 6.946 primary passes | 999 spectra/s | 4.06 h remaining
+Widened step 141,003 | 6.970 primary passes | 999 spectra/s | 4.05 h remaining
+Widened step 141,407 | 6.990 primary passes | 999 spectra/s | 4.03 h remaining
+Widened step 141,899 | 7.015 primary passes | 999 spectra/s | 4.01 h remaining
+Widened step 142,392 | 7.039 primary passes | 999 spectra/s | 4.00 h remaining
+Widened step 142,886 | 7.063 primary passes | 1000 spectra/s | 3.98 h remaining
+Widened step 143,377 | 7.088 primary passes | 1000 spectra/s | 3.96 h remaining
+Widened step 143,832 | 7.110 primary passes | 999 spectra/s | 3.94 h remaining
+Widened step 144,326 | 7.134 primary passes | 999 spectra/s | 3.93 h remaining
+Widened step 144,819 | 7.159 primary passes | 1000 spectra/s | 3.91 h remaining
+Widened step 145,312 | 7.183 primary passes | 1000 spectra/s | 3.89 h remaining
+Widened step 145,803 | 7.207 primary passes | 1000 spectra/s | 3.88 h remaining
+Widened validation | step 146,035 | Tanimoto 0.37127 | MIST rejected 0.27320 | primary epochs 7
+Widened step 146,159 | 7.225 primary passes | 999 spectra/s | 3.86 h remaining
+Widened step 146,652 | 7.249 primary passes | 999 spectra/s | 3.84 h remaining
+Widened step 147,145 | 7.274 primary passes | 1000 spectra/s | 3.83 h remaining
+Widened step 147,637 | 7.298 primary passes | 1000 spectra/s | 3.81 h remaining
+Widened step 148,130 | 7.323 primary passes | 1000 spectra/s | 3.79 h remaining
+Widened step 148,531 | 7.342 primary passes | 999 spectra/s | 3.78 h remaining
+Widened step 149,025 | 7.367 primary passes | 1000 spectra/s | 3.76 h remaining
+Widened step 149,517 | 7.391 primary passes | 1000 spectra/s | 3.74 h remaining
+Widened step 150,010 | 7.415 primary passes | 1000 spectra/s | 3.73 h remaining
+Widened step 150,503 | 7.440 primary passes | 1000 spectra/s | 3.71 h remaining
+Widened step 150,955 | 7.462 primary passes | 1000 spectra/s | 3.69 h remaining
+Widened step 151,448 | 7.487 primary passes | 1000 spectra/s | 3.68 h remaining
+Widened step 151,939 | 7.511 primary passes | 1000 spectra/s | 3.66 h remaining
+Widened step 152,432 | 7.535 primary passes | 1000 spectra/s | 3.64 h remaining
+Widened step 152,925 | 7.560 primary passes | 1000 spectra/s | 3.63 h remaining
+Widened validation | step 153,143 | Tanimoto 0.37047 | MIST rejected 0.27343 | primary epochs 7
+Widened step 153,282 | 7.577 primary passes | 999 spectra/s | 3.61 h remaining
+Widened step 153,774 | 7.602 primary passes | 1000 spectra/s | 3.59 h remaining
+Widened step 154,267 | 7.626 primary passes | 1000 spectra/s | 3.58 h remaining
+Widened step 154,761 | 7.650 primary passes | 1000 spectra/s | 3.56 h remaining
+Widened step 155,254 | 7.675 primary passes | 1000 spectra/s | 3.54 h remaining
+Widened step 155,656 | 7.695 primary passes | 1000 spectra/s | 3.53 h remaining
+Widened step 156,150 | 7.719 primary passes | 1000 spectra/s | 3.51 h remaining
+Widened step 156,644 | 7.743 primary passes | 1000 spectra/s | 3.49 h remaining
+Widened step 157,138 | 7.768 primary passes | 1000 spectra/s | 3.48 h remaining
+Widened step 157,631 | 7.792 primary passes | 1000 spectra/s | 3.46 h remaining
+Widened step 158,064 | 7.814 primary passes | 1000 spectra/s | 3.44 h remaining
+Widened step 158,557 | 7.838 primary passes | 1000 spectra/s | 3.42 h remaining
+Widened step 159,050 | 7.862 primary passes | 1000 spectra/s | 3.41 h remaining
+Widened step 159,543 | 7.887 primary passes | 1000 spectra/s | 3.39 h remaining
+Widened step 160,034 | 7.911 primary passes | 1000 spectra/s | 3.37 h remaining
+Widened validation | step 160,261 | Tanimoto 0.37147 | MIST rejected 0.27549 | primary epochs 7
+Widened step 160,391 | 7.929 primary passes | 1000 spectra/s | 3.36 h remaining
+Widened step 160,885 | 7.953 primary passes | 1000 spectra/s | 3.34 h remaining
+Widened step 161,378 | 7.977 primary passes | 1000 spectra/s | 3.32 h remaining
+Widened step 161,868 | 8.002 primary passes | 1000 spectra/s | 3.31 h remaining
+Widened step 162,361 | 8.026 primary passes | 1000 spectra/s | 3.29 h remaining
+Widened step 162,765 | 8.046 primary passes | 1000 spectra/s | 3.27 h remaining
+Widened step 163,259 | 8.070 primary passes | 1000 spectra/s | 3.26 h remaining
+Widened step 163,752 | 8.095 primary passes | 1000 spectra/s | 3.24 h remaining
+Widened step 164,243 | 8.119 primary passes | 1000 spectra/s | 3.22 h remaining
+Widened step 164,736 | 8.143 primary passes | 1000 spectra/s | 3.21 h remaining
+Widened step 165,180 | 8.165 primary passes | 1000 spectra/s | 3.19 h remaining
+Widened step 165,673 | 8.190 primary passes | 1000 spectra/s | 3.17 h remaining
+Widened step 166,165 | 8.214 primary passes | 1000 spectra/s | 3.16 h remaining
+Widened step 166,658 | 8.238 primary passes | 1001 spectra/s | 3.14 h remaining
+Widened step 167,151 | 8.263 primary passes | 1001 spectra/s | 3.12 h remaining
+Widened validation | step 167,381 | Tanimoto 0.37109 | MIST rejected 0.27671 | primary epochs 8
+Widened step 167,506 | 8.280 primary passes | 1000 spectra/s | 3.11 h remaining
+Widened step 167,998 | 8.305 primary passes | 1000 spectra/s | 3.09 h remaining
+Widened step 168,492 | 8.329 primary passes | 1000 spectra/s | 3.07 h remaining
+Widened step 168,985 | 8.353 primary passes | 1000 spectra/s | 3.06 h remaining
+Widened step 169,478 | 8.378 primary passes | 1001 spectra/s | 3.04 h remaining
+Widened step 169,882 | 8.398 primary passes | 1000 spectra/s | 3.02 h remaining
+Widened step 170,374 | 8.422 primary passes | 1000 spectra/s | 3.01 h remaining
+Widened step 170,867 | 8.446 primary passes | 1000 spectra/s | 2.99 h remaining
+Widened step 171,360 | 8.471 primary passes | 1001 spectra/s | 2.97 h remaining
+Widened step 171,853 | 8.495 primary passes | 1001 spectra/s | 2.96 h remaining
+Widened step 172,302 | 8.517 primary passes | 1000 spectra/s | 2.94 h remaining
+Widened step 172,795 | 8.542 primary passes | 1001 spectra/s | 2.92 h remaining
+Widened step 173,289 | 8.566 primary passes | 1001 spectra/s | 2.90 h remaining
+Widened step 173,782 | 8.591 primary passes | 1001 spectra/s | 2.89 h remaining
+Widened step 174,273 | 8.615 primary passes | 1001 spectra/s | 2.87 h remaining
+Widened validation | step 174,508 | Tanimoto 0.37148 | MIST rejected 0.27313 | primary epochs 8
+Widened step 174,623 | 8.632 primary passes | 1000 spectra/s | 2.85 h remaining
+Widened step 175,116 | 8.657 primary passes | 1000 spectra/s | 2.84 h remaining
+Widened step 175,609 | 8.681 primary passes | 1000 spectra/s | 2.82 h remaining
+Widened step 176,102 | 8.705 primary passes | 1001 spectra/s | 2.80 h remaining
+Widened step 176,593 | 8.730 primary passes | 1001 spectra/s | 2.79 h remaining
+Widened step 176,997 | 8.750 primary passes | 1000 spectra/s | 2.77 h remaining
+Widened step 177,490 | 8.774 primary passes | 1001 spectra/s | 2.75 h remaining
+Widened step 177,983 | 8.798 primary passes | 1001 spectra/s | 2.74 h remaining
+Widened step 178,474 | 8.823 primary passes | 1001 spectra/s | 2.72 h remaining
+Widened step 178,967 | 8.847 primary passes | 1001 spectra/s | 2.70 h remaining
+Widened step 179,426 | 8.870 primary passes | 1001 spectra/s | 2.69 h remaining
+Widened step 179,920 | 8.894 primary passes | 1001 spectra/s | 2.67 h remaining
+Widened step 180,411 | 8.918 primary passes | 1001 spectra/s | 2.65 h remaining
+Widened step 180,904 | 8.943 primary passes | 1001 spectra/s | 2.64 h remaining
+Widened step 181,397 | 8.967 primary passes | 1001 spectra/s | 2.62 h remaining
+Widened validation | step 181,626 | Tanimoto 0.37125 | MIST rejected 0.27312 | primary epochs 8
+Widened step 181,750 | 8.984 primary passes | 1000 spectra/s | 2.60 h remaining
+Widened step 182,243 | 9.009 primary passes | 1001 spectra/s | 2.59 h remaining
+Widened step 182,735 | 9.033 primary passes | 1001 spectra/s | 2.57 h remaining
+Widened step 183,228 | 9.058 primary passes | 1001 spectra/s | 2.55 h remaining
+Widened step 183,721 | 9.082 primary passes | 1001 spectra/s | 2.54 h remaining
+Widened step 184,125 | 9.102 primary passes | 1001 spectra/s | 2.52 h remaining
+Widened step 184,617 | 9.126 primary passes | 1001 spectra/s | 2.50 h remaining
+Widened step 185,110 | 9.151 primary passes | 1001 spectra/s | 2.49 h remaining
+Widened step 185,603 | 9.175 primary passes | 1001 spectra/s | 2.47 h remaining
+Widened step 186,096 | 9.199 primary passes | 1001 spectra/s | 2.45 h remaining
+Widened step 186,544 | 9.221 primary passes | 1001 spectra/s | 2.43 h remaining
+Widened step 187,037 | 9.246 primary passes | 1001 spectra/s | 2.42 h remaining
+Widened step 187,530 | 9.270 primary passes | 1001 spectra/s | 2.40 h remaining
+Widened step 188,023 | 9.295 primary passes | 1001 spectra/s | 2.38 h remaining
+Widened step 188,515 | 9.319 primary passes | 1001 spectra/s | 2.37 h remaining
+Widened validation | step 188,745 | Tanimoto 0.37142 | MIST rejected 0.27438 | primary epochs 9
+Widened step 188,872 | 9.337 primary passes | 1001 spectra/s | 2.35 h remaining
+Widened step 189,365 | 9.361 primary passes | 1001 spectra/s | 2.33 h remaining
+Widened step 189,857 | 9.385 primary passes | 1001 spectra/s | 2.32 h remaining
+Widened step 190,350 | 9.410 primary passes | 1001 spectra/s | 2.30 h remaining
+Widened step 190,841 | 9.434 primary passes | 1001 spectra/s | 2.28 h remaining
+Widened step 191,245 | 9.454 primary passes | 1001 spectra/s | 2.27 h remaining
+Widened step 191,738 | 9.478 primary passes | 1001 spectra/s | 2.25 h remaining
+Widened step 192,231 | 9.503 primary passes | 1001 spectra/s | 2.23 h remaining
+Widened step 192,722 | 9.527 primary passes | 1001 spectra/s | 2.22 h remaining
+Widened step 193,215 | 9.551 primary passes | 1001 spectra/s | 2.20 h remaining
+Widened step 193,663 | 9.573 primary passes | 1001 spectra/s | 2.18 h remaining
+Widened step 194,156 | 9.598 primary passes | 1001 spectra/s | 2.17 h remaining
+Widened step 194,648 | 9.622 primary passes | 1001 spectra/s | 2.15 h remaining
+Widened step 195,141 | 9.646 primary passes | 1001 spectra/s | 2.13 h remaining
+Widened step 195,634 | 9.671 primary passes | 1001 spectra/s | 2.12 h remaining
+Widened validation | step 195,868 | Tanimoto 0.37129 | MIST rejected 0.27252 | primary epochs 9
+Widened step 195,984 | 9.688 primary passes | 1001 spectra/s | 2.10 h remaining
+Widened step 196,477 | 9.712 primary passes | 1001 spectra/s | 2.08 h remaining
+Widened step 196,968 | 9.737 primary passes | 1001 spectra/s | 2.07 h remaining
+Widened step 197,461 | 9.761 primary passes | 1001 spectra/s | 2.05 h remaining
+Widened step 197,954 | 9.785 primary passes | 1001 spectra/s | 2.03 h remaining
+Widened step 198,353 | 9.805 primary passes | 1001 spectra/s | 2.02 h remaining
+Widened step 198,845 | 9.830 primary passes | 1001 spectra/s | 2.00 h remaining
+Widened step 199,337 | 9.854 primary passes | 1001 spectra/s | 1.98 h remaining
+Widened step 199,824 | 9.878 primary passes | 1001 spectra/s | 1.97 h remaining
+Widened step 200,315 | 9.902 primary passes | 1001 spectra/s | 1.95 h remaining
+Widened step 200,778 | 9.925 primary passes | 1001 spectra/s | 1.93 h remaining
+Widened step 201,271 | 9.949 primary passes | 1001 spectra/s | 1.91 h remaining
+Widened step 201,764 | 9.974 primary passes | 1001 spectra/s | 1.90 h remaining
+Widened step 202,257 | 9.998 primary passes | 1001 spectra/s | 1.88 h remaining
+Widened step 202,749 | 10.023 primary passes | 1002 spectra/s | 1.86 h remaining
+Widened validation | step 202,966 | Tanimoto 0.37087 | MIST rejected 0.27314 | primary epochs 10
+Widened step 203,105 | 10.040 primary passes | 1001 spectra/s | 1.85 h remaining
+Widened step 203,598 | 10.064 primary passes | 1001 spectra/s | 1.83 h remaining
+Widened step 204,091 | 10.089 primary passes | 1001 spectra/s | 1.81 h remaining
+Widened step 204,584 | 10.113 primary passes | 1001 spectra/s | 1.80 h remaining
+Widened step 205,075 | 10.137 primary passes | 1001 spectra/s | 1.78 h remaining
+Widened step 205,479 | 10.157 primary passes | 1001 spectra/s | 1.76 h remaining
+Widened step 205,972 | 10.182 primary passes | 1001 spectra/s | 1.75 h remaining
+Widened step 206,465 | 10.206 primary passes | 1001 spectra/s | 1.73 h remaining
+Widened step 206,956 | 10.230 primary passes | 1001 spectra/s | 1.71 h remaining
+Widened step 207,449 | 10.255 primary passes | 1002 spectra/s | 1.70 h remaining
+Widened step 207,885 | 10.276 primary passes | 1001 spectra/s | 1.68 h remaining
+Widened step 208,378 | 10.301 primary passes | 1001 spectra/s | 1.66 h remaining
+Widened step 208,872 | 10.325 primary passes | 1001 spectra/s | 1.65 h remaining
+Widened step 209,363 | 10.349 primary passes | 1002 spectra/s | 1.63 h remaining
+Widened step 209,855 | 10.374 primary passes | 1002 spectra/s | 1.61 h remaining
+Widened validation | step 210,084 | Tanimoto 0.37115 | MIST rejected 0.27221 | primary epochs 10
+Widened step 210,206 | 10.391 primary passes | 1001 spectra/s | 1.60 h remaining
+Widened step 210,699 | 10.416 primary passes | 1001 spectra/s | 1.58 h remaining
+Widened step 211,190 | 10.440 primary passes | 1001 spectra/s | 1.56 h remaining
+Widened step 211,683 | 10.464 primary passes | 1001 spectra/s | 1.55 h remaining
+Widened step 212,176 | 10.489 primary passes | 1002 spectra/s | 1.53 h remaining
+Widened step 212,580 | 10.508 primary passes | 1001 spectra/s | 1.51 h remaining
+Widened step 213,071 | 10.533 primary passes | 1001 spectra/s | 1.50 h remaining
+Widened step 213,561 | 10.557 primary passes | 1001 spectra/s | 1.48 h remaining
+Widened step 214,054 | 10.581 primary passes | 1002 spectra/s | 1.46 h remaining
+Widened step 214,547 | 10.606 primary passes | 1002 spectra/s | 1.45 h remaining
+Widened step 215,001 | 10.628 primary passes | 1001 spectra/s | 1.43 h remaining
+Widened step 215,493 | 10.652 primary passes | 1001 spectra/s | 1.41 h remaining
+Widened step 215,986 | 10.677 primary passes | 1002 spectra/s | 1.39 h remaining
+Widened step 216,479 | 10.701 primary passes | 1002 spectra/s | 1.38 h remaining
+Widened step 216,972 | 10.726 primary passes | 1002 spectra/s | 1.36 h remaining
+Widened validation | step 217,198 | Tanimoto 0.37054 | MIST rejected 0.27303 | primary epochs 10
+Widened step 217,321 | 10.743 primary passes | 1001 spectra/s | 1.34 h remaining
+Widened step 217,814 | 10.767 primary passes | 1001 spectra/s | 1.33 h remaining
+Widened step 218,307 | 10.792 primary passes | 1001 spectra/s | 1.31 h remaining
+Widened step 218,800 | 10.816 primary passes | 1002 spectra/s | 1.29 h remaining
+Widened step 219,291 | 10.840 primary passes | 1002 spectra/s | 1.28 h remaining
+Widened step 219,695 | 10.860 primary passes | 1001 spectra/s | 1.26 h remaining
+Widened step 220,188 | 10.885 primary passes | 1001 spectra/s | 1.24 h remaining
+Widened step 220,681 | 10.909 primary passes | 1002 spectra/s | 1.23 h remaining
+Widened step 221,175 | 10.933 primary passes | 1002 spectra/s | 1.21 h remaining
+Widened step 221,667 | 10.958 primary passes | 1002 spectra/s | 1.19 h remaining
+Widened step 222,121 | 10.980 primary passes | 1002 spectra/s | 1.18 h remaining
+Widened step 222,614 | 11.005 primary passes | 1002 spectra/s | 1.16 h remaining
+Widened step 223,107 | 11.029 primary passes | 1002 spectra/s | 1.14 h remaining
+Widened step 223,599 | 11.053 primary passes | 1002 spectra/s | 1.13 h remaining
+Widened step 224,093 | 11.078 primary passes | 1002 spectra/s | 1.11 h remaining
+Widened validation | step 224,321 | Tanimoto 0.37132 | MIST rejected 0.27232 | primary epochs 11
+Widened step 224,451 | 11.095 primary passes | 1001 spectra/s | 1.09 h remaining
+Widened step 224,945 | 11.120 primary passes | 1002 spectra/s | 1.08 h remaining
+Widened step 225,436 | 11.144 primary passes | 1002 spectra/s | 1.06 h remaining
+Widened step 225,929 | 11.168 primary passes | 1002 spectra/s | 1.04 h remaining
+Widened step 226,422 | 11.193 primary passes | 1002 spectra/s | 1.03 h remaining
+Widened step 226,820 | 11.212 primary passes | 1002 spectra/s | 1.01 h remaining
+Widened step 227,314 | 11.237 primary passes | 1002 spectra/s | 0.99 h remaining
+Widened step 227,805 | 11.261 primary passes | 1002 spectra/s | 0.98 h remaining
+Widened step 228,298 | 11.285 primary passes | 1002 spectra/s | 0.96 h remaining
+Widened step 228,791 | 11.310 primary passes | 1002 spectra/s | 0.94 h remaining
+Widened step 229,242 | 11.332 primary passes | 1002 spectra/s | 0.92 h remaining
+Widened step 229,734 | 11.356 primary passes | 1002 spectra/s | 0.91 h remaining
+Widened step 230,227 | 11.381 primary passes | 1002 spectra/s | 0.89 h remaining
+Widened step 230,720 | 11.405 primary passes | 1002 spectra/s | 0.87 h remaining
+Widened step 231,214 | 11.430 primary passes | 1002 spectra/s | 0.86 h remaining
+Widened validation | step 231,442 | Tanimoto 0.37108 | MIST rejected 0.27198 | primary epochs 11
+Widened step 231,573 | 11.447 primary passes | 1002 spectra/s | 0.84 h remaining
+Widened step 232,067 | 11.472 primary passes | 1002 spectra/s | 0.82 h remaining
+Widened step 232,560 | 11.496 primary passes | 1002 spectra/s | 0.81 h remaining
+Widened step 233,053 | 11.521 primary passes | 1002 spectra/s | 0.79 h remaining
+Widened step 233,544 | 11.545 primary passes | 1002 spectra/s | 0.77 h remaining
+Widened step 233,945 | 11.565 primary passes | 1002 spectra/s | 0.76 h remaining
+Widened step 234,439 | 11.589 primary passes | 1002 spectra/s | 0.74 h remaining
+Widened step 234,932 | 11.613 primary passes | 1002 spectra/s | 0.72 h remaining
+Widened step 235,426 | 11.638 primary passes | 1002 spectra/s | 0.71 h remaining
+Widened step 235,917 | 11.662 primary passes | 1002 spectra/s | 0.69 h remaining
+Widened step 236,362 | 11.684 primary passes | 1002 spectra/s | 0.67 h remaining
+Widened step 236,855 | 11.708 primary passes | 1002 spectra/s | 0.66 h remaining
+Widened step 237,348 | 11.733 primary passes | 1002 spectra/s | 0.64 h remaining
+Widened step 237,840 | 11.757 primary passes | 1002 spectra/s | 0.62 h remaining
+Widened step 238,332 | 11.781 primary passes | 1002 spectra/s | 0.61 h remaining
+Widened validation | step 238,570 | Tanimoto 0.37101 | MIST rejected 0.27257 | primary epochs 11
+Widened step 238,690 | 11.799 primary passes | 1002 spectra/s | 0.59 h remaining
+Widened step 239,183 | 11.824 primary passes | 1002 spectra/s | 0.57 h remaining
+Widened step 239,674 | 11.848 primary passes | 1002 spectra/s | 0.56 h remaining
+Widened step 240,168 | 11.872 primary passes | 1002 spectra/s | 0.54 h remaining
+Widened step 240,661 | 11.897 primary passes | 1002 spectra/s | 0.52 h remaining
+Widened step 241,061 | 11.916 primary passes | 1002 spectra/s | 0.51 h remaining
+Widened step 241,554 | 11.941 primary passes | 1002 spectra/s | 0.49 h remaining
+Widened step 242,045 | 11.965 primary passes | 1002 spectra/s | 0.47 h remaining
+Widened step 242,538 | 11.989 primary passes | 1002 spectra/s | 0.46 h remaining
+Widened step 243,030 | 12.014 primary passes | 1002 spectra/s | 0.44 h remaining
+Widened step 243,490 | 12.036 primary passes | 1002 spectra/s | 0.42 h remaining
+Widened step 243,981 | 12.061 primary passes | 1002 spectra/s | 0.40 h remaining
+Widened step 244,475 | 12.085 primary passes | 1002 spectra/s | 0.39 h remaining
+Widened step 244,968 | 12.110 primary passes | 1002 spectra/s | 0.37 h remaining
+Widened step 245,461 | 12.134 primary passes | 1002 spectra/s | 0.35 h remaining
+Widened validation | step 245,693 | Tanimoto 0.37098 | MIST rejected 0.27249 | primary epochs 12
+Widened step 245,814 | 12.151 primary passes | 1002 spectra/s | 0.34 h remaining
+Widened step 246,307 | 12.176 primary passes | 1002 spectra/s | 0.32 h remaining
+Widened step 246,800 | 12.200 primary passes | 1002 spectra/s | 0.30 h remaining
+Widened step 247,293 | 12.224 primary passes | 1002 spectra/s | 0.29 h remaining
+Widened step 247,786 | 12.249 primary passes | 1002 spectra/s | 0.27 h remaining
+Widened step 248,182 | 12.268 primary passes | 1002 spectra/s | 0.25 h remaining
+Widened step 248,675 | 12.293 primary passes | 1002 spectra/s | 0.24 h remaining
+Widened step 249,168 | 12.317 primary passes | 1002 spectra/s | 0.22 h remaining
+Widened step 249,661 | 12.342 primary passes | 1002 spectra/s | 0.20 h remaining
+Widened step 250,153 | 12.366 primary passes | 1002 spectra/s | 0.19 h remaining
+Widened step 250,610 | 12.388 primary passes | 1002 spectra/s | 0.17 h remaining
+Widened step 251,103 | 12.413 primary passes | 1002 spectra/s | 0.15 h remaining
+Widened step 251,596 | 12.437 primary passes | 1002 spectra/s | 0.14 h remaining
+Widened step 252,087 | 12.461 primary passes | 1002 spectra/s | 0.12 h remaining
+Widened step 252,580 | 12.486 primary passes | 1002 spectra/s | 0.10 h remaining
+Widened validation | step 252,807 | Tanimoto 0.37057 | MIST rejected 0.27228 | primary epochs 12
+Widened step 252,938 | 12.504 primary passes | 1002 spectra/s | 0.09 h remaining
+Widened step 253,431 | 12.528 primary passes | 1002 spectra/s | 0.07 h remaining
+Widened step 253,924 | 12.552 primary passes | 1002 spectra/s | 0.05 h remaining
+Widened step 254,415 | 12.577 primary passes | 1002 spectra/s | 0.04 h remaining
+Widened step 254,908 | 12.601 primary passes | 1002 spectra/s | 0.02 h remaining
+Widened step 255,308 | 12.621 primary passes | 1002 spectra/s | 0.00 h remaining
+Widened validation | step 255,393 | Tanimoto 0.37054 | MIST rejected 0.27091 | primary epochs 12

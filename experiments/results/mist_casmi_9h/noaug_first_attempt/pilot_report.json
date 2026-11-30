@@ -1,0 +1,613 @@
+{
+  "passed": true,
+  "initial_checkpoint": "mist_msg_noaug.ckpt",
+  "seed": 42,
+  "batch_size": 64,
+  "optimizer_steps": 183,
+  "learning_rate": 1e-05,
+  "seconds": 10.671010899939574,
+  "spectra_per_second": 1092.8674058486847,
+  "mean_batch_loss": 1.501293420791626,
+  "peak_cuda_allocated_gib": 1.260378360748291,
+  "pilot_cache": {
+    "selected_spectra": 15000,
+    "usable_spectra": 11662,
+    "usable_by_adduct": {
+      "[M+Na]+": 709,
+      "[M+H]+": 7673,
+      "[M-H]-": 2747,
+      "[M+NH4]+": 292,
+      "[M+K]+": 92,
+      "[M]+": 20,
+      "[M-H2O+H]+": 129
+    },
+    "skip_counts": {
+      "unsupported_adduct": 2916,
+      "no_assigned_fragments": 317,
+      "negative:no_assigned_fragments": 36,
+      "unsupported_formula": 51,
+      "invalid_peaks": 54
+    },
+    "seconds": 19.207821400021203
+  },
+  "validation_cache": {
+    "selected_spectra": 1024,
+    "usable_spectra": 1004,
+    "usable_by_adduct": {
+      "[M+Na]+": 35,
+      "[M+H]+": 438,
+      "[M-H]-": 506,
+      "[M+NH4]+": 9,
+      "[M+K]+": 9,
+      "[M-H2O+H]+": 7
+    },
+    "skip_counts": {
+      "unsupported_formula": 4,
+      "no_assigned_fragments": 15,
+      "negative:no_assigned_fragments": 6,
+      "invalid_peaks": 1
+    },
+    "seconds": 3.7399453000398353
+  },
+  "negative_coverage": 0.9870643190801294,
+  "before": {
+    "threshold": 0.2,
+    "original_adducts": {
+      "tanimoto": 0.20044203330712623,
+      "precision": 0.40631275100401604,
+      "recall": 0.28828987136247725,
+      "predicted_bits": 32.0,
+      "true_bits": 46.40562248995984
+    },
+    "negative_adduct": {
+      "tanimoto": 0.20803732617030724,
+      "precision": 0.41508152173913043,
+      "recall": 0.3000834316471813,
+      "predicted_bits": 32.0,
+      "true_bits": 45.58695652173913
+    },
+    "balanced_tanimoto": 0.20423967973871673,
+    "original_adduct_only_threshold": 0.2,
+    "original_adduct_spectra": 498,
+    "negative_adduct_spectra": 506,
+    "threshold_sweep": [
+      {
+        "threshold": 0.005,
+        "original_adducts": {
+          "tanimoto": 0.0433162247487773,
+          "precision": 0.04414669547756243,
+          "recall": 0.7034584782328135,
+          "predicted_bits": 736.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.04293063373493839,
+          "precision": 0.0437306667812339,
+          "recall": 0.7100850825301718,
+          "predicted_bits": 736.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.043123429241857844
+      },
+      {
+        "threshold": 0.01,
+        "original_adducts": {
+          "tanimoto": 0.05556702599433706,
+          "precision": 0.05748041475566961,
+          "recall": 0.6330253474709252,
+          "predicted_bits": 507.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.055792618346007426,
+          "precision": 0.05762019474394057,
+          "recall": 0.6461250727979254,
+          "predicted_bits": 507.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.05567982217017224
+      },
+      {
+        "threshold": 0.015,
+        "original_adducts": {
+          "tanimoto": 0.06632626601641654,
+          "precision": 0.0697909749233153,
+          "recall": 0.5792329291085073,
+          "predicted_bits": 381.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.06760563018671052,
+          "precision": 0.07092838691606236,
+          "recall": 0.5986527593507689,
+          "predicted_bits": 381.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.06696594810156353
+      },
+      {
+        "threshold": 0.02,
+        "original_adducts": {
+          "tanimoto": 0.0742478605753511,
+          "precision": 0.07909900471451022,
+          "recall": 0.5552451709041779,
+          "predicted_bits": 322.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.07589016221568251,
+          "precision": 0.08054894066236222,
+          "recall": 0.5754301136676789,
+          "predicted_bits": 322.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.0750690113955168
+      },
+      {
+        "threshold": 0.03,
+        "original_adducts": {
+          "tanimoto": 0.08833966572624297,
+          "precision": 0.09628112449799198,
+          "recall": 0.5257551525350258,
+          "predicted_bits": 250.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.08974003931652826,
+          "precision": 0.09744664031620555,
+          "recall": 0.5416692049161631,
+          "predicted_bits": 250.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.0890398525213856
+      },
+      {
+        "threshold": 0.04,
+        "original_adducts": {
+          "tanimoto": 0.10459815557787185,
+          "precision": 0.11775225903614456,
+          "recall": 0.49488154462923395,
+          "predicted_bits": 192.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.10699805170652459,
+          "precision": 0.11978137351778656,
+          "recall": 0.512291893845694,
+          "predicted_bits": 192.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.10579810364219822
+      },
+      {
+        "threshold": 0.05,
+        "original_adducts": {
+          "tanimoto": 0.118269731604286,
+          "precision": 0.13805548993359057,
+          "recall": 0.4633124181568809,
+          "predicted_bits": 153.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.12096846118787774,
+          "precision": 0.14030328864088454,
+          "recall": 0.47948893628452566,
+          "predicted_bits": 153.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.11961909639608187
+      },
+      {
+        "threshold": 0.075,
+        "original_adducts": {
+          "tanimoto": 0.13869190927286032,
+          "precision": 0.17307066102246826,
+          "recall": 0.42223767309008053,
+          "predicted_bits": 111.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.14109426398961916,
+          "precision": 0.1747320442972617,
+          "recall": 0.43466872022878345,
+          "predicted_bits": 111.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.13989308663123973
+      },
+      {
+        "threshold": 0.1,
+        "original_adducts": {
+          "tanimoto": 0.16361899484166953,
+          "precision": 0.22795180722891567,
+          "recall": 0.3768227953125266,
+          "predicted_bits": 75.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.16686017786105065,
+          "precision": 0.23032938076416337,
+          "recall": 0.3876441513675822,
+          "predicted_bits": 75.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.1652395863513601
+      },
+      {
+        "threshold": 0.15,
+        "original_adducts": {
+          "tanimoto": 0.18711128395076676,
+          "precision": 0.3190539937527889,
+          "recall": 0.3184042676194517,
+          "predicted_bits": 45.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.19528379204369892,
+          "precision": 0.3282389108476065,
+          "recall": 0.3332986875116244,
+          "predicted_bits": 45.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.19119753799723282
+      },
+      {
+        "threshold": 0.2,
+        "original_adducts": {
+          "tanimoto": 0.20044203330712623,
+          "precision": 0.40631275100401604,
+          "recall": 0.28828987136247725,
+          "predicted_bits": 32.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.20803732617030724,
+          "precision": 0.41508152173913043,
+          "recall": 0.3000834316471813,
+          "predicted_bits": 32.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.20423967973871673
+      },
+      {
+        "threshold": 0.3,
+        "original_adducts": {
+          "tanimoto": 0.19451392896404046,
+          "precision": 0.532429718875502,
+          "recall": 0.236836230986754,
+          "predicted_bits": 20.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.19936470585098487,
+          "precision": 0.5378458498023715,
+          "recall": 0.24336677315030875,
+          "predicted_bits": 20.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.19693931740751267
+      },
+      {
+        "threshold": 0.5,
+        "original_adducts": {
+          "tanimoto": 0.15183806854111903,
+          "precision": 0.6648411829134722,
+          "recall": 0.16465146734124197,
+          "predicted_bits": 11.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.16560722532156777,
+          "precision": 0.7080488681279195,
+          "recall": 0.17882659532153672,
+          "predicted_bits": 11.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.15872264693134341
+      },
+      {
+        "threshold": 0.7,
+        "original_adducts": {
+          "tanimoto": 0.12588988134763968,
+          "precision": 0.7306726907630522,
+          "recall": 0.13217662849376838,
+          "predicted_bits": 8.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.1361946069137273,
+          "precision": 0.7724802371541502,
+          "recall": 0.1426009847014461,
+          "predicted_bits": 8.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.1310422441306835
+      }
+    ]
+  },
+  "after": {
+    "threshold": 0.2,
+    "original_adducts": {
+      "tanimoto": 0.20396377995883644,
+      "precision": 0.4279785809906292,
+      "recall": 0.2847251536236047,
+      "predicted_bits": 30.0,
+      "true_bits": 46.40562248995984
+    },
+    "negative_adduct": {
+      "tanimoto": 0.21070662395524414,
+      "precision": 0.4353096179183135,
+      "recall": 0.2951225224714326,
+      "predicted_bits": 30.0,
+      "true_bits": 45.58695652173913
+    },
+    "balanced_tanimoto": 0.2073352019570403,
+    "original_adduct_only_threshold": 0.2,
+    "original_adduct_spectra": 498,
+    "negative_adduct_spectra": 506,
+    "threshold_sweep": [
+      {
+        "threshold": 0.005,
+        "original_adducts": {
+          "tanimoto": 0.04512859993344807,
+          "precision": 0.04605029805833019,
+          "recall": 0.7005935211545631,
+          "predicted_bits": 702.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.0448314901031709,
+          "precision": 0.04571636093375223,
+          "recall": 0.7083020948534354,
+          "predicted_bits": 702.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.04498004501830948
+      },
+      {
+        "threshold": 0.01,
+        "original_adducts": {
+          "tanimoto": 0.05794953732739261,
+          "precision": 0.06000689876068692,
+          "recall": 0.6377338768131489,
+          "predicted_bits": 489.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.05812026106219383,
+          "precision": 0.06008875093964451,
+          "recall": 0.649709574344891,
+          "predicted_bits": 489.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.058034899194793224
+      },
+      {
+        "threshold": 0.015,
+        "original_adducts": {
+          "tanimoto": 0.07118675342908141,
+          "precision": 0.07516902343266622,
+          "recall": 0.5846331289201513,
+          "predicted_bits": 357.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.07208731884530548,
+          "precision": 0.07590150684779841,
+          "recall": 0.6007764933717757,
+          "predicted_bits": 357.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.07163703613719344
+      },
+      {
+        "threshold": 0.02,
+        "original_adducts": {
+          "tanimoto": 0.08372861918228866,
+          "precision": 0.09039795545819641,
+          "recall": 0.5432596623246657,
+          "predicted_bits": 275.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.08524311308079055,
+          "precision": 0.09166367229608335,
+          "recall": 0.5605158798336467,
+          "predicted_bits": 275.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.0844858661315396
+      },
+      {
+        "threshold": 0.03,
+        "original_adducts": {
+          "tanimoto": 0.10314497614345342,
+          "precision": 0.1151835063024375,
+          "recall": 0.5096429518122105,
+          "predicted_bits": 202.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.10529482626785454,
+          "precision": 0.1169725668218996,
+          "recall": 0.5268095953988964,
+          "predicted_bits": 202.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.10421990120565397
+      },
+      {
+        "threshold": 0.04,
+        "original_adducts": {
+          "tanimoto": 0.11775147560487775,
+          "precision": 0.1357900738757499,
+          "recall": 0.4827386151173654,
+          "predicted_bits": 162.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.12070957500890425,
+          "precision": 0.13832772166105498,
+          "recall": 0.5007631798170099,
+          "predicted_bits": 162.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.119230525306891
+      },
+      {
+        "threshold": 0.05,
+        "original_adducts": {
+          "tanimoto": 0.13096106352409823,
+          "precision": 0.15620691722112331,
+          "recall": 0.45960883006242625,
+          "predicted_bits": 134.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.13436674518996686,
+          "precision": 0.15912040587575954,
+          "recall": 0.47697459927461705,
+          "predicted_bits": 134.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.13266390435703254
+      },
+      {
+        "threshold": 0.075,
+        "original_adducts": {
+          "tanimoto": 0.154683522439694,
+          "precision": 0.20267884725716054,
+          "recall": 0.40604764366539114,
+          "predicted_bits": 91.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.15691091401165197,
+          "precision": 0.20403509533944317,
+          "recall": 0.4157531218037458,
+          "predicted_bits": 91.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.155797218225673
+      },
+      {
+        "threshold": 0.1,
+        "original_adducts": {
+          "tanimoto": 0.17724289465515766,
+          "precision": 0.2580784677170219,
+          "recall": 0.3704805872410043,
+          "predicted_bits": 65.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.17960320412771136,
+          "precision": 0.2593797506840985,
+          "recall": 0.3786458067230646,
+          "predicted_bits": 65.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.1784230493914345
+      },
+      {
+        "threshold": 0.15,
+        "original_adducts": {
+          "tanimoto": 0.19381138934399536,
+          "precision": 0.34026582520558424,
+          "recall": 0.3170820634541138,
+          "predicted_bits": 42.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.20171727744786494,
+          "precision": 0.3493788819875776,
+          "recall": 0.3307690590445544,
+          "predicted_bits": 42.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.19776433339593014
+      },
+      {
+        "threshold": 0.2,
+        "original_adducts": {
+          "tanimoto": 0.20396377995883644,
+          "precision": 0.4279785809906292,
+          "recall": 0.2847251536236047,
+          "predicted_bits": 30.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.21070662395524414,
+          "precision": 0.4353096179183135,
+          "recall": 0.2951225224714326,
+          "predicted_bits": 30.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.2073352019570403
+      },
+      {
+        "threshold": 0.3,
+        "original_adducts": {
+          "tanimoto": 0.19968457260062916,
+          "precision": 0.5444779116465863,
+          "recall": 0.24195187805911206,
+          "predicted_bits": 20.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.20748582811572602,
+          "precision": 0.5562252964426877,
+          "recall": 0.2515103942234344,
+          "predicted_bits": 20.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.2035852003581776
+      },
+      {
+        "threshold": 0.5,
+        "original_adducts": {
+          "tanimoto": 0.15183806854111903,
+          "precision": 0.6648411829134722,
+          "recall": 0.16465146734124197,
+          "predicted_bits": 11.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.16560722532156777,
+          "precision": 0.7080488681279195,
+          "recall": 0.17882659532153672,
+          "predicted_bits": 11.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.15872264693134341
+      },
+      {
+        "threshold": 0.7,
+        "original_adducts": {
+          "tanimoto": 0.12588988134763968,
+          "precision": 0.7306726907630522,
+          "recall": 0.13217662849376838,
+          "predicted_bits": 8.0,
+          "true_bits": 46.40562248995984
+        },
+        "negative_adduct": {
+          "tanimoto": 0.1361946069137273,
+          "precision": 0.7724802371541502,
+          "recall": 0.1426009847014461,
+          "predicted_bits": 8.0,
+          "true_bits": 45.58695652173913
+        },
+        "balanced_tanimoto": 0.1310422441306835
+      }
+    ]
+  },
+  "same_threshold_deltas": {
+    "threshold": 0.2,
+    "positive": 0.003521746651710206,
+    "negative": 0.002669297784936908
+  },
+  "pilot_gate": {
+    "maximum_positive_tanimoto_loss": 0.02,
+    "minimum_negative_coverage": 0.5,
+    "negative_tanimoto_must_improve": true
+  }
+}

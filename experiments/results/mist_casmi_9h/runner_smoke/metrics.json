@@ -1,0 +1,210 @@
+{
+  "data": {
+    "path": "spectrum_encoder_module\\artifacts\\mist_casmi_9h\\runner_smoke\\sample.parquet",
+    "bytes": 38698,
+    "modified_ns": 1794941167292630400
+  },
+  "decoder_checkpoint": {
+    "path": "SMILES_decoder_module\\MS-GPT\\ms_gpt_mlm.pt",
+    "bytes": 600506954,
+    "modified_ns": 1794239783552847000
+  },
+  "source_rows": 16,
+  "target_rows": 16,
+  "samples": 25,
+  "batch_size": 8,
+  "seed": 42,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4060",
+  "torch": "2.10.0+cu128",
+  "compile_backend": "eager",
+  "mist_checkpoint": {
+    "path": "mist_msg_noaug.ckpt",
+    "bytes": 289222619,
+    "modified_ns": 1794500909987775700
+  },
+  "threshold": 0.2,
+  "generation": "cuda_graph_prefix",
+  "reuse_candidates": "exact_conditioning",
+  "decoder_batch_size": 8,
+  "staged": true,
+  "competition_scoring": {
+    "rank_limit": 25,
+    "rdkit_version": "2026.03.3",
+    "unit": "reading"
+  },
+  "allow_negative": true,
+  "phase": "done",
+  "rows_scanned": 16,
+  "overall": {
+    "rows": 16,
+    "scored_rows": 16,
+    "canonical_labels": 16,
+    "encoded": 16,
+    "encoded_rate": 1.0,
+    "decoder_eligible": 16,
+    "decoder_eligible_rate": 1.0,
+    "status_counts": {
+      "evaluated": 16
+    },
+    "fingerprint": {
+      "tanimoto": 0.18849924004380117,
+      "precision": 0.376953125,
+      "recall": 0.29095521821734804,
+      "predicted_bits": 32.0,
+      "true_bits": 44.5625
+    },
+    "with_guesses": 16,
+    "guess_coverage": 1.0,
+    "mean_guesses": 14.375,
+    "with_formula_match": 5,
+    "valid_sample_rate": 0.61,
+    "mrr_at_25": 0.0,
+    "hits_at_1": 0,
+    "hits_at_5": 0,
+    "hits_at_10": 0,
+    "hits_at_25": 0,
+    "misses_at_25": 16,
+    "ranks": {}
+  },
+  "by_adduct": {
+    "[M+H]+": {
+      "rows": 11,
+      "scored_rows": 11,
+      "canonical_labels": 11,
+      "encoded": 11,
+      "encoded_rate": 1.0,
+      "decoder_eligible": 11,
+      "decoder_eligible_rate": 1.0,
+      "status_counts": {
+        "evaluated": 11
+      },
+      "fingerprint": {
+        "tanimoto": 0.1907863631575955,
+        "precision": 0.3721590909090909,
+        "recall": 0.3045074037571238,
+        "predicted_bits": 32.0,
+        "true_bits": 42.90909090909091
+      },
+      "with_guesses": 11,
+      "guess_coverage": 1.0,
+      "mean_guesses": 12.909090909090908,
+      "with_formula_match": 4,
+      "valid_sample_rate": 0.5636363636363636,
+      "mrr_at_25": 0.0,
+      "hits_at_1": 0,
+      "hits_at_5": 0,
+      "hits_at_10": 0,
+      "hits_at_25": 0,
+      "misses_at_25": 11,
+      "ranks": {}
+    },
+    "[M+K]+": {
+      "rows": 3,
+      "scored_rows": 3,
+      "canonical_labels": 3,
+      "encoded": 3,
+      "encoded_rate": 1.0,
+      "decoder_eligible": 3,
+      "decoder_eligible_rate": 1.0,
+      "status_counts": {
+        "evaluated": 3
+      },
+      "fingerprint": {
+        "tanimoto": 0.17579523095240668,
+        "precision": 0.3958333333333333,
+        "recall": 0.24118358330426695,
+        "predicted_bits": 32.0,
+        "true_bits": 52.666666666666664
+      },
+      "with_guesses": 3,
+      "guess_coverage": 1.0,
+      "mean_guesses": 17.333333333333332,
+      "with_formula_match": 1,
+      "valid_sample_rate": 0.6933333333333334,
+      "mrr_at_25": 0.0,
+      "hits_at_1": 0,
+      "hits_at_5": 0,
+      "hits_at_10": 0,
+      "hits_at_25": 0,
+      "misses_at_25": 3,
+      "ranks": {}
+    },
+    "[M+NH4]+": {
+      "rows": 1,
+      "scored_rows": 1,
+      "canonical_labels": 1,
+      "encoded": 1,
+      "encoded_rate": 1.0,
+      "decoder_eligible": 1,
+      "decoder_eligible_rate": 1.0,
+      "status_counts": {
+        "evaluated": 1
+      },
+      "fingerprint": {
+        "tanimoto": 0.19298245614035087,
+        "precision": 0.34375,
+        "recall": 0.3055555555555556,
+        "predicted_bits": 32.0,
+        "true_bits": 36.0
+      },
+      "with_guesses": 1,
+      "guess_coverage": 1.0,
+      "mean_guesses": 17.0,
+      "with_formula_match": 0,
+      "valid_sample_rate": 0.68,
+      "mrr_at_25": 0.0,
+      "hits_at_1": 0,
+      "hits_at_5": 0,
+      "hits_at_10": 0,
+      "hits_at_25": 0,
+      "misses_at_25": 1,
+      "ranks": {}
+    },
+    "[M+Na]+": {
+      "rows": 1,
+      "scored_rows": 1,
+      "canonical_labels": 1,
+      "encoded": 1,
+      "encoded_rate": 1.0,
+      "decoder_eligible": 1,
+      "decoder_eligible_rate": 1.0,
+      "status_counts": {
+        "evaluated": 1
+      },
+      "fingerprint": {
+        "tanimoto": 0.19696969696969696,
+        "precision": 0.40625,
+        "recall": 0.2765957446808511,
+        "predicted_bits": 32.0,
+        "true_bits": 47.0
+      },
+      "with_guesses": 1,
+      "guess_coverage": 1.0,
+      "mean_guesses": 19.0,
+      "with_formula_match": 0,
+      "valid_sample_rate": 0.8,
+      "mrr_at_25": 0.0,
+      "hits_at_1": 0,
+      "hits_at_5": 0,
+      "hits_at_10": 0,
+      "hits_at_25": 0,
+      "misses_at_25": 1,
+      "ranks": {}
+    }
+  },
+  "unique_decoder_inputs": 16,
+  "decoded_inputs": 16,
+  "decoder_calls_avoided": 0,
+  "decoder_reuse_rate": 0.0,
+  "elapsed_seconds": 42.186239099828526,
+  "rows_per_second": 0.3792705949003412,
+  "peak_cuda_allocated_mib": 2537.03564453125,
+  "timings_seconds": {
+    "encoder_setup": 1.1356379000935704,
+    "encoder": 9.719958199886605,
+    "decoder_setup": 7.680290899937972,
+    "candidate_generation": 15.840858299983665,
+    "scoring": 7.8069331999868155
+  }
+}

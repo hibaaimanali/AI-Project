@@ -1,0 +1,84 @@
+{
+  "target_stored_learned_scalars": 72298020,
+  "inherited_active_scalars": 27376896,
+  "adapter_scalars": 292162,
+  "added_residual_scalars": 44628962,
+  "stored_learned_scalars": 72298020,
+  "inherited_effective_dense_scalars": 70892800,
+  "effective_dense_scalars": 115813924,
+  "layers": [
+    {
+      "block": "Block 3 attention",
+      "layer": 0,
+      "rank": 2098,
+      "input_width": 1024,
+      "output_width": 1024,
+      "learned_scalars": 4301874
+    },
+    {
+      "block": "Block 3 attention",
+      "layer": 1,
+      "rank": 2098,
+      "input_width": 1024,
+      "output_width": 1024,
+      "learned_scalars": 4301874
+    },
+    {
+      "block": "Block 3 attention",
+      "layer": 2,
+      "rank": 2098,
+      "input_width": 1024,
+      "output_width": 1024,
+      "learned_scalars": 4301874
+    },
+    {
+      "block": "Block 3 attention",
+      "layer": 3,
+      "rank": 2098,
+      "input_width": 1024,
+      "output_width": 1024,
+      "learned_scalars": 4301874
+    },
+    {
+      "block": "Block 4 unfolding",
+      "layer": 0,
+      "rank": 2131,
+      "input_width": 1024,
+      "output_width": 256,
+      "learned_scalars": 2732115
+    },
+    {
+      "block": "Block 4 unfolding",
+      "layer": 1,
+      "rank": 2108,
+      "input_width": 1024,
+      "output_width": 512,
+      "learned_scalars": 3242556
+    },
+    {
+      "block": "Block 4 unfolding",
+      "layer": 2,
+      "rank": 2098,
+      "input_width": 1024,
+      "output_width": 1024,
+      "learned_scalars": 4301874
+    },
+    {
+      "block": "Block 4 unfolding",
+      "layer": 3,
+      "rank": 2098,
+      "input_width": 1024,
+      "output_width": 2048,
+      "learned_scalars": 6451250
+    },
+    {
+      "block": "Block 4 unfolding",
+      "layer": 4,
+      "rank": 2087,
+      "input_width": 1024,
+      "output_width": 4096,
+      "learned_scalars": 10693671
+    }
+  ],
+  "difference_from_target": 0
+}

@@ -1,0 +1,19 @@
+{
+  "settings": {
+    "paired_inputs": {
+      "path": "spectrum_encoder_module\\artifacts\\mist_raw_residual_10h\\paired_mist.bin",
+      "bytes": 73341618,
+      "modified_ns": 1795455352453329100
+    },
+    "teacher": {
+      "path": "spectrum_encoder_module\\artifacts\\mist_raw_residual_10h\\student.ckpt",
+      "bytes": 167599034,
+      "modified_ns": 1795455236107523900
+    }
+  },
+  "readings": 75923,
+  "fingerprint_bits": 4096,
+  "summary_width": 1024,
+  "device": "cuda",
+  "storage": "FP16"
+}

@@ -157,11 +157,19 @@ def _extend_adduct_projection(model, weights):
 
 
 class MistEncoder:
-    def __init__(self, checkpoint, device, *, allow_negative=True):
-        released = torch.load(checkpoint, map_location="cpu", weights_only=True)
+    def __init__(self, checkpoint, device, *, allow_negative=True, payload=None):
+        released = (torch.load(checkpoint, map_location="cpu", weights_only=True, mmap=True)
+                    if payload is None else payload)
         if "ema_model" not in released or "model" not in released.get("config", {}):
             raise ValueError("Expected a Coley Group MIST checkpoint with model config and EMA weights")
         model = ScaledMIST(**released["config"]["model"])
+        feedforward_size = released["config"]["model"].get("feedforward_size")
+        if feedforward_size is not None:
+            resize_feedforward(model, feedforward_size)
+        shared_linears = released["config"]["model"].get("shared_linears")
+        if shared_linears:
+            from .shared_linear import install_shared_linears
+            install_shared_linears(model, shared_linears)
         weights = released["ema_model"]
         if allow_negative:
             weights = _extend_adduct_projection(model, weights)
@@ -170,6 +178,16 @@ class MistEncoder:
         self.device = device
         self.allow_negative = allow_negative
         self.parameter_count = sum(parameter.numel() for parameter in model.parameters())
+        self.shared_linears = shared_linears
+
+    def featurize(self, row):
+        return spectrum_to_mist(row, allow_negative=self.allow_negative)
+
+    def materialize_for_inference(self):
+        if self.shared_linears:
+            from .shared_linear import materialize_shared_linears
+            materialize_shared_linears(self.model)
+        return self
 
     @torch.inference_mode()
     def predict(self, features):
@@ -179,3 +197,10 @@ class MistEncoder:
         if probabilities.shape != (len(features), FP_BITS) or not np.isfinite(probabilities).all():
             raise RuntimeError("MIST returned invalid fingerprint predictions")
         return probabilities
+
+
+def resize_feedforward(model, size):
+    width = model.encoder.hidden_size
+    for block in model.encoder.peak_attn_layers:
+        block.linear1 = torch.nn.Linear(width, size)
+        block.linear2 = torch.nn.Linear(size, width)

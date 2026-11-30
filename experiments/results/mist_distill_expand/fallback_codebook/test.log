@@ -1,0 +1,12 @@
+
+2026-11-23T14:21:48.194112+05:00 | attempt 1
+Waiting for the isolated CPU peak-bag candidate through 2026-11-23T21:37:00+05:00
+Validation frozen | raw 0.24500 | selected 0.51777 | student weight 0.7 | 7,032/8,192 accepted by both adapters
+Test expanded | 5,000/5,000 readings | mean Tanimoto 0.25644
+Test expanded_without_formula | 5,000/5,000 readings | mean Tanimoto 0.24659
+Test expanded_without_peaks | 5,000/5,000 readings | mean Tanimoto 0.25382
+Test expanded_without_formula_or_peaks | 5,000/5,000 readings | mean Tanimoto 0.22452
+Test student | 3,890/5,000 readings | mean Tanimoto 0.54687
+Test teacher | 3,890/5,000 readings | mean Tanimoto 0.54712
+Test hybrid | 5,000/5,000 readings | mean Tanimoto 0.49190 | 3,890 student-routed readings
+Predicted 1,213/1,213 fingerprints | spectrum_encoder_module\artifacts\mist_distill_expand\fallback_codebook\competition_fingerprints.npz

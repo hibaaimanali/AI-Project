@@ -1,0 +1,14 @@
+{
+  "incident_directory": "spectrum_encoder_module\\artifacts\\mist_native_wide_10h\\incident_full_compile",
+  "final_reported_optimizer_step": 34416,
+  "reason": "Full compiled BF16 backward produced catastrophic finite gradients; stored online and EMA snapshots fell to 0.29174 and 0.27819. Restarted from original healthy widened checkpoint.",
+  "prior_active_seconds": 3377.4348283999716,
+  "numeric_counters": {
+    "lr_scale": 0.5,
+    "faults": 10,
+    "recent": [],
+    "recovered": 8
+  },
+  "last_verified_step": 33922,
+  "extra_seconds_after_final_heartbeat": 14
+}

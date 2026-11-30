@@ -1,0 +1,2 @@
+W1124 08:33:30.177000 19688 .venv\Lib\site-packages\torch\_inductor\utils.py:1679] [0/0] Not enough SMs to use max_autotune_gemm mode
+residual_tail 128 1132.9282573896012

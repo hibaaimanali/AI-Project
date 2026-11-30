@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "spectrum_encoder_module\wide_native_experiment.py", line 63, in <module>
+    *reference, "--data", args.data, "--unlabeled-data", args.unlabeled_data, "--prior", args.prior,
+    
+  File "spectrum_encoder_module\wide_native_experiment.py", line 56, in main
+    evidence = ("BackendCompilerFailed", "InductorError", "torch._dynamo.exc.Unsupported")
+    ^^^^^
+  File "spectrum_encoder_module\wide_native_experiment.py", line 34, in run
+    run_stage(output, "benchmark_supervised", "spectrum_encoder_module.wide_native_benchmark", reference)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "spectrum_encoder_module\mist_experiment.py", line 42, in run_stage
+    raise RuntimeError(f"{name} failed twice (last exit code {result.returncode}). See {log}.")
+RuntimeError: train failed twice (last exit code 1). See spectrum_encoder_module\artifacts\mist_native_wide_10h\train.log.

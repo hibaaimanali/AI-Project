@@ -1,0 +1,22 @@
+Packed encoder.peak_attn_layers.0.linear1 | relative weight RMSE 0.02116
+Packed encoder.pairwise_featurizer.layers.0 | relative weight RMSE 0.02522
+Packed decoder.predict_bricks.2.0 | relative weight RMSE 0.02992
+Packed decoder.gate_bricks.2.0 | relative weight RMSE 0.01666
+Packed decoder.gate_bricks.3.0 | relative weight RMSE 0.02027
+Codebook student | step 0 | validation Tanimoto 0.525065 | blank-fragment delta +0.23643
+Codebook distill | step 10 | loss 0.033739
+Codebook distill | step 20 | loss 0.037853
+Codebook student | step 20 | validation Tanimoto 0.525361 | blank-fragment delta +0.23645
+Codebook distill | step 30 | loss 0.034939
+Codebook distill | step 40 | loss 0.032629
+Codebook student | step 40 | validation Tanimoto 0.525105 | blank-fragment delta +0.23618
+Codebook distill | step 50 | loss 0.033381
+Codebook distill | step 60 | loss 0.037923
+Codebook student | step 60 | validation Tanimoto 0.525128 | blank-fragment delta +0.23655
+Codebook distill | step 70 | loss 0.035792
+Codebook distill | step 80 | loss 0.031776
+Codebook student | step 80 | validation Tanimoto 0.525286 | blank-fragment delta +0.23610
+Codebook distill | step 90 | loss 0.033112
+Codebook distill | step 100 | loss 0.036568
+Codebook student | step 100 | validation Tanimoto 0.524992 | blank-fragment delta +0.23623
+Selected trained codebook checkpoint | 28,782,116 scalar parameters | 13.99% smaller checkpoint | Tanimoto 0.525361

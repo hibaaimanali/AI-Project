@@ -1,0 +1,6 @@
+{
+  "evidence": "numeric_nearby_diagnosis.json",
+  "reason": "Exact saved-batch backward reproduced catastrophic finite gradient amplification under full BF16 Inductor only; residual tail matched eager across four batches.",
+  "failed_update": 33923,
+  "mode": "residual_tail"
+}

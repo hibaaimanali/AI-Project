@@ -1,0 +1,22 @@
+
+2026-11-18T16:15:51.888989+05:00 | attempt 1
+MIST | 0/5,000 rows checked
+🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in .venv\Lib\site-packages\safe\trainer\model.py.
+MIST | 32/5,000 rows checked
+MIST | 4,113/5,000 rows checked
+MIST | 5,000/5,000 rows checked
+MIST complete | 3,876 unique inputs
+SMILES_decoder_module\.upstream\src\ms_gpt\models\conditional_mlm.py:75: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.self_attn = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+MS-GPT | 0/3,876 unique inputs decoded
+MS-GPT | 8/3,876 unique inputs decoded and ranked | 0.6 inputs/s
+MS-GPT | 1,024/3,876 unique inputs decoded and ranked | 7.8 inputs/s
+MS-GPT | 2,048/3,876 unique inputs decoded and ranked | 5.9 inputs/s
+MS-GPT | 3,072/3,876 unique inputs decoded and ranked | 4.9 inputs/s
+MS-GPT | 3,876/3,876 unique inputs decoded and ranked | 4.2 inputs/s
+🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in .venv\Lib\site-packages\safe\trainer\model.py.
+🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in .venv\Lib\site-packages\safe\trainer\model.py.
+🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in .venv\Lib\site-packages\safe\trainer\model.py.
+🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in .venv\Lib\site-packages\safe\trainer\model.py.
+MRR@25 0.108342 | 570/5,000 readings recovered.
+Saved done summary to spectrum_encoder_module\artifacts\mist_casmi_9h\finetuned_metrics.json

@@ -1,0 +1,103 @@
+
+2026-11-17T23:50:44.544783+05:00 | attempt 1
+train cache | 44,767 usable spectra prepared
+train cache | 89,510 usable spectra prepared
+train cache | 133,974 usable spectra prepared
+train cache | 178,495 usable spectra prepared
+train cache | 223,542 usable spectra prepared
+train cache | 268,194 usable spectra prepared
+train cache | 312,879 usable spectra prepared
+train cache | 359,772 usable spectra prepared
+train cache | 419,489 usable spectra prepared
+train cache | 479,404 usable spectra prepared
+train cache | 533,491 usable spectra prepared
+train cache | 588,828 usable spectra prepared
+train cache | 644,178 usable spectra prepared
+train cache | 698,627 usable spectra prepared
+train cache | 749,272 usable spectra prepared
+Timed training | 786,107/1,015,843 usable spectra | 9 hours.
+Step 1 | 64 exposures | loss 1.5146 | 9.00 h remaining
+Step 1,050 | 67,200 exposures | loss 1.4695 | 8.98 h remaining
+Step 2,088 | 133,632 exposures | loss 1.4622 | 8.97 h remaining
+Step 3,004 | 192,256 exposures | loss 1.4569 | 8.95 h remaining
+Step 3,814 | 244,096 exposures | loss 1.4520 | 8.93 h remaining
+Step 4,796 | 306,944 exposures | loss 1.4534 | 8.92 h remaining
+Step 5,857 | 374,848 exposures | loss 1.4521 | 8.90 h remaining
+Step 6,926 | 443,264 exposures | loss 1.4494 | 8.88 h remaining
+Step 8,076 | 516,864 exposures | loss 1.4518 | 8.87 h remaining
+Step 9,225 | 590,400 exposures | loss 1.4508 | 8.85 h remaining
+Step 10,379 | 664,256 exposures | loss 1.4509 | 8.83 h remaining
+Step 11,528 | 737,792 exposures | loss 1.4487 | 8.82 h remaining
+Step 12,648 | 809,467 exposures | loss 1.4540 | 8.80 h remaining
+Step 13,768 | 881,147 exposures | loss 1.4506 | 8.78 h remaining
+Step 14,916 | 954,619 exposures | loss 1.4514 | 8.77 h remaining
+Validation | step 16,047 | balanced Tanimoto 0.2159 | threshold 0.2 | selected
+Step 16,048 | 1,027,067 exposures | loss 1.4512 | 8.75 h remaining
+Step 17,191 | 1,100,219 exposures | loss 1.4513 | 8.73 h remaining
+Step 18,332 | 1,173,243 exposures | loss 1.4512 | 8.71 h remaining
+Step 19,480 | 1,246,715 exposures | loss 1.4507 | 8.70 h remaining
+Step 20,634 | 1,320,571 exposures | loss 1.4515 | 8.68 h remaining
+Step 21,787 | 1,394,363 exposures | loss 1.4492 | 8.66 h remaining
+Step 22,941 | 1,468,219 exposures | loss 1.4517 | 8.65 h remaining
+Step 24,096 | 1,542,139 exposures | loss 1.4514 | 8.63 h remaining
+Step 25,249 | 1,615,926 exposures | loss 1.4550 | 8.61 h remaining
+Step 26,404 | 1,689,846 exposures | loss 1.4505 | 8.60 h remaining
+Step 27,560 | 1,763,830 exposures | loss 1.4520 | 8.58 h remaining
+Step 28,716 | 1,837,814 exposures | loss 1.4493 | 8.56 h remaining
+Step 29,873 | 1,911,862 exposures | loss 1.4457 | 8.55 h remaining
+Step 31,025 | 1,985,590 exposures | loss 1.4479 | 8.53 h remaining
+Step 32,182 | 2,059,638 exposures | loss 1.4484 | 8.51 h remaining
+Validation | step 33,321 | balanced Tanimoto 0.2165 | threshold 0.2 | selected
+Step 33,322 | 2,132,598 exposures | loss 1.4480 | 8.49 h remaining
+Step 34,475 | 2,206,390 exposures | loss 1.4500 | 8.48 h remaining
+Step 35,631 | 2,280,374 exposures | loss 1.4482 | 8.46 h remaining
+Step 36,786 | 2,354,294 exposures | loss 1.4479 | 8.44 h remaining
+Step 37,943 | 2,428,337 exposures | loss 1.4516 | 8.43 h remaining
+Step 39,095 | 2,502,065 exposures | loss 1.4523 | 8.41 h remaining
+Step 40,251 | 2,576,049 exposures | loss 1.4523 | 8.39 h remaining
+Step 41,405 | 2,649,905 exposures | loss 1.4498 | 8.38 h remaining
+Step 42,560 | 2,723,825 exposures | loss 1.4482 | 8.36 h remaining
+Step 43,714 | 2,797,681 exposures | loss 1.4492 | 8.34 h remaining
+Step 44,868 | 2,871,537 exposures | loss 1.4498 | 8.33 h remaining
+Step 46,024 | 2,945,521 exposures | loss 1.4517 | 8.31 h remaining
+Step 47,182 | 3,019,633 exposures | loss 1.4486 | 8.29 h remaining
+Step 48,338 | 3,093,617 exposures | loss 1.4521 | 8.28 h remaining
+Step 49,495 | 3,167,660 exposures | loss 1.4480 | 8.26 h remaining
+Validation | step 50,630 | balanced Tanimoto 0.2159 | threshold 0.2 | earlier checkpoint retained
+Step 50,631 | 3,240,364 exposures | loss 1.4516 | 8.24 h remaining
+Step 51,785 | 3,314,220 exposures | loss 1.4501 | 8.23 h remaining
+Step 52,940 | 3,388,140 exposures | loss 1.4522 | 8.21 h remaining
+Step 54,095 | 3,462,060 exposures | loss 1.4518 | 8.19 h remaining
+Step 55,250 | 3,535,980 exposures | loss 1.4479 | 8.18 h remaining
+Step 56,406 | 3,609,964 exposures | loss 1.4501 | 8.16 h remaining
+Step 57,561 | 3,683,884 exposures | loss 1.4502 | 8.14 h remaining
+Step 58,714 | 3,757,676 exposures | loss 1.4499 | 8.13 h remaining
+Step 59,856 | 3,830,764 exposures | loss 1.4512 | 8.11 h remaining
+Step 61,013 | 3,904,812 exposures | loss 1.4533 | 8.09 h remaining
+Step 62,168 | 3,978,727 exposures | loss 1.4515 | 8.08 h remaining
+Step 63,323 | 4,052,647 exposures | loss 1.4502 | 8.06 h remaining
+Step 64,478 | 4,126,567 exposures | loss 1.4529 | 8.04 h remaining
+Step 65,631 | 4,200,359 exposures | loss 1.4500 | 8.03 h remaining
+Step 66,789 | 4,274,471 exposures | loss 1.4502 | 8.01 h remaining
+Validation | step 67,931 | balanced Tanimoto 0.2165 | threshold 0.2 | selected
+Step 67,932 | 4,347,623 exposures | loss 1.4499 | 7.99 h remaining
+Step 69,087 | 4,421,543 exposures | loss 1.4501 | 7.97 h remaining
+Step 70,235 | 4,495,015 exposures | loss 1.4528 | 7.96 h remaining
+Step 71,393 | 4,569,127 exposures | loss 1.4491 | 7.94 h remaining
+Step 72,549 | 4,643,111 exposures | loss 1.4507 | 7.92 h remaining
+Step 73,706 | 4,717,154 exposures | loss 1.4512 | 7.91 h remaining
+Step 74,856 | 4,790,754 exposures | loss 1.4483 | 7.89 h remaining
+Step 76,013 | 4,864,802 exposures | loss 1.4488 | 7.87 h remaining
+Step 77,169 | 4,938,786 exposures | loss 1.4531 | 7.86 h remaining
+Step 78,326 | 5,012,834 exposures | loss 1.4494 | 7.84 h remaining
+Step 79,476 | 5,086,434 exposures | loss 1.4515 | 7.82 h remaining
+Step 80,632 | 5,160,418 exposures | loss 1.4493 | 7.81 h remaining
+Step 81,784 | 5,234,146 exposures | loss 1.4506 | 7.79 h remaining
+Step 82,939 | 5,308,066 exposures | loss 1.4513 | 7.77 h remaining
+Step 84,095 | 5,382,050 exposures | loss 1.4526 | 7.76 h remaining
+Validation | step 85,231 | balanced Tanimoto 0.2165 | threshold 0.2 | earlier checkpoint retained
+Step 85,232 | 5,454,818 exposures | loss 1.4516 | 7.74 h remaining
+Step 86,386 | 5,528,669 exposures | loss 1.4516 | 7.72 h remaining
+Step 87,541 | 5,602,589 exposures | loss 1.4514 | 7.71 h remaining
+Step 88,696 | 5,676,509 exposures | loss 1.4509 | 7.69 h remaining
+Step 89,835 | 5,749,405 exposures | loss 1.4491 | 7.67 h remaining

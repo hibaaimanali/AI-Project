@@ -1,0 +1,13 @@
+🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in .venv\Lib\site-packages\safe\trainer\model.py.
+Decoded 3,528/5,375 fingerprint/formula inputs
+Decoded 3,840/5,375 fingerprint/formula inputs
+Decoded 4,176/5,375 fingerprint/formula inputs
+Decoded 4,488/5,375 fingerprint/formula inputs
+Decoded 4,800/5,375 fingerprint/formula inputs
+Decoded 5,136/5,375 fingerprint/formula inputs
+Decoded 5,375/5,375 fingerprint/formula inputs
+🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in .venv\Lib\site-packages\safe\trainer\model.py.
+🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in .venv\Lib\site-packages\safe\trainer\model.py.
+🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in .venv\Lib\site-packages\safe\trainer\model.py.
+🚨 `inputs` is part of SAFEDoubleHeadsModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in .venv\Lib\site-packages\safe\trainer\model.py.
+Verified 400 molecules and 10,000 candidates in spectrum_encoder_module\artifacts\mist_native_wide_10h\casmi_submission\submission.csv

@@ -1,0 +1,11 @@
+{
+  "stage": "complete",
+  "local_time": "2026-11-24T08:14:09.169258+05:00",
+  "result": {
+    "stage": "complete",
+    "selected_arm": "residual",
+    "checkpoint": "spectrum_encoder_module\\artifacts\\mist_raw_residual_10h\\final_encoder.ckpt",
+    "report": "spectrum_encoder_module\\artifacts\\mist_raw_residual_10h\\test_report.json",
+    "unlabeled_predictions": "spectrum_encoder_module\\artifacts\\mist_raw_residual_10h\\competition_fingerprints.npz"
+  }
+}

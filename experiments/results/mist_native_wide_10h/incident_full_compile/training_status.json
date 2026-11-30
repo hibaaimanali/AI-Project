@@ -1,0 +1,86 @@
+{
+  "stage": "training",
+  "mode": "residual_tail",
+  "settings": {
+    "teacher": {
+      "path": "spectrum_encoder_module\\artifacts\\mist_raw_residual_10h\\final_encoder.ckpt",
+      "bytes": 201376069,
+      "modified_ns": 1795490029846369900
+    },
+    "raw_training": {
+      "path": "spectrum_encoder_module\\artifacts\\mist_distill_expand\\raw_train.bin",
+      "bytes": 2553430376,
+      "modified_ns": 1795412924267244800
+    },
+    "raw_validation": {
+      "path": "spectrum_encoder_module\\artifacts\\mist_distill_expand\\raw_validation.bin",
+      "bytes": 9232384,
+      "modified_ns": 1795412816414201900
+    },
+    "paired_targets": {
+      "path": "spectrum_encoder_module\\artifacts\\mist_raw_residual_10h\\paired_targets.json",
+      "bytes": 615,
+      "modified_ns": 1795455470737168200
+    },
+    "seed": 42,
+    "batch_size": 128,
+    "paired_per_batch": 16,
+    "epoch_requirement": {
+      "minimum_full_primary_epochs": 3,
+      "eligible_training_readings": 2265688,
+      "primary_readings_per_update": 112,
+      "minimum_primary_exposures_per_arm": 6797064,
+      "first_eligible_update_per_arm": 60689,
+      "counting_rule": "Complete each seeded permutation of all primary training rows. Auxiliary teacher draws do not count."
+    },
+    "ranks": {
+      "attention": [
+        2098,
+        2098,
+        2098,
+        2098
+      ],
+      "unfolding": [
+        2131,
+        2108,
+        2098,
+        2098,
+        2087
+      ]
+    },
+    "active_budget_seconds": 36000.0,
+    "ema_decay": 0.999,
+    "schedule_version": 1,
+    "loss": {
+      "cosine_weight": 1.0,
+      "tanimoto_weight": 0.3,
+      "iterative_weight": 0.25,
+      "bce_weight": 0.35,
+      "bce_positive_weight": 6.0,
+      "kd_fingerprint_weight": 0.1,
+      "kd_summary_weight": 0.03
+    },
+    "base_learning_rates": [
+      4e-05,
+      8e-05
+    ]
+  },
+  "optimizer_steps": 34416,
+  "primary_exposures": 3854592,
+  "paired_exposures": 550656,
+  "completed_primary_epochs": 1,
+  "primary_passes": 1.7012898510297976,
+  "active_training_seconds": 3363.4348283999716,
+  "active_seconds_remaining": 32636.56517160003,
+  "current_session_spectra_per_second": 931.1799247783922,
+  "peak_allocated_gib": 3.2015461921691895,
+  "numeric_recovery": {
+    "faults": 10,
+    "recovered": 8,
+    "recent": [],
+    "lr_scale": 0.5,
+    "first_attempt_mode": "residual_tail"
+  },
+  "best": null,
+  "mean_recent_loss": 0.9460623860359192
+}

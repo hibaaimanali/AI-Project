@@ -1,0 +1,33 @@
+{
+  "batch_size": 48,
+  "paired_per_batch": 6,
+  "timed_steps_per_arm": 20,
+  "seconds": 3.7257019999669865,
+  "native_spectrum_spectra_per_second": {
+    "control": 774.4036366418934,
+    "residual": 657.182923931316
+  },
+  "paired_batch_counterfactual_spectra_per_second": 355.4970829200783,
+  "peak_gpu_gib": 2.2458977699279785,
+  "initial_max_absolute_probability_error": 0.0,
+  "capacity": {
+    "control": {
+      "inherited_active_scalars": 27376896,
+      "adapter_scalars": 292162,
+      "added_residual_scalars": 0,
+      "stored_learned_scalars": 27669058,
+      "inherited_effective_dense_scalars": 70892800,
+      "effective_dense_scalars": 71184962
+    },
+    "residual": {
+      "inherited_active_scalars": 27376896,
+      "adapter_scalars": 292162,
+      "added_residual_scalars": 9553600,
+      "stored_learned_scalars": 37222658,
+      "inherited_effective_dense_scalars": 70892800,
+      "effective_dense_scalars": 80738562
+    }
+  },
+  "final_batch_loss": 1.6566001176834106,
+  "attempts": []
+}

@@ -1,0 +1,22 @@
+{
+  "backend": "inductor",
+  "batch_size": 64,
+  "steps_per_block": 20,
+  "gpu": "NVIDIA GeForce RTX 4060",
+  "concurrent_timed_training": true,
+  "eager_warmup_seconds": 0.676786300027743,
+  "eager_blocks_seconds": [
+    2.2892471000086516,
+    2.2208435999928042,
+    2.248975499998778,
+    2.270329499966465
+  ],
+  "state": "measured",
+  "compile_and_first_step_seconds": 102.7386387999868,
+  "compiled_blocks_seconds": [
+    2.016067099990323,
+    2.0184772999491543,
+    1.9995147000299767
+  ],
+  "eager_to_compiled_speedup": 1.1208220698574305
+}

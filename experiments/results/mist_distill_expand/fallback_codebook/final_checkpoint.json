@@ -1,0 +1,3050 @@
+{
+  "architecture": "mist_raw_student_hybrid",
+  "checkpoint": "spectrum_encoder_module\\artifacts\\mist_distill_expand\\fallback_codebook\\final_encoder.ckpt",
+  "hybrid_selected": true,
+  "selected": {
+    "auxiliary_weight": 0.75,
+    "student_weight": 0.7000000000000001,
+    "threshold": 0.35,
+    "tanimoto": 0.5177654688446326,
+    "all_reading_tanimoto": 0.5177654688446326,
+    "auxiliary_weight_without_formula": 0.75,
+    "threshold_without_formula": 0.35,
+    "per_adduct": {
+      "[2M+Ca]2+": {
+        "spectra": 1,
+        "tanimoto": 0.19402985074626866,
+        "precision": 0.38235294117647056,
+        "recall": 0.2826086956521739,
+        "predicted_bits": 34.0,
+        "true_bits": 46.0
+      },
+      "[2M+H]+": {
+        "spectra": 56,
+        "tanimoto": 0.2928344488518087,
+        "precision": 0.5856441282633809,
+        "recall": 0.37196156469842256,
+        "predicted_bits": 28.714285714285715,
+        "true_bits": 45.464285714285715
+      },
+      "[2M+NH4]+": {
+        "spectra": 3,
+        "tanimoto": 0.3418201516793066,
+        "precision": 0.5422619047619047,
+        "recall": 0.45136054421768707,
+        "predicted_bits": 34.0,
+        "true_bits": 43.0
+      },
+      "[2M+Na-2H]-": {
+        "spectra": 5,
+        "tanimoto": 0.29925294217977144,
+        "precision": 0.593444055944056,
+        "recall": 0.3914957264957265,
+        "predicted_bits": 17.2,
+        "true_bits": 25.8
+      },
+      "[2M+Na]+": {
+        "spectra": 96,
+        "tanimoto": 0.2513522695091642,
+        "precision": 0.558588330632681,
+        "recall": 0.3143521765427189,
+        "predicted_bits": 25.96875,
+        "true_bits": 46.34375
+      },
+      "[2M-H]-": {
+        "spectra": 71,
+        "tanimoto": 0.3100855711746208,
+        "precision": 0.5966730406013063,
+        "recall": 0.39399268544701976,
+        "predicted_bits": 26.704225352112676,
+        "true_bits": 40.732394366197184
+      },
+      "[M+2H]2+": {
+        "spectra": 1,
+        "tanimoto": 0.1497005988023952,
+        "precision": 0.21367521367521367,
+        "recall": 0.3333333333333333,
+        "predicted_bits": 117.0,
+        "true_bits": 75.0
+      },
+      "[M+C2H4O2-H]-": {
+        "spectra": 10,
+        "tanimoto": 0.7937908030725902,
+        "precision": 0.8370910975493551,
+        "recall": 0.8444155844155844,
+        "predicted_bits": 49.0,
+        "true_bits": 48.9
+      },
+      "[M+CH2O2-H]-": {
+        "spectra": 131,
+        "tanimoto": 0.3480809496515687,
+        "precision": 0.5887614086405987,
+        "recall": 0.4452844657291395,
+        "predicted_bits": 43.25954198473283,
+        "true_bits": 56.51908396946565
+      },
+      "[M+Cl]-": {
+        "spectra": 69,
+        "tanimoto": 0.27482839705349865,
+        "precision": 0.5126785047356853,
+        "recall": 0.3648465470615536,
+        "predicted_bits": 35.55072463768116,
+        "true_bits": 50.594202898550726
+      },
+      "[M+H]+": {
+        "spectra": 3985,
+        "tanimoto": 0.5772993718849982,
+        "precision": 0.7535335858190431,
+        "recall": 0.6614609538794018,
+        "predicted_bits": 37.554328732747805,
+        "true_bits": 42.91367628607277
+      },
+      "[M+K]+": {
+        "spectra": 147,
+        "tanimoto": 0.3559333837356206,
+        "precision": 0.5287119374778815,
+        "recall": 0.47322015375213783,
+        "predicted_bits": 44.12925170068027,
+        "true_bits": 48.802721088435376
+      },
+      "[M+NH4]+": {
+        "spectra": 231,
+        "tanimoto": 0.43005064000633286,
+        "precision": 0.5930531471796153,
+        "recall": 0.5362219010815905,
+        "predicted_bits": 47.095238095238095,
+        "true_bits": 51.60606060606061
+      },
+      "[M+Na]+": {
+        "spectra": 1112,
+        "tanimoto": 0.40733945346062506,
+        "precision": 0.5761509395312921,
+        "recall": 0.5238530431785288,
+        "predicted_bits": 43.27517985611511,
+        "true_bits": 47.13309352517986
+      },
+      "[M-2H2O+H]+": {
+        "spectra": 7,
+        "tanimoto": 0.39540290395075667,
+        "precision": 0.5995098170983912,
+        "recall": 0.526972083094532,
+        "predicted_bits": 37.857142857142854,
+        "true_bits": 43.285714285714285
+      },
+      "[M-2H]-": {
+        "spectra": 9,
+        "tanimoto": 0.814815554923011,
+        "precision": 0.8641321739622945,
+        "recall": 0.9333333333333333,
+        "predicted_bits": 59.666666666666664,
+        "true_bits": 55.0
+      },
+      "[M-CH3]-": {
+        "spectra": 2,
+        "tanimoto": 0.3294573643410853,
+        "precision": 0.36369770580296895,
+        "recall": 0.7777777777777778,
+        "predicted_bits": 38.5,
+        "true_bits": 18.0
+      },
+      "[M-H2O+H]+": {
+        "spectra": 71,
+        "tanimoto": 0.4992351354917961,
+        "precision": 0.6770717842054377,
+        "recall": 0.5889380765373833,
+        "predicted_bits": 41.225352112676056,
+        "true_bits": 46.32394366197183
+      },
+      "[M-H2O-H]-": {
+        "spectra": 5,
+        "tanimoto": 0.600335832083958,
+        "precision": 0.6759740259740259,
+        "recall": 0.8015873015873016,
+        "predicted_bits": 23.8,
+        "true_bits": 22.8
+      },
+      "[M-H]-": {
+        "spectra": 2132,
+        "tanimoto": 0.528729154633026,
+        "precision": 0.7220460917794385,
+        "recall": 0.6202689370590292,
+        "predicted_bits": 35.876641651031896,
+        "true_bits": 42.06285178236398
+      },
+      "[M]+": {
+        "spectra": 48,
+        "tanimoto": 0.4584081207680721,
+        "precision": 0.630456291228145,
+        "recall": 0.5682162789150965,
+        "predicted_bits": 39.104166666666664,
+        "true_bits": 43.875
+      }
+    }
+  },
+  "two_way": {
+    "student_weight": 0.8,
+    "threshold": 0.3,
+    "tanimoto": 0.5084301913518747,
+    "all_reading_tanimoto": 0.5084301913518747,
+    "threshold_sweep": [
+      {
+        "threshold": 0.005,
+        "tanimoto": 0.12746216257121623
+      },
+      {
+        "threshold": 0.01,
+        "tanimoto": 0.1843743442129518
+      },
+      {
+        "threshold": 0.015,
+        "tanimoto": 0.2275822606409466
+      },
+      {
+        "threshold": 0.02,
+        "tanimoto": 0.26495025064569017
+      },
+      {
+        "threshold": 0.025,
+        "tanimoto": 0.2960421979479147
+      },
+      {
+        "threshold": 0.03,
+        "tanimoto": 0.32178150923948734
+      },
+      {
+        "threshold": 0.035,
+        "tanimoto": 0.3417058198619375
+      },
+      {
+        "threshold": 0.04,
+        "tanimoto": 0.35963954347709665
+      },
+      {
+        "threshold": 0.05,
+        "tanimoto": 0.38734856759814695
+      },
+      {
+        "threshold": 0.06,
+        "tanimoto": 0.40774121796239715
+      },
+      {
+        "threshold": 0.075,
+        "tanimoto": 0.43180040176089896
+      },
+      {
+        "threshold": 0.09,
+        "tanimoto": 0.4467018449011758
+      },
+      {
+        "threshold": 0.1,
+        "tanimoto": 0.4537737189029387
+      },
+      {
+        "threshold": 0.125,
+        "tanimoto": 0.4706016970863831
+      },
+      {
+        "threshold": 0.15,
+        "tanimoto": 0.48342775820214046
+      },
+      {
+        "threshold": 0.175,
+        "tanimoto": 0.4928622356994078
+      },
+      {
+        "threshold": 0.2,
+        "tanimoto": 0.5031174997532037
+      },
+      {
+        "threshold": 0.25,
+        "tanimoto": 0.5079987738536055
+      },
+      {
+        "threshold": 0.3,
+        "tanimoto": 0.5084301913518747
+      },
+      {
+        "threshold": 0.35,
+        "tanimoto": 0.5083263486867649
+      },
+      {
+        "threshold": 0.4,
+        "tanimoto": 0.5072139371111545
+      },
+      {
+        "threshold": 0.5,
+        "tanimoto": 0.502984390511998
+      },
+      {
+        "threshold": 0.6,
+        "tanimoto": 0.49554395583911875
+      },
+      {
+        "threshold": 0.7,
+        "tanimoto": 0.4810608325838036
+      },
+      {
+        "threshold": 0.8,
+        "tanimoto": 0.37911789191234524
+      },
+      {
+        "threshold": 0.9,
+        "tanimoto": 0.21189487257105283
+      }
+    ]
+  },
+  "auxiliary": {
+    "formula_masked_choices": [
+      {
+        "auxiliary_weight": 0,
+        "threshold": 0.2,
+        "tanimoto": 0.22442399978474206
+      },
+      {
+        "auxiliary_weight": 0.25,
+        "threshold": 0.2,
+        "tanimoto": 0.3038897797231269
+      },
+      {
+        "auxiliary_weight": 0.5,
+        "threshold": 0.3,
+        "tanimoto": 0.3352031224288594
+      },
+      {
+        "auxiliary_weight": 0.75,
+        "threshold": 0.35,
+        "tanimoto": 0.34712295929961134
+      },
+      {
+        "auxiliary_weight": 1.0,
+        "threshold": 0.4,
+        "tanimoto": 0.34508457953298455
+      }
+    ],
+    "best_formula_masked": {
+      "auxiliary_weight": 0.75,
+      "threshold": 0.35,
+      "tanimoto": 0.34712295929961134
+    },
+    "formula_aware_candidates": [
+      {
+        "auxiliary_weight": 0,
+        "student_weight": 0.0,
+        "threshold": 0.2,
+        "tanimoto": 0.24718734137586545,
+        "all_reading_tanimoto": 0.24718734137586545
+      },
+      {
+        "auxiliary_weight": 0,
+        "student_weight": 0.1,
+        "threshold": 0.1,
+        "tanimoto": 0.2889305679928389,
+        "all_reading_tanimoto": 0.2889305679928389
+      },
+      {
+        "auxiliary_weight": 0,
+        "student_weight": 0.2,
+        "threshold": 0.175,
+        "tanimoto": 0.39406234013169905,
+        "all_reading_tanimoto": 0.39406234013169905
+      },
+      {
+        "auxiliary_weight": 0,
+        "student_weight": 0.30000000000000004,
+        "threshold": 0.25,
+        "tanimoto": 0.44380285705558037,
+        "all_reading_tanimoto": 0.44380285705558037
+      },
+      {
+        "auxiliary_weight": 0,
+        "student_weight": 0.4,
+        "threshold": 0.35,
+        "tanimoto": 0.46655938939272745,
+        "all_reading_tanimoto": 0.46655938939272745
+      },
+      {
+        "auxiliary_weight": 0,
+        "student_weight": 0.5,
+        "threshold": 0.4,
+        "tanimoto": 0.48640735278154,
+        "all_reading_tanimoto": 0.48640735278154
+      },
+      {
+        "auxiliary_weight": 0,
+        "student_weight": 0.6000000000000001,
+        "threshold": 0.4,
+        "tanimoto": 0.5037914203258217,
+        "all_reading_tanimoto": 0.5037914203258217
+      },
+      {
+        "auxiliary_weight": 0,
+        "student_weight": 0.7000000000000001,
+        "threshold": 0.35,
+        "tanimoto": 0.5100796254796292,
+        "all_reading_tanimoto": 0.5100796254796292
+      },
+      {
+        "auxiliary_weight": 0,
+        "student_weight": 0.8,
+        "threshold": 0.3,
+        "tanimoto": 0.5106142268539257,
+        "all_reading_tanimoto": 0.5106142268539257
+      },
+      {
+        "auxiliary_weight": 0,
+        "student_weight": 0.9,
+        "threshold": 0.3,
+        "tanimoto": 0.5104816849753653,
+        "all_reading_tanimoto": 0.5104816849753653
+      },
+      {
+        "auxiliary_weight": 0,
+        "student_weight": 1.0,
+        "threshold": 0.35,
+        "tanimoto": 0.5103016662794831,
+        "all_reading_tanimoto": 0.5103016662794831
+      },
+      {
+        "auxiliary_weight": 0.25,
+        "student_weight": 0.0,
+        "threshold": 0.2,
+        "tanimoto": 0.31085963641426506,
+        "all_reading_tanimoto": 0.31085963641426506
+      },
+      {
+        "auxiliary_weight": 0.25,
+        "student_weight": 0.1,
+        "threshold": 0.25,
+        "tanimoto": 0.3488567252450636,
+        "all_reading_tanimoto": 0.3488567252450636
+      },
+      {
+        "auxiliary_weight": 0.25,
+        "student_weight": 0.2,
+        "threshold": 0.2,
+        "tanimoto": 0.4135933922103834,
+        "all_reading_tanimoto": 0.4135933922103834
+      },
+      {
+        "auxiliary_weight": 0.25,
+        "student_weight": 0.30000000000000004,
+        "threshold": 0.25,
+        "tanimoto": 0.4573949489567112,
+        "all_reading_tanimoto": 0.4573949489567112
+      },
+      {
+        "auxiliary_weight": 0.25,
+        "student_weight": 0.4,
+        "threshold": 0.35,
+        "tanimoto": 0.4822142314687402,
+        "all_reading_tanimoto": 0.4822142314687402
+      },
+      {
+        "auxiliary_weight": 0.25,
+        "student_weight": 0.5,
+        "threshold": 0.4,
+        "tanimoto": 0.5000486942106446,
+        "all_reading_tanimoto": 0.5000486942106446
+      },
+      {
+        "auxiliary_weight": 0.25,
+        "student_weight": 0.6000000000000001,
+        "threshold": 0.4,
+        "tanimoto": 0.509930385988847,
+        "all_reading_tanimoto": 0.509930385988847
+      },
+      {
+        "auxiliary_weight": 0.25,
+        "student_weight": 0.7000000000000001,
+        "threshold": 0.3,
+        "tanimoto": 0.514611030610925,
+        "all_reading_tanimoto": 0.514611030610925
+      },
+      {
+        "auxiliary_weight": 0.25,
+        "student_weight": 0.8,
+        "threshold": 0.3,
+        "tanimoto": 0.5148537207147461,
+        "all_reading_tanimoto": 0.5148537207147461
+      },
+      {
+        "auxiliary_weight": 0.25,
+        "student_weight": 0.9,
+        "threshold": 0.3,
+        "tanimoto": 0.5145536296177969,
+        "all_reading_tanimoto": 0.5145536296177969
+      },
+      {
+        "auxiliary_weight": 0.25,
+        "student_weight": 1.0,
+        "threshold": 0.3,
+        "tanimoto": 0.5140279091277449,
+        "all_reading_tanimoto": 0.5140279091277449
+      },
+      {
+        "auxiliary_weight": 0.5,
+        "student_weight": 0.0,
+        "threshold": 0.3,
+        "tanimoto": 0.34132696647962674,
+        "all_reading_tanimoto": 0.34132696647962674
+      },
+      {
+        "auxiliary_weight": 0.5,
+        "student_weight": 0.1,
+        "threshold": 0.3,
+        "tanimoto": 0.3654468488444193,
+        "all_reading_tanimoto": 0.3654468488444193
+      },
+      {
+        "auxiliary_weight": 0.5,
+        "student_weight": 0.2,
+        "threshold": 0.2,
+        "tanimoto": 0.4107458925969916,
+        "all_reading_tanimoto": 0.4107458925969916
+      },
+      {
+        "auxiliary_weight": 0.5,
+        "student_weight": 0.30000000000000004,
+        "threshold": 0.3,
+        "tanimoto": 0.46111833588571643,
+        "all_reading_tanimoto": 0.46111833588571643
+      },
+      {
+        "auxiliary_weight": 0.5,
+        "student_weight": 0.4,
+        "threshold": 0.35,
+        "tanimoto": 0.49523742075292965,
+        "all_reading_tanimoto": 0.49523742075292965
+      },
+      {
+        "auxiliary_weight": 0.5,
+        "student_weight": 0.5,
+        "threshold": 0.4,
+        "tanimoto": 0.5063819086321002,
+        "all_reading_tanimoto": 0.5063819086321002
+      },
+      {
+        "auxiliary_weight": 0.5,
+        "student_weight": 0.6000000000000001,
+        "threshold": 0.4,
+        "tanimoto": 0.5149490052208947,
+        "all_reading_tanimoto": 0.5149490052208947
+      },
+      {
+        "auxiliary_weight": 0.5,
+        "student_weight": 0.7000000000000001,
+        "threshold": 0.35,
+        "tanimoto": 0.5175822164130013,
+        "all_reading_tanimoto": 0.5175822164130013
+      },
+      {
+        "auxiliary_weight": 0.5,
+        "student_weight": 0.8,
+        "threshold": 0.35,
+        "tanimoto": 0.5174652499860857,
+        "all_reading_tanimoto": 0.5174652499860857
+      },
+      {
+        "auxiliary_weight": 0.5,
+        "student_weight": 0.9,
+        "threshold": 0.35,
+        "tanimoto": 0.5169587631114068,
+        "all_reading_tanimoto": 0.5169587631114068
+      },
+      {
+        "auxiliary_weight": 0.5,
+        "student_weight": 1.0,
+        "threshold": 0.35,
+        "tanimoto": 0.5167178339142404,
+        "all_reading_tanimoto": 0.5167178339142404
+      },
+      {
+        "auxiliary_weight": 0.75,
+        "student_weight": 0.0,
+        "threshold": 0.35,
+        "tanimoto": 0.34976055053446825,
+        "all_reading_tanimoto": 0.34976055053446825
+      },
+      {
+        "auxiliary_weight": 0.75,
+        "student_weight": 0.1,
+        "threshold": 0.3,
+        "tanimoto": 0.3694871670033849,
+        "all_reading_tanimoto": 0.3694871670033849
+      },
+      {
+        "auxiliary_weight": 0.75,
+        "student_weight": 0.2,
+        "threshold": 0.2,
+        "tanimoto": 0.405584601954329,
+        "all_reading_tanimoto": 0.405584601954329
+      },
+      {
+        "auxiliary_weight": 0.75,
+        "student_weight": 0.30000000000000004,
+        "threshold": 0.3,
+        "tanimoto": 0.4555944061843902,
+        "all_reading_tanimoto": 0.4555944061843902
+      },
+      {
+        "auxiliary_weight": 0.75,
+        "student_weight": 0.4,
+        "threshold": 0.35,
+        "tanimoto": 0.48695727146412693,
+        "all_reading_tanimoto": 0.48695727146412693
+      },
+      {
+        "auxiliary_weight": 0.75,
+        "student_weight": 0.5,
+        "threshold": 0.4,
+        "tanimoto": 0.5055906990550814,
+        "all_reading_tanimoto": 0.5055906990550814
+      },
+      {
+        "auxiliary_weight": 0.75,
+        "student_weight": 0.6000000000000001,
+        "threshold": 0.4,
+        "tanimoto": 0.5153228425210215,
+        "all_reading_tanimoto": 0.5153228425210215
+      },
+      {
+        "auxiliary_weight": 0.75,
+        "student_weight": 0.7000000000000001,
+        "threshold": 0.35,
+        "tanimoto": 0.5177654688446326,
+        "all_reading_tanimoto": 0.5177654688446326
+      },
+      {
+        "auxiliary_weight": 0.75,
+        "student_weight": 0.8,
+        "threshold": 0.35,
+        "tanimoto": 0.5174149318036125,
+        "all_reading_tanimoto": 0.5174149318036125
+      },
+      {
+        "auxiliary_weight": 0.75,
+        "student_weight": 0.9,
+        "threshold": 0.35,
+        "tanimoto": 0.5168028328159011,
+        "all_reading_tanimoto": 0.5168028328159011
+      },
+      {
+        "auxiliary_weight": 0.75,
+        "student_weight": 1.0,
+        "threshold": 0.35,
+        "tanimoto": 0.516468175624124,
+        "all_reading_tanimoto": 0.516468175624124
+      },
+      {
+        "auxiliary_weight": 1.0,
+        "student_weight": 0.0,
+        "threshold": 0.4,
+        "tanimoto": 0.3450659615096282,
+        "all_reading_tanimoto": 0.3450659615096282
+      },
+      {
+        "auxiliary_weight": 1.0,
+        "student_weight": 0.1,
+        "threshold": 0.35,
+        "tanimoto": 0.36028372696241134,
+        "all_reading_tanimoto": 0.36028372696241134
+      },
+      {
+        "auxiliary_weight": 1.0,
+        "student_weight": 0.2,
+        "threshold": 0.2,
+        "tanimoto": 0.3873824911616635,
+        "all_reading_tanimoto": 0.3873824911616635
+      },
+      {
+        "auxiliary_weight": 1.0,
+        "student_weight": 0.30000000000000004,
+        "threshold": 0.3,
+        "tanimoto": 0.43949433321350295,
+        "all_reading_tanimoto": 0.43949433321350295
+      },
+      {
+        "auxiliary_weight": 1.0,
+        "student_weight": 0.4,
+        "threshold": 0.35,
+        "tanimoto": 0.4742009641515118,
+        "all_reading_tanimoto": 0.4742009641515118
+      },
+      {
+        "auxiliary_weight": 1.0,
+        "student_weight": 0.5,
+        "threshold": 0.4,
+        "tanimoto": 0.495790627847512,
+        "all_reading_tanimoto": 0.495790627847512
+      },
+      {
+        "auxiliary_weight": 1.0,
+        "student_weight": 0.6000000000000001,
+        "threshold": 0.4,
+        "tanimoto": 0.5149586708451626,
+        "all_reading_tanimoto": 0.5149586708451626
+      },
+      {
+        "auxiliary_weight": 1.0,
+        "student_weight": 0.7000000000000001,
+        "threshold": 0.35,
+        "tanimoto": 0.5168998864780123,
+        "all_reading_tanimoto": 0.5168998864780123
+      },
+      {
+        "auxiliary_weight": 1.0,
+        "student_weight": 0.8,
+        "threshold": 0.35,
+        "tanimoto": 0.5163847787257374,
+        "all_reading_tanimoto": 0.5163847787257374
+      },
+      {
+        "auxiliary_weight": 1.0,
+        "student_weight": 0.9,
+        "threshold": 0.35,
+        "tanimoto": 0.5156549228108085,
+        "all_reading_tanimoto": 0.5156549228108085
+      },
+      {
+        "auxiliary_weight": 1.0,
+        "student_weight": 1.0,
+        "threshold": 0.35,
+        "tanimoto": 0.5151843273215103,
+        "all_reading_tanimoto": 0.5151843273215103
+      }
+    ],
+    "best_formula_aware": {
+      "auxiliary_weight": 0.75,
+      "student_weight": 0.7000000000000001,
+      "threshold": 0.35,
+      "tanimoto": 0.5177654688446326,
+      "all_reading_tanimoto": 0.5177654688446326
+    },
+    "checkpoint_validation": {
+      "step": 128500,
+      "exposures": 16447720,
+      "validation": {
+        "threshold": 0.4,
+        "spectra": 8192,
+        "tanimoto": 0.34508086570482543,
+        "precision": 0.5581226637365464,
+        "recall": 0.4504556223026479,
+        "predicted_bits": 36.50244140625,
+        "true_bits": 43.9683837890625,
+        "per_adduct": {
+          "[2M+Ca]2+": {
+            "spectra": 1,
+            "tanimoto": 0.16176470588235295,
+            "precision": 0.3333333333333333,
+            "recall": 0.2391304347826087,
+            "predicted_bits": 33.0,
+            "true_bits": 46.0
+          },
+          "[2M+H]+": {
+            "spectra": 56,
+            "tanimoto": 0.29159308533766587,
+            "precision": 0.5906875385285549,
+            "recall": 0.3683980036537186,
+            "predicted_bits": 28.303571428571427,
+            "true_bits": 45.464285714285715
+          },
+          "[2M+NH4]+": {
+            "spectra": 3,
+            "tanimoto": 0.30322128851540614,
+            "precision": 0.47316239316239317,
+            "recall": 0.4241496598639456,
+            "predicted_bits": 34.333333333333336,
+            "true_bits": 43.0
+          },
+          "[2M+Na-2H]-": {
+            "spectra": 5,
+            "tanimoto": 0.27972860472860467,
+            "precision": 0.5800063000063,
+            "recall": 0.3648290598290599,
+            "predicted_bits": 17.4,
+            "true_bits": 25.8
+          },
+          "[2M+Na]+": {
+            "spectra": 96,
+            "tanimoto": 0.2474477359777608,
+            "precision": 0.5636342417817665,
+            "recall": 0.30639858843969336,
+            "predicted_bits": 25.229166666666668,
+            "true_bits": 46.34375
+          },
+          "[2M-H]-": {
+            "spectra": 71,
+            "tanimoto": 0.3125766590095464,
+            "precision": 0.6021552679122096,
+            "recall": 0.39678820614086957,
+            "predicted_bits": 26.774647887323944,
+            "true_bits": 40.732394366197184
+          },
+          "[M+2H]2+": {
+            "spectra": 1,
+            "tanimoto": 0.13829787234042554,
+            "precision": 0.18705035971223022,
+            "recall": 0.3466666666666667,
+            "predicted_bits": 139.0,
+            "true_bits": 75.0
+          },
+          "[M+C2H4O2-H]-": {
+            "spectra": 10,
+            "tanimoto": 0.7951610149613779,
+            "precision": 0.8417641584066267,
+            "recall": 0.8363474025974025,
+            "predicted_bits": 48.2,
+            "true_bits": 48.9
+          },
+          "[M+CH2O2-H]-": {
+            "spectra": 131,
+            "tanimoto": 0.3450278672852925,
+            "precision": 0.579381281643893,
+            "recall": 0.4455510811208111,
+            "predicted_bits": 44.36641221374046,
+            "true_bits": 56.51908396946565
+          },
+          "[M+Cl]-": {
+            "spectra": 69,
+            "tanimoto": 0.27132488289940343,
+            "precision": 0.5033201796888243,
+            "recall": 0.36278667259948316,
+            "predicted_bits": 36.333333333333336,
+            "true_bits": 50.594202898550726
+          },
+          "[M+H]+": {
+            "spectra": 3985,
+            "tanimoto": 0.358461280519963,
+            "precision": 0.5749125222187168,
+            "recall": 0.4639249178563993,
+            "predicted_bits": 35.50941028858218,
+            "true_bits": 42.91367628607277
+          },
+          "[M+K]+": {
+            "spectra": 147,
+            "tanimoto": 0.27661152131244543,
+            "precision": 0.4677854555428968,
+            "recall": 0.4010546686917825,
+            "predicted_bits": 45.06122448979592,
+            "true_bits": 48.802721088435376
+          },
+          "[M+NH4]+": {
+            "spectra": 231,
+            "tanimoto": 0.38946826873950047,
+            "precision": 0.5588782583624669,
+            "recall": 0.5181790028115049,
+            "predicted_bits": 48.4025974025974,
+            "true_bits": 51.60606060606061
+          },
+          "[M+Na]+": {
+            "spectra": 1112,
+            "tanimoto": 0.26968588255688186,
+            "precision": 0.4411879161513882,
+            "recall": 0.39185729037036654,
+            "predicted_bits": 44.56654676258993,
+            "true_bits": 47.13309352517986
+          },
+          "[M-2H2O+H]+": {
+            "spectra": 7,
+            "tanimoto": 0.3751275230748637,
+            "precision": 0.5694249987505924,
+            "recall": 0.5014888739378536,
+            "predicted_bits": 37.57142857142857,
+            "true_bits": 43.285714285714285
+          },
+          "[M-2H]-": {
+            "spectra": 9,
+            "tanimoto": 0.8143966321258465,
+            "precision": 0.8598634923052315,
+            "recall": 0.9373737373737373,
+            "predicted_bits": 60.333333333333336,
+            "true_bits": 55.0
+          },
+          "[M-CH3]-": {
+            "spectra": 2,
+            "tanimoto": 0.33352240499149177,
+            "precision": 0.36867636867636866,
+            "recall": 0.7777777777777778,
+            "predicted_bits": 38.0,
+            "true_bits": 18.0
+          },
+          "[M-H2O+H]+": {
+            "spectra": 71,
+            "tanimoto": 0.3773326761562222,
+            "precision": 0.6025184969099276,
+            "recall": 0.48759997441372793,
+            "predicted_bits": 39.53521126760563,
+            "true_bits": 46.32394366197183
+          },
+          "[M-H2O-H]-": {
+            "spectra": 5,
+            "tanimoto": 0.6068992172160927,
+            "precision": 0.6642558922558923,
+            "recall": 0.8142857142857143,
+            "predicted_bits": 24.2,
+            "true_bits": 22.8
+          },
+          "[M-H]-": {
+            "spectra": 2132,
+            "tanimoto": 0.36112905222960495,
+            "precision": 0.5865727857607401,
+            "recall": 0.4573490631502819,
+            "predicted_bits": 32.565196998123824,
+            "true_bits": 42.06285178236398
+          },
+          "[M]+": {
+            "spectra": 48,
+            "tanimoto": 0.43296949761731157,
+            "precision": 0.6184747728596022,
+            "recall": 0.5430946652642358,
+            "predicted_bits": 38.541666666666664,
+            "true_bits": 43.875
+          }
+        },
+        "threshold_sweep": [
+          {
+            "threshold": 0.005,
+            "tanimoto": 0.05029988964660714,
+            "precision": 0.05098442578679111,
+            "recall": 0.9156288972799259,
+            "predicted_bits": 1652.429443359375,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.01,
+            "tanimoto": 0.070288480608555,
+            "precision": 0.07176524646056477,
+            "recall": 0.8733256347509502,
+            "predicted_bits": 1097.69140625,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.015,
+            "tanimoto": 0.08694758115626641,
+            "precision": 0.08932203631354445,
+            "recall": 0.840696522314303,
+            "predicted_bits": 798.97021484375,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.02,
+            "tanimoto": 0.10164106699970957,
+            "precision": 0.10488917390198489,
+            "recall": 0.8144645854043933,
+            "predicted_bits": 617.6884765625,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.025,
+            "tanimoto": 0.11487305596799881,
+            "precision": 0.11908287617863675,
+            "recall": 0.7920675145946643,
+            "predicted_bits": 498.5059814453125,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.03,
+            "tanimoto": 0.1271406074244921,
+            "precision": 0.13242820840465544,
+            "recall": 0.7732261472366191,
+            "predicted_bits": 415.8082275390625,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.035,
+            "tanimoto": 0.13869118425220767,
+            "precision": 0.1451586472467985,
+            "recall": 0.7566506341840269,
+            "predicted_bits": 355.42626953125,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.04,
+            "tanimoto": 0.1495488777070063,
+            "precision": 0.1572755690865417,
+            "recall": 0.7417687575670748,
+            "predicted_bits": 309.8648681640625,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.05,
+            "tanimoto": 0.16946498041995273,
+            "precision": 0.18002657156105883,
+            "recall": 0.7164920625347164,
+            "predicted_bits": 245.9278564453125,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.06,
+            "tanimoto": 0.18714603699920235,
+            "precision": 0.200935478807657,
+            "recall": 0.6947540976339296,
+            "predicted_bits": 203.8848876953125,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.075,
+            "tanimoto": 0.21063320435596275,
+            "precision": 0.23001208203102813,
+            "recall": 0.6681938383099816,
+            "predicted_bits": 162.4302978515625,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.09,
+            "tanimoto": 0.23060774118970417,
+            "precision": 0.2563755601948813,
+            "recall": 0.6457322500049171,
+            "predicted_bits": 135.4483642578125,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.1,
+            "tanimoto": 0.2423624217430274,
+            "precision": 0.27282040699588817,
+            "recall": 0.6326449528785153,
+            "predicted_bits": 122.1461181640625,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.125,
+            "tanimoto": 0.26700527745780284,
+            "precision": 0.31014296107038203,
+            "recall": 0.6048290616410389,
+            "predicted_bits": 98.7525634765625,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.15,
+            "tanimoto": 0.2865168752551215,
+            "precision": 0.343628075063286,
+            "recall": 0.5819873509379988,
+            "predicted_bits": 83.407958984375,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.175,
+            "tanimoto": 0.30133797150492825,
+            "precision": 0.37334913129206804,
+            "recall": 0.5616371923631657,
+            "predicted_bits": 72.6361083984375,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.2,
+            "tanimoto": 0.31296461474384407,
+            "precision": 0.40043649392975356,
+            "recall": 0.5441174797329,
+            "predicted_bits": 64.606201171875,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.25,
+            "tanimoto": 0.3291242326105408,
+            "precision": 0.44829502815046074,
+            "recall": 0.5146911179115974,
+            "predicted_bits": 53.457763671875,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.3,
+            "tanimoto": 0.3382288836651721,
+            "precision": 0.48884933153001997,
+            "recall": 0.4902414195103174,
+            "predicted_bits": 46.0643310546875,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.35,
+            "tanimoto": 0.3433423885349953,
+            "precision": 0.525549614534693,
+            "recall": 0.46913250050328736,
+            "predicted_bits": 40.6343994140625,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.4,
+            "tanimoto": 0.34508086570482543,
+            "precision": 0.5581226637365464,
+            "recall": 0.4504556223026479,
+            "predicted_bits": 36.50244140625,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.5,
+            "tanimoto": 0.34293319619404333,
+            "precision": 0.6144546863550251,
+            "recall": 0.41838432382506363,
+            "predicted_bits": 30.5081787109375,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.6,
+            "tanimoto": 0.33473144032082175,
+            "precision": 0.6620806713437495,
+            "recall": 0.38890890430364916,
+            "predicted_bits": 26.1373291015625,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.7,
+            "tanimoto": 0.32155884607897356,
+            "precision": 0.7061126839488947,
+            "recall": 0.35976443138483455,
+            "predicted_bits": 22.576416015625,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.8,
+            "tanimoto": 0.30194830666201655,
+            "precision": 0.7500173205225722,
+            "recall": 0.3271376193336373,
+            "predicted_bits": 19.270751953125,
+            "true_bits": 43.9683837890625
+          },
+          {
+            "threshold": 0.9,
+            "tanimoto": 0.26933896377307065,
+            "precision": 0.8027156935704051,
+            "recall": 0.28291860043706635,
+            "predicted_bits": 15.523193359375,
+            "true_bits": 43.9683837890625
+          }
+        ]
+      },
+      "blank_peaks": {
+        "threshold": 0.4,
+        "spectra": 8192,
+        "tanimoto": 0.19565932416449006,
+        "precision": 0.43107768272820857,
+        "recall": 0.2657387180353667,
+        "predicted_bits": 29.2186279296875,
+        "true_bits": 43.9683837890625,
+        "per_adduct": {
+          "[2M+Ca]2+": {
+            "spectra": 1,
+            "tanimoto": 0.16901408450704225,
+            "precision": 0.32432432432432434,
+            "recall": 0.2608695652173913,
+            "predicted_bits": 37.0,
+            "true_bits": 46.0
+          },
+          "[2M+H]+": {
+            "spectra": 56,
+            "tanimoto": 0.2227735396978179,
+            "precision": 0.4858845366686844,
+            "recall": 0.2908063517259723,
+            "predicted_bits": 27.821428571428573,
+            "true_bits": 45.464285714285715
+          },
+          "[2M+NH4]+": {
+            "spectra": 3,
+            "tanimoto": 0.22302459445316591,
+            "precision": 0.513939393939394,
+            "recall": 0.27789115646258505,
+            "predicted_bits": 23.0,
+            "true_bits": 43.0
+          },
+          "[2M+Na-2H]-": {
+            "spectra": 5,
+            "tanimoto": 0.27254578754578757,
+            "precision": 0.6019696969696969,
+            "recall": 0.3341880341880342,
+            "predicted_bits": 14.4,
+            "true_bits": 25.8
+          },
+          "[2M+Na]+": {
+            "spectra": 96,
+            "tanimoto": 0.23316258754475702,
+            "precision": 0.5339395849375235,
+            "recall": 0.29122155027268537,
+            "predicted_bits": 25.447916666666668,
+            "true_bits": 46.34375
+          },
+          "[2M-H]-": {
+            "spectra": 71,
+            "tanimoto": 0.26657297535761926,
+            "precision": 0.6005051607079265,
+            "recall": 0.32666636152802525,
+            "predicted_bits": 23.760563380281692,
+            "true_bits": 40.732394366197184
+          },
+          "[M+2H]2+": {
+            "spectra": 1,
+            "tanimoto": 0.1297709923664122,
+            "precision": 0.2328767123287671,
+            "recall": 0.22666666666666666,
+            "predicted_bits": 73.0,
+            "true_bits": 75.0
+          },
+          "[M+C2H4O2-H]-": {
+            "spectra": 10,
+            "tanimoto": 0.24582114627227405,
+            "precision": 0.3793549303779483,
+            "recall": 0.40465909090909086,
+            "predicted_bits": 53.3,
+            "true_bits": 48.9
+          },
+          "[M+CH2O2-H]-": {
+            "spectra": 131,
+            "tanimoto": 0.2261294473111779,
+            "precision": 0.4524758924811889,
+            "recall": 0.30781005445862264,
+            "predicted_bits": 40.152671755725194,
+            "true_bits": 56.51908396946565
+          },
+          "[M+Cl]-": {
+            "spectra": 69,
+            "tanimoto": 0.18479846044635645,
+            "precision": 0.41425505015545716,
+            "recall": 0.24538230594974905,
+            "predicted_bits": 31.73913043478261,
+            "true_bits": 50.594202898550726
+          },
+          "[M+H]+": {
+            "spectra": 3985,
+            "tanimoto": 0.18596606265911544,
+            "precision": 0.4297745137907741,
+            "recall": 0.249366154324697,
+            "predicted_bits": 27.047427854454202,
+            "true_bits": 42.91367628607277
+          },
+          "[M+K]+": {
+            "spectra": 147,
+            "tanimoto": 0.20043105852104354,
+            "precision": 0.3849521549897484,
+            "recall": 0.29957411518738536,
+            "predicted_bits": 41.97959183673469,
+            "true_bits": 48.802721088435376
+          },
+          "[M+NH4]+": {
+            "spectra": 231,
+            "tanimoto": 0.2183971150385025,
+            "precision": 0.4409165896305461,
+            "recall": 0.30858656915230825,
+            "predicted_bits": 37.62770562770563,
+            "true_bits": 51.60606060606061
+          },
+          "[M+Na]+": {
+            "spectra": 1112,
+            "tanimoto": 0.20244399193486942,
+            "precision": 0.39303267939854303,
+            "recall": 0.2956517298168226,
+            "predicted_bits": 37.68435251798561,
+            "true_bits": 47.13309352517986
+          },
+          "[M-2H2O+H]+": {
+            "spectra": 7,
+            "tanimoto": 0.24728887691175808,
+            "precision": 0.49545395127442815,
+            "recall": 0.33151844376334166,
+            "predicted_bits": 29.428571428571427,
+            "true_bits": 43.285714285714285
+          },
+          "[M-2H]-": {
+            "spectra": 9,
+            "tanimoto": 0.501664468312292,
+            "precision": 0.8962034134447927,
+            "recall": 0.5313131313131313,
+            "predicted_bits": 32.55555555555556,
+            "true_bits": 55.0
+          },
+          "[M-CH3]-": {
+            "spectra": 2,
+            "tanimoto": 0.325493612078978,
+            "precision": 0.3648648648648649,
+            "recall": 0.75,
+            "predicted_bits": 37.0,
+            "true_bits": 18.0
+          },
+          "[M-H2O+H]+": {
+            "spectra": 71,
+            "tanimoto": 0.23376837875032064,
+            "precision": 0.49181501547798306,
+            "recall": 0.30567251226502734,
+            "predicted_bits": 31.859154929577464,
+            "true_bits": 46.32394366197183
+          },
+          "[M-H2O-H]-": {
+            "spectra": 5,
+            "tanimoto": 0.09026013309134906,
+            "precision": 0.20307692307692307,
+            "recall": 0.13650793650793652,
+            "predicted_bits": 15.4,
+            "true_bits": 22.8
+          },
+          "[M-H]-": {
+            "spectra": 2132,
+            "tanimoto": 0.19963998788590373,
+            "precision": 0.43994959075329676,
+            "recall": 0.2668109462314035,
+            "predicted_bits": 26.80065666041276,
+            "true_bits": 42.06285178236398
+          },
+          "[M]+": {
+            "spectra": 48,
+            "tanimoto": 0.129350996604689,
+            "precision": 0.40021722215300587,
+            "recall": 0.15758731822215097,
+            "predicted_bits": 17.375,
+            "true_bits": 43.875
+          }
+        }
+      },
+      "peaks_delta": 0.14942154154033538
+    },
+    "selected": true
+  },
+  "auxiliary_selected": true,
+  "raw_only": {
+    "student_weight": 0.0,
+    "threshold": 0.2,
+    "tanimoto": 0.24500330587381447,
+    "all_reading_tanimoto": 0.24500330587381447,
+    "threshold_sweep": [
+      {
+        "threshold": 0.005,
+        "tanimoto": 0.061079333323046284
+      },
+      {
+        "threshold": 0.01,
+        "tanimoto": 0.07993414040462761
+      },
+      {
+        "threshold": 0.015,
+        "tanimoto": 0.09464717554205798
+      },
+      {
+        "threshold": 0.02,
+        "tanimoto": 0.10775456953555475
+      },
+      {
+        "threshold": 0.025,
+        "tanimoto": 0.11929134351024173
+      },
+      {
+        "threshold": 0.03,
+        "tanimoto": 0.1294392108823837
+      },
+      {
+        "threshold": 0.035,
+        "tanimoto": 0.13943652038308907
+      },
+      {
+        "threshold": 0.04,
+        "tanimoto": 0.147647123374515
+      },
+      {
+        "threshold": 0.05,
+        "tanimoto": 0.16252835689752382
+      },
+      {
+        "threshold": 0.06,
+        "tanimoto": 0.1764277635152244
+      },
+      {
+        "threshold": 0.075,
+        "tanimoto": 0.19161675741375725
+      },
+      {
+        "threshold": 0.09,
+        "tanimoto": 0.20555298407984562
+      },
+      {
+        "threshold": 0.1,
+        "tanimoto": 0.21288837213394315
+      },
+      {
+        "threshold": 0.125,
+        "tanimoto": 0.2272108617748377
+      },
+      {
+        "threshold": 0.15,
+        "tanimoto": 0.23611441564676308
+      },
+      {
+        "threshold": 0.175,
+        "tanimoto": 0.24148862570352886
+      },
+      {
+        "threshold": 0.2,
+        "tanimoto": 0.24500330587381447
+      },
+      {
+        "threshold": 0.25,
+        "tanimoto": 0.24424634495980382
+      },
+      {
+        "threshold": 0.3,
+        "tanimoto": 0.24170025803778686
+      },
+      {
+        "threshold": 0.35,
+        "tanimoto": 0.23811137734957113
+      },
+      {
+        "threshold": 0.4,
+        "tanimoto": 0.2337799634070151
+      },
+      {
+        "threshold": 0.5,
+        "tanimoto": 0.22404133795331865
+      },
+      {
+        "threshold": 0.6,
+        "tanimoto": 0.2080654360512758
+      },
+      {
+        "threshold": 0.7,
+        "tanimoto": 0.18149052630244344
+      },
+      {
+        "threshold": 0.8,
+        "tanimoto": 0.16100942475710162
+      },
+      {
+        "threshold": 0.9,
+        "tanimoto": 0.13514441387339662
+      }
+    ]
+  },
+  "raw_checkpoint": {
+    "threshold": 0.2,
+    "tanimoto": 0.24500330587381447,
+    "student_weight": 0,
+    "all_reading_tanimoto": 0.24500330587381447
+  },
+  "candidates": [
+    {
+      "student_weight": 0.0,
+      "threshold": 0.2,
+      "tanimoto": 0.24500330587381447,
+      "all_reading_tanimoto": 0.24500330587381447,
+      "threshold_sweep": [
+        {
+          "threshold": 0.005,
+          "tanimoto": 0.061079333323046284
+        },
+        {
+          "threshold": 0.01,
+          "tanimoto": 0.07993414040462761
+        },
+        {
+          "threshold": 0.015,
+          "tanimoto": 0.09464717554205798
+        },
+        {
+          "threshold": 0.02,
+          "tanimoto": 0.10775456953555475
+        },
+        {
+          "threshold": 0.025,
+          "tanimoto": 0.11929134351024173
+        },
+        {
+          "threshold": 0.03,
+          "tanimoto": 0.1294392108823837
+        },
+        {
+          "threshold": 0.035,
+          "tanimoto": 0.13943652038308907
+        },
+        {
+          "threshold": 0.04,
+          "tanimoto": 0.147647123374515
+        },
+        {
+          "threshold": 0.05,
+          "tanimoto": 0.16252835689752382
+        },
+        {
+          "threshold": 0.06,
+          "tanimoto": 0.1764277635152244
+        },
+        {
+          "threshold": 0.075,
+          "tanimoto": 0.19161675741375725
+        },
+        {
+          "threshold": 0.09,
+          "tanimoto": 0.20555298407984562
+        },
+        {
+          "threshold": 0.1,
+          "tanimoto": 0.21288837213394315
+        },
+        {
+          "threshold": 0.125,
+          "tanimoto": 0.2272108617748377
+        },
+        {
+          "threshold": 0.15,
+          "tanimoto": 0.23611441564676308
+        },
+        {
+          "threshold": 0.175,
+          "tanimoto": 0.24148862570352886
+        },
+        {
+          "threshold": 0.2,
+          "tanimoto": 0.24500330587381447
+        },
+        {
+          "threshold": 0.25,
+          "tanimoto": 0.24424634495980382
+        },
+        {
+          "threshold": 0.3,
+          "tanimoto": 0.24170025803778686
+        },
+        {
+          "threshold": 0.35,
+          "tanimoto": 0.23811137734957113
+        },
+        {
+          "threshold": 0.4,
+          "tanimoto": 0.2337799634070151
+        },
+        {
+          "threshold": 0.5,
+          "tanimoto": 0.22404133795331865
+        },
+        {
+          "threshold": 0.6,
+          "tanimoto": 0.2080654360512758
+        },
+        {
+          "threshold": 0.7,
+          "tanimoto": 0.18149052630244344
+        },
+        {
+          "threshold": 0.8,
+          "tanimoto": 0.16100942475710162
+        },
+        {
+          "threshold": 0.9,
+          "tanimoto": 0.13514441387339662
+        }
+      ]
+    },
+    {
+      "student_weight": 0.1,
+      "threshold": 0.1,
+      "tanimoto": 0.2867465324907879,
+      "all_reading_tanimoto": 0.2867465324907879,
+      "threshold_sweep": [
+        {
+          "threshold": 0.005,
+          "tanimoto": 0.06941364183171653
+        },
+        {
+          "threshold": 0.01,
+          "tanimoto": 0.0936770450834504
+        },
+        {
+          "threshold": 0.015,
+          "tanimoto": 0.11403294078054516
+        },
+        {
+          "threshold": 0.02,
+          "tanimoto": 0.1324986892201016
+        },
+        {
+          "threshold": 0.025,
+          "tanimoto": 0.14864744954699263
+        },
+        {
+          "threshold": 0.03,
+          "tanimoto": 0.16443225659624555
+        },
+        {
+          "threshold": 0.035,
+          "tanimoto": 0.17901389006053514
+        },
+        {
+          "threshold": 0.04,
+          "tanimoto": 0.19169269350947887
+        },
+        {
+          "threshold": 0.05,
+          "tanimoto": 0.2157936008479845
+        },
+        {
+          "threshold": 0.06,
+          "tanimoto": 0.2363701419269232
+        },
+        {
+          "threshold": 0.075,
+          "tanimoto": 0.26312549418559616
+        },
+        {
+          "threshold": 0.09,
+          "tanimoto": 0.28664157666425966
+        },
+        {
+          "threshold": 0.1,
+          "tanimoto": 0.2867465324907879
+        },
+        {
+          "threshold": 0.125,
+          "tanimoto": 0.2807584392066679
+        },
+        {
+          "threshold": 0.15,
+          "tanimoto": 0.28188260355823935
+        },
+        {
+          "threshold": 0.175,
+          "tanimoto": 0.2839115106869007
+        },
+        {
+          "threshold": 0.2,
+          "tanimoto": 0.2809899104020631
+        },
+        {
+          "threshold": 0.25,
+          "tanimoto": 0.2738553896085485
+        },
+        {
+          "threshold": 0.3,
+          "tanimoto": 0.26551101135309757
+        },
+        {
+          "threshold": 0.35,
+          "tanimoto": 0.25623240647397594
+        },
+        {
+          "threshold": 0.4,
+          "tanimoto": 0.24698520131674473
+        },
+        {
+          "threshold": 0.5,
+          "tanimoto": 0.23259572710439996
+        },
+        {
+          "threshold": 0.6,
+          "tanimoto": 0.21734807827077002
+        },
+        {
+          "threshold": 0.7,
+          "tanimoto": 0.1904592064423722
+        },
+        {
+          "threshold": 0.8,
+          "tanimoto": 0.16532999093109257
+        },
+        {
+          "threshold": 0.9,
+          "tanimoto": 0.13909382581984764
+        }
+      ]
+    },
+    {
+      "student_weight": 0.2,
+      "threshold": 0.175,
+      "tanimoto": 0.3918783046296481,
+      "all_reading_tanimoto": 0.3918783046296481,
+      "threshold_sweep": [
+        {
+          "threshold": 0.005,
+          "tanimoto": 0.07241219853238967
+        },
+        {
+          "threshold": 0.01,
+          "tanimoto": 0.09867218462305967
+        },
+        {
+          "threshold": 0.015,
+          "tanimoto": 0.12061949068581056
+        },
+        {
+          "threshold": 0.02,
+          "tanimoto": 0.14020554127862517
+        },
+        {
+          "threshold": 0.025,
+          "tanimoto": 0.15810957734754066
+        },
+        {
+          "threshold": 0.03,
+          "tanimoto": 0.17481567021859357
+        },
+        {
+          "threshold": 0.035,
+          "tanimoto": 0.18981393492575988
+        },
+        {
+          "threshold": 0.04,
+          "tanimoto": 0.2035891928926258
+        },
+        {
+          "threshold": 0.05,
+          "tanimoto": 0.22963484525935174
+        },
+        {
+          "threshold": 0.06,
+          "tanimoto": 0.2508071338392753
+        },
+        {
+          "threshold": 0.075,
+          "tanimoto": 0.28166133025231105
+        },
+        {
+          "threshold": 0.09,
+          "tanimoto": 0.30970491147737045
+        },
+        {
+          "threshold": 0.1,
+          "tanimoto": 0.32428613592500677
+        },
+        {
+          "threshold": 0.125,
+          "tanimoto": 0.35509820368839906
+        },
+        {
+          "threshold": 0.15,
+          "tanimoto": 0.37688593931620823
+        },
+        {
+          "threshold": 0.175,
+          "tanimoto": 0.3918783046296481
+        },
+        {
+          "threshold": 0.2,
+          "tanimoto": 0.376695990180411
+        },
+        {
+          "threshold": 0.25,
+          "tanimoto": 0.3259089888601928
+        },
+        {
+          "threshold": 0.3,
+          "tanimoto": 0.3035397714574749
+        },
+        {
+          "threshold": 0.35,
+          "tanimoto": 0.28401434550756444
+        },
+        {
+          "threshold": 0.4,
+          "tanimoto": 0.2670816752920688
+        },
+        {
+          "threshold": 0.5,
+          "tanimoto": 0.24415004093708484
+        },
+        {
+          "threshold": 0.6,
+          "tanimoto": 0.22658476123764698
+        },
+        {
+          "threshold": 0.7,
+          "tanimoto": 0.20038623617397522
+        },
+        {
+          "threshold": 0.8,
+          "tanimoto": 0.17193321060444694
+        },
+        {
+          "threshold": 0.9,
+          "tanimoto": 0.14173994624709368
+        }
+      ]
+    },
+    {
+      "student_weight": 0.30000000000000004,
+      "threshold": 0.25,
+      "tanimoto": 0.4416188215535294,
+      "all_reading_tanimoto": 0.4416188215535294,
+      "threshold_sweep": [
+        {
+          "threshold": 0.005,
+          "tanimoto": 0.07611491050543227
+        },
+        {
+          "threshold": 0.01,
+          "tanimoto": 0.10448888382841483
+        },
+        {
+          "threshold": 0.015,
+          "tanimoto": 0.12843718147206953
+        },
+        {
+          "threshold": 0.02,
+          "tanimoto": 0.14940914941062067
+        },
+        {
+          "threshold": 0.025,
+          "tanimoto": 0.1691850868740583
+        },
+        {
+          "threshold": 0.03,
+          "tanimoto": 0.18629062376118094
+        },
+        {
+          "threshold": 0.035,
+          "tanimoto": 0.2022373046819236
+        },
+        {
+          "threshold": 0.04,
+          "tanimoto": 0.21769482474093477
+        },
+        {
+          "threshold": 0.05,
+          "tanimoto": 0.24309211158956312
+        },
+        {
+          "threshold": 0.06,
+          "tanimoto": 0.2674985936232687
+        },
+        {
+          "threshold": 0.075,
+          "tanimoto": 0.30128418084960906
+        },
+        {
+          "threshold": 0.09,
+          "tanimoto": 0.32820674261969474
+        },
+        {
+          "threshold": 0.1,
+          "tanimoto": 0.34386136307991993
+        },
+        {
+          "threshold": 0.125,
+          "tanimoto": 0.3727852727461187
+        },
+        {
+          "threshold": 0.15,
+          "tanimoto": 0.39585538005861576
+        },
+        {
+          "threshold": 0.175,
+          "tanimoto": 0.41277318337961066
+        },
+        {
+          "threshold": 0.2,
+          "tanimoto": 0.4252949629035422
+        },
+        {
+          "threshold": 0.25,
+          "tanimoto": 0.4416188215535294
+        },
+        {
+          "threshold": 0.3,
+          "tanimoto": 0.4096068232948651
+        },
+        {
+          "threshold": 0.35,
+          "tanimoto": 0.33930106750641076
+        },
+        {
+          "threshold": 0.4,
+          "tanimoto": 0.30526338852450763
+        },
+        {
+          "threshold": 0.5,
+          "tanimoto": 0.26455363682263955
+        },
+        {
+          "threshold": 0.6,
+          "tanimoto": 0.2386759744771163
+        },
+        {
+          "threshold": 0.7,
+          "tanimoto": 0.21414658046933643
+        },
+        {
+          "threshold": 0.8,
+          "tanimoto": 0.1782626733025745
+        },
+        {
+          "threshold": 0.9,
+          "tanimoto": 0.1450609104051341
+        }
+      ]
+    },
+    {
+      "student_weight": 0.4,
+      "threshold": 0.35,
+      "tanimoto": 0.4643753538906764,
+      "all_reading_tanimoto": 0.4643753538906764,
+      "threshold_sweep": [
+        {
+          "threshold": 0.005,
+          "tanimoto": 0.08054277400166499
+        },
+        {
+          "threshold": 0.01,
+          "tanimoto": 0.11171092416189649
+        },
+        {
+          "threshold": 0.015,
+          "tanimoto": 0.13780217469149453
+        },
+        {
+          "threshold": 0.02,
+          "tanimoto": 0.16114754946431384
+        },
+        {
+          "threshold": 0.025,
+          "tanimoto": 0.18193479590248252
+        },
+        {
+          "threshold": 0.03,
+          "tanimoto": 0.20025789813863967
+        },
+        {
+          "threshold": 0.035,
+          "tanimoto": 0.21806030293092904
+        },
+        {
+          "threshold": 0.04,
+          "tanimoto": 0.2332571129345875
+        },
+        {
+          "threshold": 0.05,
+          "tanimoto": 0.2612483113665327
+        },
+        {
+          "threshold": 0.06,
+          "tanimoto": 0.2880675333533162
+        },
+        {
+          "threshold": 0.075,
+          "tanimoto": 0.3209890314770222
+        },
+        {
+          "threshold": 0.09,
+          "tanimoto": 0.34795280227287
+        },
+        {
+          "threshold": 0.1,
+          "tanimoto": 0.361436912717728
+        },
+        {
+          "threshold": 0.125,
+          "tanimoto": 0.39116124723300344
+        },
+        {
+          "threshold": 0.15,
+          "tanimoto": 0.41325044308946635
+        },
+        {
+          "threshold": 0.175,
+          "tanimoto": 0.42840505664453915
+        },
+        {
+          "threshold": 0.2,
+          "tanimoto": 0.44192262279407346
+        },
+        {
+          "threshold": 0.25,
+          "tanimoto": 0.45706941449358374
+        },
+        {
+          "threshold": 0.3,
+          "tanimoto": 0.462743142006642
+        },
+        {
+          "threshold": 0.35,
+          "tanimoto": 0.4643753538906764
+        },
+        {
+          "threshold": 0.4,
+          "tanimoto": 0.421828930968902
+        },
+        {
+          "threshold": 0.5,
+          "tanimoto": 0.30423524517616857
+        },
+        {
+          "threshold": 0.6,
+          "tanimoto": 0.2564939127356813
+        },
+        {
+          "threshold": 0.7,
+          "tanimoto": 0.2257192244266153
+        },
+        {
+          "threshold": 0.8,
+          "tanimoto": 0.18817402049020737
+        },
+        {
+          "threshold": 0.9,
+          "tanimoto": 0.14891698059085157
+        }
+      ]
+    },
+    {
+      "student_weight": 0.5,
+      "threshold": 0.4,
+      "tanimoto": 0.48422331727948903,
+      "all_reading_tanimoto": 0.48422331727948903,
+      "threshold_sweep": [
+        {
+          "threshold": 0.005,
+          "tanimoto": 0.08637680218007512
+        },
+        {
+          "threshold": 0.01,
+          "tanimoto": 0.1211382224617423
+        },
+        {
+          "threshold": 0.015,
+          "tanimoto": 0.15007775249425748
+        },
+        {
+          "threshold": 0.02,
+          "tanimoto": 0.17590186740847724
+        },
+        {
+          "threshold": 0.025,
+          "tanimoto": 0.19782259707142447
+        },
+        {
+          "threshold": 0.03,
+          "tanimoto": 0.2187095988063954
+        },
+        {
+          "threshold": 0.035,
+          "tanimoto": 0.23571403969072857
+        },
+        {
+          "threshold": 0.04,
+          "tanimoto": 0.25269266266806933
+        },
+        {
+          "threshold": 0.05,
+          "tanimoto": 0.2846641597559575
+        },
+        {
+          "threshold": 0.06,
+          "tanimoto": 0.3116517434810474
+        },
+        {
+          "threshold": 0.075,
+          "tanimoto": 0.3442959978067352
+        },
+        {
+          "threshold": 0.09,
+          "tanimoto": 0.3689250252670484
+        },
+        {
+          "threshold": 0.1,
+          "tanimoto": 0.38303450082285484
+        },
+        {
+          "threshold": 0.125,
+          "tanimoto": 0.4106477606048795
+        },
+        {
+          "threshold": 0.15,
+          "tanimoto": 0.42987599227954604
+        },
+        {
+          "threshold": 0.175,
+          "tanimoto": 0.4453894990894506
+        },
+        {
+          "threshold": 0.2,
+          "tanimoto": 0.4561367174055586
+        },
+        {
+          "threshold": 0.25,
+          "tanimoto": 0.467327042753628
+        },
+        {
+          "threshold": 0.3,
+          "tanimoto": 0.47574937665255895
+        },
+        {
+          "threshold": 0.35,
+          "tanimoto": 0.48259797258564957
+        },
+        {
+          "threshold": 0.4,
+          "tanimoto": 0.48422331727948903
+        },
+        {
+          "threshold": 0.5,
+          "tanimoto": 0.42973236964037675
+        },
+        {
+          "threshold": 0.6,
+          "tanimoto": 0.2918967243729126
+        },
+        {
+          "threshold": 0.7,
+          "tanimoto": 0.23875411716360012
+        },
+        {
+          "threshold": 0.8,
+          "tanimoto": 0.20285477111497574
+        },
+        {
+          "threshold": 0.9,
+          "tanimoto": 0.15613594490745783
+        }
+      ]
+    },
+    {
+      "student_weight": 0.6000000000000001,
+      "threshold": 0.4,
+      "tanimoto": 0.5016073848237707,
+      "all_reading_tanimoto": 0.5016073848237707,
+      "threshold_sweep": [
+        {
+          "threshold": 0.005,
+          "tanimoto": 0.09454906886841463
+        },
+        {
+          "threshold": 0.01,
+          "tanimoto": 0.13411387267953762
+        },
+        {
+          "threshold": 0.015,
+          "tanimoto": 0.16702990979856547
+        },
+        {
+          "threshold": 0.02,
+          "tanimoto": 0.19473984597375651
+        },
+        {
+          "threshold": 0.025,
+          "tanimoto": 0.21979289577174707
+        },
+        {
+          "threshold": 0.03,
+          "tanimoto": 0.24019874961669452
+        },
+        {
+          "threshold": 0.035,
+          "tanimoto": 0.26102534599450533
+        },
+        {
+          "threshold": 0.04,
+          "tanimoto": 0.2801211245465074
+        },
+        {
+          "threshold": 0.05,
+          "tanimoto": 0.31279273093250426
+        },
+        {
+          "threshold": 0.06,
+          "tanimoto": 0.3395907477797617
+        },
+        {
+          "threshold": 0.075,
+          "tanimoto": 0.36943424953903087
+        },
+        {
+          "threshold": 0.09,
+          "tanimoto": 0.3931704603823722
+        },
+        {
+          "threshold": 0.1,
+          "tanimoto": 0.40597448019049115
+        },
+        {
+          "threshold": 0.125,
+          "tanimoto": 0.4306116322722191
+        },
+        {
+          "threshold": 0.15,
+          "tanimoto": 0.44863888733860946
+        },
+        {
+          "threshold": 0.175,
+          "tanimoto": 0.4594062516508142
+        },
+        {
+          "threshold": 0.2,
+          "tanimoto": 0.4671378756784085
+        },
+        {
+          "threshold": 0.25,
+          "tanimoto": 0.4800575487514007
+        },
+        {
+          "threshold": 0.3,
+          "tanimoto": 0.4890167462539835
+        },
+        {
+          "threshold": 0.35,
+          "tanimoto": 0.495258800502291
+        },
+        {
+          "threshold": 0.4,
+          "tanimoto": 0.5016073848237707
+        },
+        {
+          "threshold": 0.5,
+          "tanimoto": 0.4954506085945303
+        },
+        {
+          "threshold": 0.6,
+          "tanimoto": 0.4180709338536883
+        },
+        {
+          "threshold": 0.7,
+          "tanimoto": 0.2688415132743998
+        },
+        {
+          "threshold": 0.8,
+          "tanimoto": 0.2196700075920447
+        },
+        {
+          "threshold": 0.9,
+          "tanimoto": 0.16516070402681546
+        }
+      ]
+    },
+    {
+      "student_weight": 0.7000000000000001,
+      "threshold": 0.35,
+      "tanimoto": 0.5078955899775781,
+      "all_reading_tanimoto": 0.5078955899775781,
+      "threshold_sweep": [
+        {
+          "threshold": 0.005,
+          "tanimoto": 0.10670235212989948
+        },
+        {
+          "threshold": 0.01,
+          "tanimoto": 0.15330159225582896
+        },
+        {
+          "threshold": 0.015,
+          "tanimoto": 0.19053986209630788
+        },
+        {
+          "threshold": 0.02,
+          "tanimoto": 0.22197920140798139
+        },
+        {
+          "threshold": 0.025,
+          "tanimoto": 0.24854150073178044
+        },
+        {
+          "threshold": 0.03,
+          "tanimoto": 0.2739748895665015
+        },
+        {
+          "threshold": 0.035,
+          "tanimoto": 0.2962846304509719
+        },
+        {
+          "threshold": 0.04,
+          "tanimoto": 0.31625405039482823
+        },
+        {
+          "threshold": 0.05,
+          "tanimoto": 0.3461808959192879
+        },
+        {
+          "threshold": 0.06,
+          "tanimoto": 0.3709088419049648
+        },
+        {
+          "threshold": 0.075,
+          "tanimoto": 0.39872936729473707
+        },
+        {
+          "threshold": 0.09,
+          "tanimoto": 0.4189080009528724
+        },
+        {
+          "threshold": 0.1,
+          "tanimoto": 0.4310942903273992
+        },
+        {
+          "threshold": 0.125,
+          "tanimoto": 0.4513517004418242
+        },
+        {
+          "threshold": 0.15,
+          "tanimoto": 0.4631879642802453
+        },
+        {
+          "threshold": 0.175,
+          "tanimoto": 0.47277357745155835
+        },
+        {
+          "threshold": 0.2,
+          "tanimoto": 0.4828807732869504
+        },
+        {
+          "threshold": 0.25,
+          "tanimoto": 0.4944697764788517
+        },
+        {
+          "threshold": 0.3,
+          "tanimoto": 0.5053958116937838
+        },
+        {
+          "threshold": 0.35,
+          "tanimoto": 0.5078955899775781
+        },
+        {
+          "threshold": 0.4,
+          "tanimoto": 0.5063969212337651
+        },
+        {
+          "threshold": 0.5,
+          "tanimoto": 0.500842309867494
+        },
+        {
+          "threshold": 0.6,
+          "tanimoto": 0.48916453413375266
+        },
+        {
+          "threshold": 0.7,
+          "tanimoto": 0.40041764095566024
+        },
+        {
+          "threshold": 0.8,
+          "tanimoto": 0.2435023462673725
+        },
+        {
+          "threshold": 0.9,
+          "tanimoto": 0.1813939228948241
+        }
+      ]
+    },
+    {
+      "student_weight": 0.8,
+      "threshold": 0.3,
+      "tanimoto": 0.5084301913518747,
+      "all_reading_tanimoto": 0.5084301913518747,
+      "threshold_sweep": [
+        {
+          "threshold": 0.005,
+          "tanimoto": 0.12746216257121623
+        },
+        {
+          "threshold": 0.01,
+          "tanimoto": 0.1843743442129518
+        },
+        {
+          "threshold": 0.015,
+          "tanimoto": 0.2275822606409466
+        },
+        {
+          "threshold": 0.02,
+          "tanimoto": 0.26495025064569017
+        },
+        {
+          "threshold": 0.025,
+          "tanimoto": 0.2960421979479147
+        },
+        {
+          "threshold": 0.03,
+          "tanimoto": 0.32178150923948734
+        },
+        {
+          "threshold": 0.035,
+          "tanimoto": 0.3417058198619375
+        },
+        {
+          "threshold": 0.04,
+          "tanimoto": 0.35963954347709665
+        },
+        {
+          "threshold": 0.05,
+          "tanimoto": 0.38734856759814695
+        },
+        {
+          "threshold": 0.06,
+          "tanimoto": 0.40774121796239715
+        },
+        {
+          "threshold": 0.075,
+          "tanimoto": 0.43180040176089896
+        },
+        {
+          "threshold": 0.09,
+          "tanimoto": 0.4467018449011758
+        },
+        {
+          "threshold": 0.1,
+          "tanimoto": 0.4537737189029387
+        },
+        {
+          "threshold": 0.125,
+          "tanimoto": 0.4706016970863831
+        },
+        {
+          "threshold": 0.15,
+          "tanimoto": 0.48342775820214046
+        },
+        {
+          "threshold": 0.175,
+          "tanimoto": 0.4928622356994078
+        },
+        {
+          "threshold": 0.2,
+          "tanimoto": 0.5031174997532037
+        },
+        {
+          "threshold": 0.25,
+          "tanimoto": 0.5079987738536055
+        },
+        {
+          "threshold": 0.3,
+          "tanimoto": 0.5084301913518747
+        },
+        {
+          "threshold": 0.35,
+          "tanimoto": 0.5083263486867649
+        },
+        {
+          "threshold": 0.4,
+          "tanimoto": 0.5072139371111545
+        },
+        {
+          "threshold": 0.5,
+          "tanimoto": 0.502984390511998
+        },
+        {
+          "threshold": 0.6,
+          "tanimoto": 0.49554395583911875
+        },
+        {
+          "threshold": 0.7,
+          "tanimoto": 0.4810608325838036
+        },
+        {
+          "threshold": 0.8,
+          "tanimoto": 0.37911789191234524
+        },
+        {
+          "threshold": 0.9,
+          "tanimoto": 0.21189487257105283
+        }
+      ]
+    },
+    {
+      "student_weight": 0.9,
+      "threshold": 0.3,
+      "tanimoto": 0.5082976494733142,
+      "all_reading_tanimoto": 0.5082976494733142,
+      "threshold_sweep": [
+        {
+          "threshold": 0.005,
+          "tanimoto": 0.1730498172726733
+        },
+        {
+          "threshold": 0.01,
+          "tanimoto": 0.24800359647263162
+        },
+        {
+          "threshold": 0.015,
+          "tanimoto": 0.3019622191290703
+        },
+        {
+          "threshold": 0.02,
+          "tanimoto": 0.33797090487795856
+        },
+        {
+          "threshold": 0.025,
+          "tanimoto": 0.36458877640247545
+        },
+        {
+          "threshold": 0.03,
+          "tanimoto": 0.3848061016500682
+        },
+        {
+          "threshold": 0.035,
+          "tanimoto": 0.4021261138802317
+        },
+        {
+          "threshold": 0.04,
+          "tanimoto": 0.41505542713549676
+        },
+        {
+          "threshold": 0.05,
+          "tanimoto": 0.4326798846272187
+        },
+        {
+          "threshold": 0.06,
+          "tanimoto": 0.44688086629065554
+        },
+        {
+          "threshold": 0.075,
+          "tanimoto": 0.4646246239748809
+        },
+        {
+          "threshold": 0.09,
+          "tanimoto": 0.47868052231001085
+        },
+        {
+          "threshold": 0.1,
+          "tanimoto": 0.4876768440851612
+        },
+        {
+          "threshold": 0.125,
+          "tanimoto": 0.49700477192356846
+        },
+        {
+          "threshold": 0.15,
+          "tanimoto": 0.5014139384408232
+        },
+        {
+          "threshold": 0.175,
+          "tanimoto": 0.5040527443104547
+        },
+        {
+          "threshold": 0.2,
+          "tanimoto": 0.5061048916501126
+        },
+        {
+          "threshold": 0.25,
+          "tanimoto": 0.5075042050409577
+        },
+        {
+          "threshold": 0.3,
+          "tanimoto": 0.5082976494733142
+        },
+        {
+          "threshold": 0.35,
+          "tanimoto": 0.508229779069409
+        },
+        {
+          "threshold": 0.4,
+          "tanimoto": 0.5075095355228711
+        },
+        {
+          "threshold": 0.5,
+          "tanimoto": 0.5042550613431653
+        },
+        {
+          "threshold": 0.6,
+          "tanimoto": 0.4982581254973132
+        },
+        {
+          "threshold": 0.7,
+          "tanimoto": 0.48874465333206024
+        },
+        {
+          "threshold": 0.8,
+          "tanimoto": 0.47321519941600654
+        },
+        {
+          "threshold": 0.9,
+          "tanimoto": 0.350401613509327
+        }
+      ]
+    },
+    {
+      "student_weight": 1.0,
+      "threshold": 0.35,
+      "tanimoto": 0.5081176307774322,
+      "all_reading_tanimoto": 0.5081176307774322,
+      "threshold_sweep": [
+        {
+          "threshold": 0.005,
+          "tanimoto": 0.35586036329141724
+        },
+        {
+          "threshold": 0.01,
+          "tanimoto": 0.39653616017333154
+        },
+        {
+          "threshold": 0.015,
+          "tanimoto": 0.41792480075502103
+        },
+        {
+          "threshold": 0.02,
+          "tanimoto": 0.43157510127650667
+        },
+        {
+          "threshold": 0.025,
+          "tanimoto": 0.4413018229542063
+        },
+        {
+          "threshold": 0.03,
+          "tanimoto": 0.44922934090417643
+        },
+        {
+          "threshold": 0.035,
+          "tanimoto": 0.45536747632782776
+        },
+        {
+          "threshold": 0.04,
+          "tanimoto": 0.46065597705531447
+        },
+        {
+          "threshold": 0.05,
+          "tanimoto": 0.4691436167245801
+        },
+        {
+          "threshold": 0.06,
+          "tanimoto": 0.47559496092564735
+        },
+        {
+          "threshold": 0.075,
+          "tanimoto": 0.482826848411815
+        },
+        {
+          "threshold": 0.09,
+          "tanimoto": 0.488465797156069
+        },
+        {
+          "threshold": 0.1,
+          "tanimoto": 0.49148382284178943
+        },
+        {
+          "threshold": 0.125,
+          "tanimoto": 0.49694914181845967
+        },
+        {
+          "threshold": 0.15,
+          "tanimoto": 0.5009394150569315
+        },
+        {
+          "threshold": 0.175,
+          "tanimoto": 0.5033632580361033
+        },
+        {
+          "threshold": 0.2,
+          "tanimoto": 0.5055119054366651
+        },
+        {
+          "threshold": 0.25,
+          "tanimoto": 0.5071219335523434
+        },
+        {
+          "threshold": 0.3,
+          "tanimoto": 0.5078972993246272
+        },
+        {
+          "threshold": 0.35,
+          "tanimoto": 0.5081176307774322
+        },
+        {
+          "threshold": 0.4,
+          "tanimoto": 0.5073376647681576
+        },
+        {
+          "threshold": 0.5,
+          "tanimoto": 0.5048625637518338
+        },
+        {
+          "threshold": 0.6,
+          "tanimoto": 0.4998476967885382
+        },
+        {
+          "threshold": 0.7,
+          "tanimoto": 0.4919400623227846
+        },
+        {
+          "threshold": 0.8,
+          "tanimoto": 0.4825038698928708
+        },
+        {
+          "threshold": 0.9,
+          "tanimoto": 0.46389000380193635
+        }
+      ]
+    }
+  ],
+  "student_supported_readings": 7032,
+  "raw_usable_readings": 8192,
+  "all_validation_readings": 8192,
+  "threshold_without_formula": 0.35,
+  "validation_without_formula": {
+    "auxiliary_weight": 0.75,
+    "threshold": 0.35,
+    "tanimoto": 0.34712295929961134
+  },
+  "raw_validation_without_formula": {
+    "threshold": 0.2,
+    "spectra": 8192,
+    "tanimoto": 0.22442399978474206,
+    "precision": 0.4121992471605722,
+    "recall": 0.3309324531966934,
+    "predicted_bits": 34.37255859375,
+    "true_bits": 43.9683837890625,
+    "per_adduct": {
+      "[2M+Ca]2+": {
+        "spectra": 1,
+        "tanimoto": 0.3387096774193548,
+        "precision": 0.5675675675675675,
+        "recall": 0.45652173913043476,
+        "predicted_bits": 37.0,
+        "true_bits": 46.0
+      },
+      "[2M+H]+": {
+        "spectra": 56,
+        "tanimoto": 0.24120221832525074,
+        "precision": 0.4453088815881608,
+        "recall": 0.3463690651332386,
+        "predicted_bits": 36.0,
+        "true_bits": 45.464285714285715
+      },
+      "[2M+NH4]+": {
+        "spectra": 3,
+        "tanimoto": 0.15311845756852815,
+        "precision": 0.21902493391722885,
+        "recall": 0.3414965986394558,
+        "predicted_bits": 65.0,
+        "true_bits": 43.0
+      },
+      "[2M+Na-2H]-": {
+        "spectra": 5,
+        "tanimoto": 0.22143522512918837,
+        "precision": 0.3268878205128205,
+        "recall": 0.41529914529914524,
+        "predicted_bits": 34.0,
+        "true_bits": 25.8
+      },
+      "[2M+Na]+": {
+        "spectra": 96,
+        "tanimoto": 0.23639696431149515,
+        "precision": 0.44559207714143545,
+        "recall": 0.3345291184488332,
+        "predicted_bits": 34.71875,
+        "true_bits": 46.34375
+      },
+      "[2M-H]-": {
+        "spectra": 71,
+        "tanimoto": 0.24161990254412788,
+        "precision": 0.42769988593484587,
+        "recall": 0.3628676118213831,
+        "predicted_bits": 34.16901408450704,
+        "true_bits": 40.732394366197184
+      },
+      "[M+2H]2+": {
+        "spectra": 1,
+        "tanimoto": 0.09166666666666666,
+        "precision": 0.19642857142857142,
+        "recall": 0.14666666666666667,
+        "predicted_bits": 56.0,
+        "true_bits": 75.0
+      },
+      "[M+C2H4O2-H]-": {
+        "spectra": 10,
+        "tanimoto": 0.44157591507851396,
+        "precision": 0.6077032326444092,
+        "recall": 0.5791477272727273,
+        "predicted_bits": 47.0,
+        "true_bits": 48.9
+      },
+      "[M+CH2O2-H]-": {
+        "spectra": 131,
+        "tanimoto": 0.2110189631825623,
+        "precision": 0.42787403170949856,
+        "recall": 0.2926519188012727,
+        "predicted_bits": 38.51908396946565,
+        "true_bits": 56.51908396946565
+      },
+      "[M+Cl]-": {
+        "spectra": 69,
+        "tanimoto": 0.1846551646471869,
+        "precision": 0.3786160127159462,
+        "recall": 0.26240645769401527,
+        "predicted_bits": 36.18840579710145,
+        "true_bits": 50.594202898550726
+      },
+      "[M+H]+": {
+        "spectra": 3985,
+        "tanimoto": 0.2195328834014077,
+        "precision": 0.409935556047946,
+        "recall": 0.3230026707514882,
+        "predicted_bits": 32.80727728983689,
+        "true_bits": 42.91367628607277
+      },
+      "[M+K]+": {
+        "spectra": 147,
+        "tanimoto": 0.21444766841163582,
+        "precision": 0.3858432945412694,
+        "recall": 0.33271243952432655,
+        "predicted_bits": 41.204081632653065,
+        "true_bits": 48.802721088435376
+      },
+      "[M+NH4]+": {
+        "spectra": 231,
+        "tanimoto": 0.2453630179616502,
+        "precision": 0.4143210763036097,
+        "recall": 0.3666667658860349,
+        "predicted_bits": 43.45454545454545,
+        "true_bits": 51.60606060606061
+      },
+      "[M+Na]+": {
+        "spectra": 1112,
+        "tanimoto": 0.22123292834137379,
+        "precision": 0.40451209548538775,
+        "recall": 0.3354654544624687,
+        "predicted_bits": 37.90827338129496,
+        "true_bits": 47.13309352517986
+      },
+      "[M-2H2O+H]+": {
+        "spectra": 7,
+        "tanimoto": 0.2888054447244285,
+        "precision": 0.4932447087362077,
+        "recall": 0.424198250728863,
+        "predicted_bits": 36.57142857142857,
+        "true_bits": 43.285714285714285
+      },
+      "[M-2H]-": {
+        "spectra": 9,
+        "tanimoto": 0.36084681310946604,
+        "precision": 0.5686701182633674,
+        "recall": 0.5111111111111111,
+        "predicted_bits": 50.111111111111114,
+        "true_bits": 55.0
+      },
+      "[M-CH3]-": {
+        "spectra": 2,
+        "tanimoto": 0.18055555555555555,
+        "precision": 0.25290322580645164,
+        "recall": 0.3888888888888889,
+        "predicted_bits": 28.0,
+        "true_bits": 18.0
+      },
+      "[M-H2O+H]+": {
+        "spectra": 71,
+        "tanimoto": 0.2313813668731494,
+        "precision": 0.4389369121449605,
+        "recall": 0.3301422617918224,
+        "predicted_bits": 33.521126760563384,
+        "true_bits": 46.32394366197183
+      },
+      "[M-H2O-H]-": {
+        "spectra": 5,
+        "tanimoto": 0.12766531713900137,
+        "precision": 0.22085714285714286,
+        "recall": 0.23968253968253966,
+        "predicted_bits": 25.6,
+        "true_bits": 22.8
+      },
+      "[M-H]-": {
+        "spectra": 2132,
+        "tanimoto": 0.23287833528981008,
+        "precision": 0.41901723281990566,
+        "recall": 0.3400914411962136,
+        "predicted_bits": 33.36210131332083,
+        "true_bits": 42.06285178236398
+      },
+      "[M]+": {
+        "spectra": 48,
+        "tanimoto": 0.21004159865545868,
+        "precision": 0.3503955704614145,
+        "recall": 0.3314975770649529,
+        "predicted_bits": 40.604166666666664,
+        "true_bits": 43.875
+      }
+    },
+    "threshold_sweep": [
+      {
+        "threshold": 0.005,
+        "tanimoto": 0.0560006963460935,
+        "precision": 0.05711254452806508,
+        "recall": 0.7456352417055631,
+        "predicted_bits": 606.2799072265625,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.01,
+        "tanimoto": 0.07401272010016843,
+        "precision": 0.07650860095886758,
+        "recall": 0.6885045517125907,
+        "predicted_bits": 410.8665771484375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.015,
+        "tanimoto": 0.08835933060434167,
+        "precision": 0.09260642992281513,
+        "recall": 0.6480255178923806,
+        "predicted_bits": 315.15380859375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.02,
+        "tanimoto": 0.1007291771054275,
+        "precision": 0.10706925003933823,
+        "recall": 0.6189797252927063,
+        "predicted_bits": 258.1243896484375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.025,
+        "tanimoto": 0.11159735189441433,
+        "precision": 0.12034137546655649,
+        "recall": 0.5945637087931199,
+        "predicted_bits": 218.7213134765625,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.03,
+        "tanimoto": 0.12141439980848517,
+        "precision": 0.13289917102180715,
+        "recall": 0.5726258045066965,
+        "predicted_bits": 189.5775146484375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.035,
+        "tanimoto": 0.13052460579323433,
+        "precision": 0.14511604837721825,
+        "recall": 0.5539001081218761,
+        "predicted_bits": 166.9554443359375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.04,
+        "tanimoto": 0.13839070749045457,
+        "precision": 0.15613443482611805,
+        "recall": 0.5384079118904597,
+        "predicted_bits": 150.2734375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.05,
+        "tanimoto": 0.15150370716833478,
+        "precision": 0.1759946796832064,
+        "recall": 0.5116785093551,
+        "predicted_bits": 126.1473388671875,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.06,
+        "tanimoto": 0.16406317606041695,
+        "precision": 0.1968698028978067,
+        "recall": 0.48803257497993113,
+        "predicted_bits": 107.134521484375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.075,
+        "tanimoto": 0.17757401876380224,
+        "precision": 0.22256042562828632,
+        "recall": 0.4613159386189985,
+        "predicted_bits": 89.3973388671875,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.09,
+        "tanimoto": 0.18956387125768204,
+        "precision": 0.24967239580305844,
+        "recall": 0.43637339869545133,
+        "predicted_bits": 75.1839599609375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.1,
+        "tanimoto": 0.19675153869398904,
+        "precision": 0.26847260427962927,
+        "recall": 0.42131638057783577,
+        "predicted_bits": 67.4031982421875,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.125,
+        "tanimoto": 0.20913455800449193,
+        "precision": 0.3097027334398622,
+        "recall": 0.3914544813604621,
+        "predicted_bits": 54.2664794921875,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.15,
+        "tanimoto": 0.2172151509859105,
+        "precision": 0.3461174052218692,
+        "recall": 0.36870665303757366,
+        "predicted_bits": 45.5677490234375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.175,
+        "tanimoto": 0.2224923101946516,
+        "precision": 0.3802341289332267,
+        "recall": 0.3498077210602946,
+        "predicted_bits": 39.3577880859375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.2,
+        "tanimoto": 0.22442399978474206,
+        "precision": 0.4121992471605722,
+        "recall": 0.3309324531966934,
+        "predicted_bits": 34.37255859375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.25,
+        "tanimoto": 0.22182158101380556,
+        "precision": 0.4678913808394525,
+        "recall": 0.2980096112742275,
+        "predicted_bits": 27.338623046875,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.3,
+        "tanimoto": 0.21718080147570987,
+        "precision": 0.5065493198775066,
+        "recall": 0.27612913852877286,
+        "predicted_bits": 23.30517578125,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.35,
+        "tanimoto": 0.21242972311378971,
+        "precision": 0.5469137650590912,
+        "recall": 0.2588641208306434,
+        "predicted_bits": 20.24658203125,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.4,
+        "tanimoto": 0.20824216879529217,
+        "precision": 0.5783551974012942,
+        "recall": 0.24621934432279305,
+        "predicted_bits": 18.11474609375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.5,
+        "tanimoto": 0.19959429563658412,
+        "precision": 0.6222141290481151,
+        "recall": 0.2274721093690937,
+        "predicted_bits": 15.5296630859375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.6,
+        "tanimoto": 0.1826921617650035,
+        "precision": 0.6639651157273099,
+        "recall": 0.20141555243297107,
+        "predicted_bits": 12.8775634765625,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.7,
+        "tanimoto": 0.1587666665009994,
+        "precision": 0.7127715044320548,
+        "recall": 0.16991813589135932,
+        "predicted_bits": 10.135986328125,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.8,
+        "tanimoto": 0.13633762953483292,
+        "precision": 0.7520493010933207,
+        "recall": 0.1429064481004388,
+        "predicted_bits": 8.188720703125,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.9,
+        "tanimoto": 0.1112468384485778,
+        "precision": 0.7941625168353095,
+        "recall": 0.11459959894390521,
+        "predicted_bits": 6.221923828125,
+        "true_bits": 43.9683837890625
+      }
+    ]
+  },
+  "calibration": "Saved compound-disjoint validation only, with unused readings scored zero."
+}

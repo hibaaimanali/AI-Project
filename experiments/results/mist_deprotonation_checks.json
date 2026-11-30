@@ -1,0 +1,108 @@
+{
+  "deprotonation_mass_shift_da": -1.007276452,
+  "known_chemistry": [
+    {
+      "precursor_formula": "C2H4O2",
+      "neutral_fragment_formula": "C2H4O2",
+      "rdkit_anion_mz": 59.01385291591001,
+      "assigned_theoretical_mz": 59.013852916
+    },
+    {
+      "precursor_formula": "C6H12O6",
+      "neutral_fragment_formula": "C6H12O6",
+      "rdkit_anion_mz": 179.05611165191,
+      "assigned_theoretical_mz": 179.05611165199997
+    },
+    {
+      "precursor_formula": "C9H8O4",
+      "neutral_fragment_formula": "C8H8O2",
+      "rdkit_anion_mz": 135.04515304391,
+      "assigned_theoretical_mz": 135.045153044
+    },
+    {
+      "precursor_formula": "C9H8O4",
+      "neutral_fragment_formula": "C7H6O3",
+      "rdkit_anion_mz": 137.02441759991,
+      "assigned_theoretical_mz": 137.02441759999996
+    }
+  ],
+  "hydrogen_free_formula_rejected": true,
+  "unsupported_negative_adduct_rejected": "[M+Cl]-",
+  "synthetic_positive_exact_feature_checks": 8,
+  "released_reference": "1fd30b6403a47f1e0fc84074cddf009795fe50b9",
+  "sampling": {
+    "parquet_total_rows": 2539608,
+    "group_count": 21,
+    "selected_per_group": 512,
+    "candidate_rows": 10752,
+    "seed": 72,
+    "adduct_counts": {
+      "[M-H]-": 2084,
+      "[M+H]+": 5645,
+      "[M+Na]+": 598,
+      "[2M+Na]+": 635,
+      "[M-H2O+H]+": 118,
+      "[M+Cl]-": 103,
+      "[M+NH4]+": 393,
+      "[M+CH2O2-H]-": 298,
+      "[2M+H]+": 397,
+      "[2M-H]-": 250,
+      "[M+C2H4O2-H]-": 40,
+      "[M]+": 28,
+      "[M+K]+": 110,
+      "[2M+Na-2H]-": 8,
+      "[M-2H2O+H]+": 28,
+      "[M+2H]2+": 6,
+      "[2M+CH2O2-H]-": 2,
+      "[M-CH3]-": 3,
+      "[M-H5O3]+": 1,
+      "[M]-": 2,
+      "[2M+K]+": 1,
+      "[M+CH5O]+": 1,
+      "[2M+C2H4O2-H]-": 1
+    },
+    "checked_outcomes": {
+      "[M-H]-": {
+        "usable": 195,
+        "no_assigned_fragments": 4,
+        "unsupported_formula": 1
+      },
+      "[M+H]+": {
+        "usable": 24
+      },
+      "[M+Na]+": {
+        "usable": 18,
+        "no_assigned_fragments": 2,
+        "unsupported_formula": 4
+      },
+      "[M-H2O+H]+": {
+        "usable": 24
+      },
+      "[M+NH4]+": {
+        "usable": 24
+      },
+      "[M]+": {
+        "usable": 15,
+        "unsupported_formula": 9
+      },
+      "[M+K]+": {
+        "usable": 23,
+        "unsupported_formula": 1
+      }
+    }
+  },
+  "model": {
+    "old_parameters": 72296996,
+    "new_parameters": 72298020,
+    "old_projection_in_features": 343,
+    "new_projection_in_features": 344,
+    "new_column": 336,
+    "compared_positive_spectra": 24,
+    "mixed_negative_spectra": 16,
+    "max_abs_probability_difference_positive_batch": 0.0,
+    "max_abs_probability_difference_mixed_batch_positive_subset": 0.0,
+    "probability_parity_atol": 1e-05,
+    "probability_parity_rtol": 1e-05,
+    "new_column_gradient_norm": 8.024425568464721e-10
+  }
+}

@@ -1,0 +1,6 @@
+
+2026-11-24T18:46:28.809173+05:00 | attempt 1
+Heldout widened | Tanimoto 0.408228 | 5,000/5,000
+Heldout widened_blank_peaks | Tanimoto 0.162467 | 5,000/5,000
+Heldout previous_native | Tanimoto 0.388101 | 5,000/5,000
+Predicted 1,213/1,213 fingerprints | spectrum_encoder_module\artifacts\mist_native_wide_10h\competition_fingerprints.npz

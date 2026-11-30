@@ -1,0 +1,44 @@
+{
+  "source": "enveda-CASMI26-molecule-id-mass-spectra\\train.parquet",
+  "initial_checkpoint": "mist_msg_noaug.ckpt",
+  "spectra_used": 1000,
+  "compounds": 981,
+  "spectra_screened": 1685,
+  "skip_counts": {
+    "unsupported_adduct": 627,
+    "unsupported_formula": 12,
+    "no_assigned_fragments": 38,
+    "invalid_peaks": 8
+  },
+  "optimizer_steps": 32,
+  "trainable_parameters": 72296996,
+  "settings": {
+    "seed": 42,
+    "batch_size": 32,
+    "optimizer": "fused AdamW",
+    "learning_rate": 1e-05,
+    "weight_decay": 1e-06,
+    "gradient_clip_norm": 5.0,
+    "loss_weights": {
+      "cosine_weight": 1.0,
+      "tanimoto_weight": 0.1,
+      "iterative_weight": 0.4
+    },
+    "precision": "BF16 autocast / FP32 weights and loss"
+  },
+  "timings_seconds": {
+    "parquet_read": 32.18044329993427,
+    "preprocessing": 2.0945988999446854,
+    "model_setup": 9.551397599978372,
+    "training_pass": 15.406965199974366,
+    "pilot_total": 59.47380619996693
+  },
+  "training_spectra_per_second": 64.90570901021206,
+  "peak_cuda_allocated_gib": 1.1450161933898926,
+  "peak_cuda_reserved_gib": 1.279296875,
+  "mean_training_loss": 1.500617353439331,
+  "first_batch_loss": 1.508239507675171,
+  "last_batch_loss": 1.4320199489593506,
+  "gpu": "NVIDIA GeForce RTX 4060",
+  "torch": "2.10.0+cu128"
+}

@@ -1,0 +1,326 @@
+[{"stream_name":"stderr","time":7.090932989,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.090980431,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.090986204,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.090991346,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.659154993,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.659188093,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.659193886,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.6591990469999995,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":18.231218368,"data":"MIST_RUNTIME 2.11.0+cu130 13.0 2\n"}
+,{"stream_name":"stdout","time":27.842772078,"data":"MIST_RUN_START {\"training\": 2265688, \"validation\": 8192, \"batch\": 1024, \"devices\": [\"Tesla T4\", \"Tesla T4\"]}\n"}
+,{"stream_name":"stdout","time":28.045517887,"data":"MIST_RUN_START {\"training\": 2265688, \"validation\": 8192, \"batch\": 1024, \"devices\": [\"Tesla T4\", \"Tesla T4\"]}\n"}
+,{"stream_name":"stdout","time":37.2150743,"data":"MIST_INITIAL_VALIDATION {\"tanimoto\": 0.3715837423203478, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":37.417717365,"data":"MIST_INITIAL_VALIDATION {\"tanimoto\": 0.3715837423203478, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":38.524924489,"data":"MIST_DISTILL_START {\"cycle\": 1, \"denominator\": 3, \"student_parameters\": 48199223, \"parent_score\": 0.3715837423203478, \"minimum_score\": 0.3530045552043304}\n"}
+,{"stream_name":"stdout","time":38.728037881,"data":"MIST_DISTILL_START {\"cycle\": 1, \"denominator\": 3, \"student_parameters\": 48199223, \"parent_score\": 0.3715837423203478, \"minimum_score\": 0.3530045552043304}\n"}
+,{"stream_name":"stdout","time":76.202930705,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1, \"skipped\": 0, \"loss\": 0.9074349403381348, \"spectra_per_second\": 31.4}\n"}
+,{"stream_name":"stdout","time":76.407955806,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1, \"skipped\": 0, \"loss\": 0.9074349403381348, \"spectra_per_second\": 31.4}\n"}
+,{"stream_name":"stdout","time":378.032833156,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 25, \"skipped\": 0, \"loss\": 0.8734992146492004, \"spectra_per_second\": 76.6}\n"}
+,{"stream_name":"stdout","time":378.240355656,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 25, \"skipped\": 0, \"loss\": 0.8734992146492004, \"spectra_per_second\": 76.6}\n"}
+,{"stream_name":"stdout","time":678.141632328,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 213, \"skipped\": 0, \"loss\": 0.8381274938583374, \"spectra_per_second\": 343.7}\n"}
+,{"stream_name":"stdout","time":678.350828605,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 213, \"skipped\": 0, \"loss\": 0.8381274938583374, \"spectra_per_second\": 343.7}\n"}
+,{"stream_name":"stdout","time":978.717582746,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 646, \"skipped\": 0, \"loss\": 0.8167750239372253, \"spectra_per_second\": 707.4}\n"}
+,{"stream_name":"stdout","time":978.926400269,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 646, \"skipped\": 0, \"loss\": 0.8167750239372253, \"spectra_per_second\": 707.4}\n"}
+,{"stream_name":"stdout","time":1278.903481915,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1093, \"skipped\": 0, \"loss\": 0.8283153772354126, \"spectra_per_second\": 906.1}\n"}
+,{"stream_name":"stdout","time":1279.112881505,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1093, \"skipped\": 0, \"loss\": 0.8283153772354126, \"spectra_per_second\": 906.1}\n"}
+,{"stream_name":"stdout","time":1578.939091739,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1540, \"skipped\": 0, \"loss\": 0.8483742475509644, \"spectra_per_second\": 1027.1}\n"}
+,{"stream_name":"stdout","time":1579.148820517,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1540, \"skipped\": 0, \"loss\": 0.8483742475509644, \"spectra_per_second\": 1027.1}\n"}
+,{"stream_name":"stdout","time":1764.165991011,"data":"MIST_PHASE_END {\"phase\": \"distill\", \"updates\": 1816, \"skipped\": 0, \"spectra\": 1859584, \"elapsed\": 1720.5, \"minimum_student_spectra\": 98304}\n"}
+,{"stream_name":"stdout","time":1764.375523978,"data":"MIST_PHASE_END {\"phase\": \"distill\", \"updates\": 1816, \"skipped\": 0, \"spectra\": 1859584, \"elapsed\": 1720.5, \"minimum_student_spectra\": 98304}\n"}
+,{"stream_name":"stdout","time":1772.544443326,"data":"MIST_DISTILL_DECISION {\"cycle\": 1, \"accepted\": true, \"enough_training\": true, \"ratio\": 0.9963083788672771, \"tanimoto\": 0.37021199592462173, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":1772.747628277,"data":"MIST_DISTILL_DECISION {\"cycle\": 1, \"accepted\": true, \"enough_training\": true, \"ratio\": 0.9963083788672771, \"tanimoto\": 0.37021199592462173, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":1773.850180156,"data":"MIST_REGROW_PARITY {\"cycle\": 1, \"max_abs_delta\": 1.9669532775878906e-06}\n"}
+,{"stream_name":"stdout","time":1774.052782149,"data":"MIST_REGROW_PARITY {\"cycle\": 1, \"max_abs_delta\": 1.9669532775878906e-06}\n"}
+,{"stream_name":"stdout","time":1774.877863278,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1, \"skipped\": 0, \"loss\": 0.8588348031044006, \"spectra_per_second\": 1024.0}\n"}
+,{"stream_name":"stdout","time":1775.080064073,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1, \"skipped\": 0, \"loss\": 0.8588348031044006, \"spectra_per_second\": 1024.0}\n"}
+,{"stream_name":"stdout","time":2075.421434681,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 551, \"skipped\": 0, \"loss\": 0.8426347374916077, \"spectra_per_second\": 1873.3}\n"}
+,{"stream_name":"stdout","time":2075.629345895,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 551, \"skipped\": 0, \"loss\": 0.8426347374916077, \"spectra_per_second\": 1873.3}\n"}
+,{"stream_name":"stdout","time":2375.896128538,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1101, \"skipped\": 0, \"loss\": 0.8467444777488708, \"spectra_per_second\": 1873.8}\n"}
+,{"stream_name":"stdout","time":2376.103897593,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1101, \"skipped\": 0, \"loss\": 0.8467444777488708, \"spectra_per_second\": 1873.8}\n"}
+,{"stream_name":"stdout","time":2676.051167369,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1650, \"skipped\": 0, \"loss\": 0.8301181793212891, \"spectra_per_second\": 1873.5}\n"}
+,{"stream_name":"stdout","time":2676.258805698,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1650, \"skipped\": 0, \"loss\": 0.8301181793212891, \"spectra_per_second\": 1873.5}\n"}
+,{"stream_name":"stdout","time":2976.17033234,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 2199, \"skipped\": 0, \"loss\": 0.7700537443161011, \"spectra_per_second\": 1873.5}\n"}
+,{"stream_name":"stdout","time":2976.378486097,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 2199, \"skipped\": 0, \"loss\": 0.7700537443161011, \"spectra_per_second\": 1873.5}\n"}
+,{"stream_name":"stdout","time":3276.57246464,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 2748, \"skipped\": 0, \"loss\": 0.8006964921951294, \"spectra_per_second\": 1873.0}\n"}
+,{"stream_name":"stdout","time":3276.78006518,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 2748, \"skipped\": 0, \"loss\": 0.8006964921951294, \"spectra_per_second\": 1873.0}\n"}
+,{"stream_name":"stdout","time":3577.028861531,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 3297, \"skipped\": 0, \"loss\": 0.8018261194229126, \"spectra_per_second\": 1872.7}\n"}
+,{"stream_name":"stdout","time":3577.236700467,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 3297, \"skipped\": 0, \"loss\": 0.8018261194229126, \"spectra_per_second\": 1872.7}\n"}
+,{"stream_name":"stdout","time":3877.127841582,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 3845, \"skipped\": 0, \"loss\": 0.8092626929283142, \"spectra_per_second\": 1872.3}\n"}
+,{"stream_name":"stdout","time":3877.335039066,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 3845, \"skipped\": 0, \"loss\": 0.8092626929283142, \"spectra_per_second\": 1872.3}\n"}
+,{"stream_name":"stdout","time":4177.345336721,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 4393, \"skipped\": 0, \"loss\": 0.7962911128997803, \"spectra_per_second\": 1871.9}\n"}
+,{"stream_name":"stdout","time":4177.553285152,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 4393, \"skipped\": 0, \"loss\": 0.7962911128997803, \"spectra_per_second\": 1871.9}\n"}
+,{"stream_name":"stdout","time":4477.652768209,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 4941, \"skipped\": 0, \"loss\": 0.7885382175445557, \"spectra_per_second\": 1871.5}\n"}
+,{"stream_name":"stdout","time":4477.860661221,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 4941, \"skipped\": 0, \"loss\": 0.7885382175445557, \"spectra_per_second\": 1871.5}\n"}
+,{"stream_name":"stdout","time":4777.915339719,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 5489, \"skipped\": 0, \"loss\": 0.8041987419128418, \"spectra_per_second\": 1871.3}\n"}
+,{"stream_name":"stdout","time":4778.123433941,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 5489, \"skipped\": 0, \"loss\": 0.8041987419128418, \"spectra_per_second\": 1871.3}\n"}
+,{"stream_name":"stdout","time":5078.156888381,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 6037, \"skipped\": 0, \"loss\": 0.8146691918373108, \"spectra_per_second\": 1871.1}\n"}
+,{"stream_name":"stdout","time":5078.36503597,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 6037, \"skipped\": 0, \"loss\": 0.8146691918373108, \"spectra_per_second\": 1871.1}\n"}
+,{"stream_name":"stdout","time":5378.603052424,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 6585, \"skipped\": 0, \"loss\": 0.8139192461967468, \"spectra_per_second\": 1870.8}\n"}
+,{"stream_name":"stdout","time":5378.810838541,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 6585, \"skipped\": 0, \"loss\": 0.8139192461967468, \"spectra_per_second\": 1870.8}\n"}
+,{"stream_name":"stdout","time":5678.973701547,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 7133, \"skipped\": 0, \"loss\": 0.7767572402954102, \"spectra_per_second\": 1870.6}\n"}
+,{"stream_name":"stdout","time":5679.181586788,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 7133, \"skipped\": 0, \"loss\": 0.7767572402954102, \"spectra_per_second\": 1870.6}\n"}
+,{"stream_name":"stdout","time":5979.283146022,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 7681, \"skipped\": 0, \"loss\": 0.8108699321746826, \"spectra_per_second\": 1870.5}\n"}
+,{"stream_name":"stdout","time":5979.491178319,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 7681, \"skipped\": 0, \"loss\": 0.8108699321746826, \"spectra_per_second\": 1870.5}\n"}
+,{"stream_name":"stdout","time":6279.609875497,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 8229, \"skipped\": 0, \"loss\": 0.7715842723846436, \"spectra_per_second\": 1870.3}\n"}
+,{"stream_name":"stdout","time":6279.818669869,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 8229, \"skipped\": 0, \"loss\": 0.7715842723846436, \"spectra_per_second\": 1870.3}\n"}
+,{"stream_name":"stdout","time":6580.104628161,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 8777, \"skipped\": 0, \"loss\": 0.7426813244819641, \"spectra_per_second\": 1870.1}\n"}
+,{"stream_name":"stdout","time":6580.314357048,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 8777, \"skipped\": 0, \"loss\": 0.7426813244819641, \"spectra_per_second\": 1870.1}\n"}
+,{"stream_name":"stdout","time":6880.600357681,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 9325, \"skipped\": 0, \"loss\": 0.7849674224853516, \"spectra_per_second\": 1870.0}\n"}
+,{"stream_name":"stdout","time":6880.808876388,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 9325, \"skipped\": 0, \"loss\": 0.7849674224853516, \"spectra_per_second\": 1870.0}\n"}
+,{"stream_name":"stdout","time":7181.057749127,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 9873, \"skipped\": 0, \"loss\": 0.7430596947669983, \"spectra_per_second\": 1869.8}\n"}
+,{"stream_name":"stdout","time":7181.266278935,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 9873, \"skipped\": 0, \"loss\": 0.7430596947669983, \"spectra_per_second\": 1869.8}\n"}
+,{"stream_name":"stdout","time":7481.403514849,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 10421, \"skipped\": 0, \"loss\": 0.7723761200904846, \"spectra_per_second\": 1869.8}\n"}
+,{"stream_name":"stdout","time":7481.612028967,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 10421, \"skipped\": 0, \"loss\": 0.7723761200904846, \"spectra_per_second\": 1869.8}\n"}
+,{"stream_name":"stdout","time":7781.783791764,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 10969, \"skipped\": 0, \"loss\": 0.7150081992149353, \"spectra_per_second\": 1869.7}\n"}
+,{"stream_name":"stdout","time":7781.992697034,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 10969, \"skipped\": 0, \"loss\": 0.7150081992149353, \"spectra_per_second\": 1869.7}\n"}
+,{"stream_name":"stdout","time":8082.199402897,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 11517, \"skipped\": 0, \"loss\": 0.743664026260376, \"spectra_per_second\": 1869.6}\n"}
+,{"stream_name":"stdout","time":8082.408530951,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 11517, \"skipped\": 0, \"loss\": 0.743664026260376, \"spectra_per_second\": 1869.6}\n"}
+,{"stream_name":"stdout","time":8382.624864632,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 12065, \"skipped\": 0, \"loss\": 0.7428030371665955, \"spectra_per_second\": 1869.5}\n"}
+,{"stream_name":"stdout","time":8382.833579903,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 12065, \"skipped\": 0, \"loss\": 0.7428030371665955, \"spectra_per_second\": 1869.5}\n"}
+,{"stream_name":"stdout","time":8682.954297833,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 12612, \"skipped\": 0, \"loss\": 0.7308584451675415, \"spectra_per_second\": 1869.3}\n"}
+,{"stream_name":"stdout","time":8683.163128148,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 12612, \"skipped\": 0, \"loss\": 0.7308584451675415, \"spectra_per_second\": 1869.3}\n"}
+,{"stream_name":"stdout","time":8891.208787292,"data":"MIST_PHASE_END {\"phase\": \"expanded\", \"updates\": 12992, \"skipped\": 0, \"spectra\": 13303808, \"elapsed\": 7117.0, \"minimum_student_spectra\": 98304}\n"}
+,{"stream_name":"stdout","time":8891.417189743,"data":"MIST_PHASE_END {\"phase\": \"expanded\", \"updates\": 12992, \"skipped\": 0, \"spectra\": 13303808, \"elapsed\": 7117.0, \"minimum_student_spectra\": 98304}\n"}
+,{"stream_name":"stdout","time":8900.236648202,"data":"MIST_CYCLE_DECISION {\"cycle\": 1, \"advanced\": true, \"student_accepted\": true, \"next_denominator\": 3, \"tanimoto\": 0.37254363498913623, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":8900.439268819,"data":"MIST_CYCLE_DECISION {\"cycle\": 1, \"advanced\": true, \"student_accepted\": true, \"next_denominator\": 3, \"tanimoto\": 0.37254363498913623, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":8910.342007714,"data":"MIST_CHECKPOINT_RELOAD {\"cycle\": 1, \"tanimoto\": 0.37254363498913623, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":8910.544212645,"data":"MIST_CHECKPOINT_RELOAD {\"cycle\": 1, \"tanimoto\": 0.37254363498913623, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":8911.396673216,"data":"MIST_DISTILL_START {\"cycle\": 2, \"denominator\": 3, \"student_parameters\": 48199223, \"parent_score\": 0.37254363498913623, \"minimum_score\": 0.3539164532396794}\n"}
+,{"stream_name":"stdout","time":8911.599366379,"data":"MIST_DISTILL_START {\"cycle\": 2, \"denominator\": 3, \"student_parameters\": 48199223, \"parent_score\": 0.37254363498913623, \"minimum_score\": 0.3539164532396794}\n"}
+,{"stream_name":"stdout","time":8912.382408806,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1, \"skipped\": 0, \"loss\": 0.7908306121826172, \"spectra_per_second\": 1024.0}\n"}
+,{"stream_name":"stdout","time":8912.585446711,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1, \"skipped\": 0, \"loss\": 0.7908306121826172, \"spectra_per_second\": 1024.0}\n"}
+,{"stream_name":"stdout","time":9212.889147235,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 448, \"skipped\": 0, \"loss\": 0.8541557788848877, \"spectra_per_second\": 1522.7}\n"}
+,{"stream_name":"stdout","time":9213.100752936,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 448, \"skipped\": 0, \"loss\": 0.8541557788848877, \"spectra_per_second\": 1522.7}\n"}
+,{"stream_name":"stdout","time":9513.11713765,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 895, \"skipped\": 0, \"loss\": 0.8462902307510376, \"spectra_per_second\": 1523.7}\n"}
+,{"stream_name":"stdout","time":9513.328643153,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 895, \"skipped\": 0, \"loss\": 0.8462902307510376, \"spectra_per_second\": 1523.7}\n"}
+,{"stream_name":"stdout","time":9813.656309365,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1340, \"skipped\": 0, \"loss\": 0.7922678589820862, \"spectra_per_second\": 1521.2}\n"}
+,{"stream_name":"stdout","time":9813.869026579,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1340, \"skipped\": 0, \"loss\": 0.7922678589820862, \"spectra_per_second\": 1521.2}\n"}
+,{"stream_name":"stdout","time":10114.086206516,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1785, \"skipped\": 0, \"loss\": 0.836946964263916, \"spectra_per_second\": 1520.1}\n"}
+,{"stream_name":"stdout","time":10114.298608262,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1785, \"skipped\": 0, \"loss\": 0.836946964263916, \"spectra_per_second\": 1520.1}\n"}
+,{"stream_name":"stdout","time":10414.17115101,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 2232, \"skipped\": 0, \"loss\": 0.8232527375221252, \"spectra_per_second\": 1521.1}\n"}
+,{"stream_name":"stdout","time":10414.383154407,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 2232, \"skipped\": 0, \"loss\": 0.8232527375221252, \"spectra_per_second\": 1521.1}\n"}
+,{"stream_name":"stdout","time":10714.39180794,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 2678, \"skipped\": 0, \"loss\": 0.7931728959083557, \"spectra_per_second\": 1521.1}\n"}
+,{"stream_name":"stdout","time":10714.603848774,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 2678, \"skipped\": 0, \"loss\": 0.7931728959083557, \"spectra_per_second\": 1521.1}\n"}
+,{"stream_name":"stdout","time":10764.383365744,"data":"MIST_PHASE_END {\"phase\": \"distill\", \"updates\": 2752, \"skipped\": 0, \"spectra\": 2818048, \"elapsed\": 1852.8, \"minimum_student_spectra\": 98304}\n"}
+,{"stream_name":"stdout","time":10764.594431148,"data":"MIST_PHASE_END {\"phase\": \"distill\", \"updates\": 2752, \"skipped\": 0, \"spectra\": 2818048, \"elapsed\": 1852.8, \"minimum_student_spectra\": 98304}\n"}
+,{"stream_name":"stdout","time":10772.729950668,"data":"MIST_DISTILL_DECISION {\"cycle\": 2, \"accepted\": true, \"enough_training\": true, \"ratio\": 0.9970817644408074, \"tanimoto\": 0.3714564649061601, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":10772.932897233,"data":"MIST_DISTILL_DECISION {\"cycle\": 2, \"accepted\": true, \"enough_training\": true, \"ratio\": 0.9970817644408074, \"tanimoto\": 0.3714564649061601, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":10773.911630348,"data":"MIST_REGROW_PARITY {\"cycle\": 2, \"max_abs_delta\": 4.112720489501953e-06}\n"}
+,{"stream_name":"stdout","time":10774.114482195,"data":"MIST_REGROW_PARITY {\"cycle\": 2, \"max_abs_delta\": 4.112720489501953e-06}\n"}
+,{"stream_name":"stdout","time":10774.882360137,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1, \"skipped\": 0, \"loss\": 0.7880245447158813, \"spectra_per_second\": 1024.0}\n"}
+,{"stream_name":"stdout","time":10775.084846056,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1, \"skipped\": 0, \"loss\": 0.7880245447158813, \"spectra_per_second\": 1024.0}\n"}
+,{"stream_name":"stdout","time":11075.148153773,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 550, \"skipped\": 0, \"loss\": 0.7587162852287292, \"spectra_per_second\": 1871.7}\n"}
+,{"stream_name":"stdout","time":11075.357807153,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 550, \"skipped\": 0, \"loss\": 0.7587162852287292, \"spectra_per_second\": 1871.7}\n"}
+,{"stream_name":"stdout","time":11375.379088493,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1099, \"skipped\": 0, \"loss\": 0.7882364392280579, \"spectra_per_second\": 1872.1}\n"}
+,{"stream_name":"stdout","time":11375.588727715,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1099, \"skipped\": 0, \"loss\": 0.7882364392280579, \"spectra_per_second\": 1872.1}\n"}
+,{"stream_name":"stdout","time":11675.818196311,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1649, \"skipped\": 0, \"loss\": 0.7540897130966187, \"spectra_per_second\": 1872.9}\n"}
+,{"stream_name":"stdout","time":11676.028256881,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1649, \"skipped\": 0, \"loss\": 0.7540897130966187, \"spectra_per_second\": 1872.9}\n"}
+,{"stream_name":"stdout","time":11976.195214514,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 2198, \"skipped\": 0, \"loss\": 0.7353425025939941, \"spectra_per_second\": 1872.6}\n"}
+,{"stream_name":"stdout","time":11976.405330466,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 2198, \"skipped\": 0, \"loss\": 0.7353425025939941, \"spectra_per_second\": 1872.6}\n"}
+,{"stream_name":"stdout","time":12276.489079473,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 2746, \"skipped\": 0, \"loss\": 0.8094853758811951, \"spectra_per_second\": 1871.8}\n"}
+,{"stream_name":"stdout","time":12276.698800096,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 2746, \"skipped\": 0, \"loss\": 0.8094853758811951, \"spectra_per_second\": 1871.8}\n"}
+,{"stream_name":"stdout","time":12576.727364941,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 3295, \"skipped\": 0, \"loss\": 0.7585961222648621, \"spectra_per_second\": 1871.9}\n"}
+,{"stream_name":"stdout","time":12576.937250245,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 3295, \"skipped\": 0, \"loss\": 0.7585961222648621, \"spectra_per_second\": 1871.9}\n"}
+,{"stream_name":"stdout","time":12877.019790821,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 3844, \"skipped\": 0, \"loss\": 0.7698001265525818, \"spectra_per_second\": 1871.9}\n"}
+,{"stream_name":"stdout","time":12877.230890352,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 3844, \"skipped\": 0, \"loss\": 0.7698001265525818, \"spectra_per_second\": 1871.9}\n"}
+,{"stream_name":"stdout","time":13177.144495662,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 4392, \"skipped\": 0, \"loss\": 0.7641369104385376, \"spectra_per_second\": 1871.7}\n"}
+,{"stream_name":"stdout","time":13177.354346069,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 4392, \"skipped\": 0, \"loss\": 0.7641369104385376, \"spectra_per_second\": 1871.7}\n"}
+,{"stream_name":"stdout","time":13477.687755402,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 4941, \"skipped\": 0, \"loss\": 0.7670112252235413, \"spectra_per_second\": 1871.5}\n"}
+,{"stream_name":"stdout","time":13477.897696054,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 4941, \"skipped\": 0, \"loss\": 0.7670112252235413, \"spectra_per_second\": 1871.5}\n"}
+,{"stream_name":"stdout","time":13777.822793518,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 5489, \"skipped\": 0, \"loss\": 0.7381916046142578, \"spectra_per_second\": 1871.3}\n"}
+,{"stream_name":"stdout","time":13778.033456703,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 5489, \"skipped\": 0, \"loss\": 0.7381916046142578, \"spectra_per_second\": 1871.3}\n"}
+,{"stream_name":"stdout","time":14078.280946396,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 6038, \"skipped\": 0, \"loss\": 0.7431950569152832, \"spectra_per_second\": 1871.3}\n"}
+,{"stream_name":"stdout","time":14078.490963722,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 6038, \"skipped\": 0, \"loss\": 0.7431950569152832, \"spectra_per_second\": 1871.3}\n"}
+,{"stream_name":"stdout","time":14378.60499835,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 6585, \"skipped\": 0, \"loss\": 0.7449334859848022, \"spectra_per_second\": 1870.8}\n"}
+,{"stream_name":"stdout","time":14378.81528605,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 6585, \"skipped\": 0, \"loss\": 0.7449334859848022, \"spectra_per_second\": 1870.8}\n"}
+,{"stream_name":"stdout","time":14678.873409431,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 7133, \"skipped\": 0, \"loss\": 0.7034105658531189, \"spectra_per_second\": 1870.6}\n"}
+,{"stream_name":"stdout","time":14679.083321863,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 7133, \"skipped\": 0, \"loss\": 0.7034105658531189, \"spectra_per_second\": 1870.6}\n"}
+,{"stream_name":"stdout","time":14979.317930832,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 7681, \"skipped\": 0, \"loss\": 0.6947367191314697, \"spectra_per_second\": 1870.4}\n"}
+,{"stream_name":"stdout","time":14979.528295136,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 7681, \"skipped\": 0, \"loss\": 0.6947367191314697, \"spectra_per_second\": 1870.4}\n"}
+,{"stream_name":"stdout","time":15279.649898023,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 8229, \"skipped\": 0, \"loss\": 0.7655952572822571, \"spectra_per_second\": 1870.3}\n"}
+,{"stream_name":"stdout","time":15279.859871062,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 8229, \"skipped\": 0, \"loss\": 0.7655952572822571, \"spectra_per_second\": 1870.3}\n"}
+,{"stream_name":"stdout","time":15580.094876158,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 8777, \"skipped\": 0, \"loss\": 0.7398936152458191, \"spectra_per_second\": 1870.1}\n"}
+,{"stream_name":"stdout","time":15580.304041982,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 8777, \"skipped\": 0, \"loss\": 0.7398936152458191, \"spectra_per_second\": 1870.1}\n"}
+,{"stream_name":"stdout","time":15880.559803068,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 9325, \"skipped\": 0, \"loss\": 0.7191310524940491, \"spectra_per_second\": 1870.0}\n"}
+,{"stream_name":"stdout","time":15880.770336729,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 9325, \"skipped\": 0, \"loss\": 0.7191310524940491, \"spectra_per_second\": 1870.0}\n"}
+,{"stream_name":"stdout","time":16180.94292125,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 9873, \"skipped\": 0, \"loss\": 0.7398602366447449, \"spectra_per_second\": 1869.9}\n"}
+,{"stream_name":"stdout","time":16181.154449507,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 9873, \"skipped\": 0, \"loss\": 0.7398602366447449, \"spectra_per_second\": 1869.9}\n"}
+,{"stream_name":"stdout","time":16481.317413486,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 10421, \"skipped\": 0, \"loss\": 0.7532980442047119, \"spectra_per_second\": 1869.8}\n"}
+,{"stream_name":"stdout","time":16481.528306274,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 10421, \"skipped\": 0, \"loss\": 0.7532980442047119, \"spectra_per_second\": 1869.8}\n"}
+,{"stream_name":"stdout","time":16781.739077891,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 10968, \"skipped\": 0, \"loss\": 0.7660067677497864, \"spectra_per_second\": 1869.5}\n"}
+,{"stream_name":"stdout","time":16781.949958478,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 10968, \"skipped\": 0, \"loss\": 0.7660067677497864, \"spectra_per_second\": 1869.5}\n"}
+,{"stream_name":"stdout","time":17081.916392477,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 11515, \"skipped\": 0, \"loss\": 0.7560715079307556, \"spectra_per_second\": 1869.4}\n"}
+,{"stream_name":"stdout","time":17082.128168558,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 11515, \"skipped\": 0, \"loss\": 0.7560715079307556, \"spectra_per_second\": 1869.4}\n"}
+,{"stream_name":"stdout","time":17382.351659067,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 12063, \"skipped\": 0, \"loss\": 0.7589746117591858, \"spectra_per_second\": 1869.3}\n"}
+,{"stream_name":"stdout","time":17382.562350153,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 12063, \"skipped\": 0, \"loss\": 0.7589746117591858, \"spectra_per_second\": 1869.3}\n"}
+,{"stream_name":"stdout","time":17682.52650409,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 12610, \"skipped\": 0, \"loss\": 0.7307572364807129, \"spectra_per_second\": 1869.2}\n"}
+,{"stream_name":"stdout","time":17682.736933517,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 12610, \"skipped\": 0, \"loss\": 0.7307572364807129, \"spectra_per_second\": 1869.2}\n"}
+,{"stream_name":"stdout","time":17887.713758503,"data":"MIST_PHASE_END {\"phase\": \"expanded\", \"updates\": 12984, \"skipped\": 0, \"spectra\": 13295616, \"elapsed\": 7113.5, \"minimum_student_spectra\": 98304}\n"}
+,{"stream_name":"stdout","time":17887.923887519,"data":"MIST_PHASE_END {\"phase\": \"expanded\", \"updates\": 12984, \"skipped\": 0, \"spectra\": 13295616, \"elapsed\": 7113.5, \"minimum_student_spectra\": 98304}\n"}
+,{"stream_name":"stdout","time":17896.799284257,"data":"MIST_CYCLE_DECISION {\"cycle\": 2, \"advanced\": true, \"student_accepted\": true, \"next_denominator\": 3, \"tanimoto\": 0.37298383852012906, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":17897.001909495,"data":"MIST_CYCLE_DECISION {\"cycle\": 2, \"advanced\": true, \"student_accepted\": true, \"next_denominator\": 3, \"tanimoto\": 0.37298383852012906, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":17907.000241613,"data":"MIST_CHECKPOINT_RELOAD {\"cycle\": 2, \"tanimoto\": 0.37298383852012906, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":17907.202689438,"data":"MIST_CHECKPOINT_RELOAD {\"cycle\": 2, \"tanimoto\": 0.37298383852012906, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":17907.961611711,"data":"MIST_DISTILL_START {\"cycle\": 3, \"denominator\": 3, \"student_parameters\": 48199223, \"parent_score\": 0.37298383852012906, \"minimum_score\": 0.3543346465941226}\n"}
+,{"stream_name":"stdout","time":17908.164402319,"data":"MIST_DISTILL_START {\"cycle\": 3, \"denominator\": 3, \"student_parameters\": 48199223, \"parent_score\": 0.37298383852012906, \"minimum_score\": 0.3543346465941226}\n"}
+,{"stream_name":"stdout","time":17908.911278427,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1, \"skipped\": 0, \"loss\": 0.7858706712722778, \"spectra_per_second\": 1024.0}\n"}
+,{"stream_name":"stdout","time":17909.114312935,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1, \"skipped\": 0, \"loss\": 0.7858706712722778, \"spectra_per_second\": 1024.0}\n"}
+,{"stream_name":"stdout","time":18208.916503352,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 447, \"skipped\": 0, \"loss\": 0.7660238742828369, \"spectra_per_second\": 1522.0}\n"}
+,{"stream_name":"stdout","time":18209.130359219,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 447, \"skipped\": 0, \"loss\": 0.7660238742828369, \"spectra_per_second\": 1522.0}\n"}
+,{"stream_name":"stdout","time":18508.973506063,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 893, \"skipped\": 0, \"loss\": 0.7802945375442505, \"spectra_per_second\": 1522.0}\n"}
+,{"stream_name":"stdout","time":18509.327112486,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 893, \"skipped\": 0, \"loss\": 0.7802945375442505, \"spectra_per_second\": 1522.0}\n"}
+,{"stream_name":"stdout","time":18809.361611183,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1339, \"skipped\": 0, \"loss\": 0.8031526803970337, \"spectra_per_second\": 1521.5}\n"}
+,{"stream_name":"stdout","time":18809.575977492,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1339, \"skipped\": 0, \"loss\": 0.8031526803970337, \"spectra_per_second\": 1521.5}\n"}
+,{"stream_name":"stdout","time":19109.454641601,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1784, \"skipped\": 0, \"loss\": 0.7770982384681702, \"spectra_per_second\": 1520.7}\n"}
+,{"stream_name":"stdout","time":19109.669141233,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1784, \"skipped\": 0, \"loss\": 0.7770982384681702, \"spectra_per_second\": 1520.7}\n"}
+,{"stream_name":"stdout","time":19409.943901228,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 2231, \"skipped\": 0, \"loss\": 0.7594401836395264, \"spectra_per_second\": 1521.2}\n"}
+,{"stream_name":"stdout","time":19410.15832093,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 2231, \"skipped\": 0, \"loss\": 0.7594401836395264, \"spectra_per_second\": 1521.2}\n"}
+,{"stream_name":"stdout","time":19710.554604729,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 2677, \"skipped\": 0, \"loss\": 0.7469922304153442, \"spectra_per_second\": 1520.9}\n"}
+,{"stream_name":"stdout","time":19710.76902076,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 2677, \"skipped\": 0, \"loss\": 0.7469922304153442, \"spectra_per_second\": 1520.9}\n"}
+,{"stream_name":"stdout","time":19766.404062156,"data":"MIST_PHASE_END {\"phase\": \"distill\", \"updates\": 2760, \"skipped\": 0, \"spectra\": 2826240, \"elapsed\": 1858.2, \"minimum_student_spectra\": 98304}\n"}
+,{"stream_name":"stdout","time":19766.616373876,"data":"MIST_PHASE_END {\"phase\": \"distill\", \"updates\": 2760, \"skipped\": 0, \"spectra\": 2826240, \"elapsed\": 1858.2, \"minimum_student_spectra\": 98304}\n"}
+,{"stream_name":"stdout","time":19774.63857054,"data":"MIST_DISTILL_DECISION {\"cycle\": 3, \"accepted\": true, \"enough_training\": true, \"ratio\": 0.9971964731503843, \"tanimoto\": 0.37193816831436516, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":19774.843835487,"data":"MIST_DISTILL_DECISION {\"cycle\": 3, \"accepted\": true, \"enough_training\": true, \"ratio\": 0.9971964731503843, \"tanimoto\": 0.37193816831436516, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":19775.720057171,"data":"MIST_REGROW_PARITY {\"cycle\": 3, \"max_abs_delta\": 3.039836883544922e-06}\n"}
+,{"stream_name":"stdout","time":19775.922293932,"data":"MIST_REGROW_PARITY {\"cycle\": 3, \"max_abs_delta\": 3.039836883544922e-06}\n"}
+,{"stream_name":"stdout","time":19776.682087475,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1, \"skipped\": 0, \"loss\": 0.7928582429885864, \"spectra_per_second\": 1024.0}\n"}
+,{"stream_name":"stdout","time":19776.884877279,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1, \"skipped\": 0, \"loss\": 0.7928582429885864, \"spectra_per_second\": 1024.0}\n"}
+,{"stream_name":"stdout","time":20077.201084381,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 551, \"skipped\": 0, \"loss\": 0.7357693314552307, \"spectra_per_second\": 1873.4}\n"}
+,{"stream_name":"stdout","time":20077.411952527,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 551, \"skipped\": 0, \"loss\": 0.7357693314552307, \"spectra_per_second\": 1873.4}\n"}
+,{"stream_name":"stdout","time":20377.47694124,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1100, \"skipped\": 0, \"loss\": 0.7358646392822266, \"spectra_per_second\": 1872.8}\n"}
+,{"stream_name":"stdout","time":20377.688940679,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1100, \"skipped\": 0, \"loss\": 0.7358646392822266, \"spectra_per_second\": 1872.8}\n"}
+,{"stream_name":"stdout","time":20677.955482929,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1650, \"skipped\": 0, \"loss\": 0.7640142440795898, \"spectra_per_second\": 1873.3}\n"}
+,{"stream_name":"stdout","time":20678.166838717,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1650, \"skipped\": 0, \"loss\": 0.7640142440795898, \"spectra_per_second\": 1873.3}\n"}
+,{"stream_name":"stdout","time":20978.301740806,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 2199, \"skipped\": 0, \"loss\": 0.7136558294296265, \"spectra_per_second\": 1872.9}\n"}
+,{"stream_name":"stdout","time":20978.512799223,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 2199, \"skipped\": 0, \"loss\": 0.7136558294296265, \"spectra_per_second\": 1872.9}\n"}
+,{"stream_name":"stdout","time":21278.323070159,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 2747, \"skipped\": 0, \"loss\": 0.7655556797981262, \"spectra_per_second\": 1872.4}\n"}
+,{"stream_name":"stdout","time":21278.534364458,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 2747, \"skipped\": 0, \"loss\": 0.7655556797981262, \"spectra_per_second\": 1872.4}\n"}
+,{"stream_name":"stdout","time":21578.351747947,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 3295, \"skipped\": 0, \"loss\": 0.7562341094017029, \"spectra_per_second\": 1872.1}\n"}
+,{"stream_name":"stdout","time":21578.563191701,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 3295, \"skipped\": 0, \"loss\": 0.7562341094017029, \"spectra_per_second\": 1872.1}\n"}
+,{"stream_name":"stdout","time":21878.69931956,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 3844, \"skipped\": 0, \"loss\": 0.7762426137924194, \"spectra_per_second\": 1872.0}\n"}
+,{"stream_name":"stdout","time":21878.910498895,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 3844, \"skipped\": 0, \"loss\": 0.7762426137924194, \"spectra_per_second\": 1872.0}\n"}
+,{"stream_name":"stdout","time":22178.862059566,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 4392, \"skipped\": 0, \"loss\": 0.7345072627067566, \"spectra_per_second\": 1871.7}\n"}
+,{"stream_name":"stdout","time":22179.074007815,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 4392, \"skipped\": 0, \"loss\": 0.7345072627067566, \"spectra_per_second\": 1871.7}\n"}
+,{"stream_name":"stdout","time":22479.14529717,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 4940, \"skipped\": 0, \"loss\": 0.7202281951904297, \"spectra_per_second\": 1871.4}\n"}
+,{"stream_name":"stdout","time":22479.356719616,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 4940, \"skipped\": 0, \"loss\": 0.7202281951904297, \"spectra_per_second\": 1871.4}\n"}
+,{"stream_name":"stdout","time":22779.322323122,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 5488, \"skipped\": 0, \"loss\": 0.7776217460632324, \"spectra_per_second\": 1871.2}\n"}
+,{"stream_name":"stdout","time":22779.533478857,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 5488, \"skipped\": 0, \"loss\": 0.7776217460632324, \"spectra_per_second\": 1871.2}\n"}
+,{"stream_name":"stdout","time":23079.575992012,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 6036, \"skipped\": 0, \"loss\": 0.6925966143608093, \"spectra_per_second\": 1871.0}\n"}
+,{"stream_name":"stdout","time":23079.787737016,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 6036, \"skipped\": 0, \"loss\": 0.6925966143608093, \"spectra_per_second\": 1871.0}\n"}
+,{"stream_name":"stdout","time":23379.881685732,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 6584, \"skipped\": 0, \"loss\": 0.7497986555099487, \"spectra_per_second\": 1870.8}\n"}
+,{"stream_name":"stdout","time":23380.093396852,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 6584, \"skipped\": 0, \"loss\": 0.7497986555099487, \"spectra_per_second\": 1870.8}\n"}
+,{"stream_name":"stdout","time":23680.341652335,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 7132, \"skipped\": 0, \"loss\": 0.7309030294418335, \"spectra_per_second\": 1870.5}\n"}
+,{"stream_name":"stdout","time":23680.553266029,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 7132, \"skipped\": 0, \"loss\": 0.7309030294418335, \"spectra_per_second\": 1870.5}\n"}
+,{"stream_name":"stdout","time":23980.63050571,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 7680, \"skipped\": 0, \"loss\": 0.694767951965332, \"spectra_per_second\": 1870.4}\n"}
+,{"stream_name":"stdout","time":23980.845187625,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 7680, \"skipped\": 0, \"loss\": 0.694767951965332, \"spectra_per_second\": 1870.4}\n"}
+,{"stream_name":"stdout","time":24280.881350713,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 8228, \"skipped\": 0, \"loss\": 0.7328835725784302, \"spectra_per_second\": 1870.3}\n"}
+,{"stream_name":"stdout","time":24281.093315791,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 8228, \"skipped\": 0, \"loss\": 0.7328835725784302, \"spectra_per_second\": 1870.3}\n"}
+,{"stream_name":"stdout","time":24581.167114657,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 8776, \"skipped\": 0, \"loss\": 0.6812649369239807, \"spectra_per_second\": 1870.2}\n"}
+,{"stream_name":"stdout","time":24581.379612511,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 8776, \"skipped\": 0, \"loss\": 0.6812649369239807, \"spectra_per_second\": 1870.2}\n"}
+,{"stream_name":"stdout","time":24881.489046157,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 9324, \"skipped\": 0, \"loss\": 0.7255439758300781, \"spectra_per_second\": 1870.1}\n"}
+,{"stream_name":"stdout","time":24881.701318863,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 9324, \"skipped\": 0, \"loss\": 0.7255439758300781, \"spectra_per_second\": 1870.1}\n"}
+,{"stream_name":"stdout","time":25181.898700268,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 9872, \"skipped\": 0, \"loss\": 0.7250942587852478, \"spectra_per_second\": 1870.0}\n"}
+,{"stream_name":"stdout","time":25182.11033054,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 9872, \"skipped\": 0, \"loss\": 0.7250942587852478, \"spectra_per_second\": 1870.0}\n"}
+,{"stream_name":"stdout","time":25482.362312599,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 10420, \"skipped\": 0, \"loss\": 0.74021315574646, \"spectra_per_second\": 1869.9}\n"}
+,{"stream_name":"stdout","time":25482.573616134,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 10420, \"skipped\": 0, \"loss\": 0.74021315574646, \"spectra_per_second\": 1869.9}\n"}
+,{"stream_name":"stdout","time":25782.84170028,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 10968, \"skipped\": 0, \"loss\": 0.7047767639160156, \"spectra_per_second\": 1869.7}\n"}
+,{"stream_name":"stdout","time":25783.053606269,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 10968, \"skipped\": 0, \"loss\": 0.7047767639160156, \"spectra_per_second\": 1869.7}\n"}
+,{"stream_name":"stdout","time":26083.360865522,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 11516, \"skipped\": 0, \"loss\": 0.6837371587753296, \"spectra_per_second\": 1869.6}\n"}
+,{"stream_name":"stdout","time":26083.573308892,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 11516, \"skipped\": 0, \"loss\": 0.6837371587753296, \"spectra_per_second\": 1869.6}\n"}
+,{"stream_name":"stdout","time":26383.768873518,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 12064, \"skipped\": 0, \"loss\": 0.6854100823402405, \"spectra_per_second\": 1869.6}\n"}
+,{"stream_name":"stdout","time":26383.980634202,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 12064, \"skipped\": 0, \"loss\": 0.6854100823402405, \"spectra_per_second\": 1869.6}\n"}
+,{"stream_name":"stdout","time":26684.236795523,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 12612, \"skipped\": 0, \"loss\": 0.6804606914520264, \"spectra_per_second\": 1869.5}\n"}
+,{"stream_name":"stdout","time":26684.449778287,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 12612, \"skipped\": 0, \"loss\": 0.6804606914520264, \"spectra_per_second\": 1869.5}\n"}
+,{"stream_name":"stdout","time":26888.149970501,"data":"MIST_PHASE_END {\"phase\": \"expanded\", \"updates\": 12984, \"skipped\": 0, \"spectra\": 13295616, \"elapsed\": 7112.1, \"minimum_student_spectra\": 98304}\n"}
+,{"stream_name":"stdout","time":26888.362533443,"data":"MIST_PHASE_END {\"phase\": \"expanded\", \"updates\": 12984, \"skipped\": 0, \"spectra\": 13295616, \"elapsed\": 7112.1, \"minimum_student_spectra\": 98304}\n"}
+,{"stream_name":"stdout","time":26897.205294467,"data":"MIST_CYCLE_DECISION {\"cycle\": 3, \"advanced\": true, \"student_accepted\": true, \"next_denominator\": 3, \"tanimoto\": 0.3732252647391655, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":26897.40786439,"data":"MIST_CYCLE_DECISION {\"cycle\": 3, \"advanced\": true, \"student_accepted\": true, \"next_denominator\": 3, \"tanimoto\": 0.3732252647391655, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":26907.271411996,"data":"MIST_CHECKPOINT_RELOAD {\"cycle\": 3, \"tanimoto\": 0.3732252647391655, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":26907.474025871,"data":"MIST_CHECKPOINT_RELOAD {\"cycle\": 3, \"tanimoto\": 0.3732252647391655, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":26908.252903877,"data":"MIST_DISTILL_START {\"cycle\": 4, \"denominator\": 3, \"student_parameters\": 48199223, \"parent_score\": 0.3732252647391655, \"minimum_score\": 0.35456400150220724}\n"}
+,{"stream_name":"stdout","time":26908.455286334,"data":"MIST_DISTILL_START {\"cycle\": 4, \"denominator\": 3, \"student_parameters\": 48199223, \"parent_score\": 0.3732252647391655, \"minimum_score\": 0.35456400150220724}\n"}
+,{"stream_name":"stdout","time":26909.204128179,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1, \"skipped\": 0, \"loss\": 0.7276609539985657, \"spectra_per_second\": 1024.0}\n"}
+,{"stream_name":"stdout","time":26909.406152144,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1, \"skipped\": 0, \"loss\": 0.7276609539985657, \"spectra_per_second\": 1024.0}\n"}
+,{"stream_name":"stdout","time":27209.848272516,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 447, \"skipped\": 0, \"loss\": 0.7601111531257629, \"spectra_per_second\": 1518.7}\n"}
+,{"stream_name":"stdout","time":27210.065027107,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 447, \"skipped\": 0, \"loss\": 0.7601111531257629, \"spectra_per_second\": 1518.7}\n"}
+,{"stream_name":"stdout","time":27509.951512368,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 894, \"skipped\": 0, \"loss\": 0.7502952814102173, \"spectra_per_second\": 1522.0}\n"}
+,{"stream_name":"stdout","time":27510.169594403,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 894, \"skipped\": 0, \"loss\": 0.7502952814102173, \"spectra_per_second\": 1522.0}\n"}
+,{"stream_name":"stdout","time":27810.358507388,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1339, \"skipped\": 0, \"loss\": 0.7533833384513855, \"spectra_per_second\": 1520.3}\n"}
+,{"stream_name":"stdout","time":27810.575267271,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1339, \"skipped\": 0, \"loss\": 0.7533833384513855, \"spectra_per_second\": 1520.3}\n"}
+,{"stream_name":"stdout","time":28110.940445985,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1787, \"skipped\": 0, \"loss\": 0.8019090890884399, \"spectra_per_second\": 1521.8}\n"}
+,{"stream_name":"stdout","time":28111.165594452,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 1787, \"skipped\": 0, \"loss\": 0.8019090890884399, \"spectra_per_second\": 1521.8}\n"}
+,{"stream_name":"stdout","time":28411.389968238,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 2233, \"skipped\": 0, \"loss\": 0.7286315560340881, \"spectra_per_second\": 1521.4}\n"}
+,{"stream_name":"stdout","time":28411.607208927,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 2233, \"skipped\": 0, \"loss\": 0.7286315560340881, \"spectra_per_second\": 1521.4}\n"}
+,{"stream_name":"stdout","time":28711.669779048,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 2679, \"skipped\": 0, \"loss\": 0.7474608421325684, \"spectra_per_second\": 1521.3}\n"}
+,{"stream_name":"stdout","time":28711.886667935,"data":"MIST_PHASE_PROGRESS {\"phase\": \"distill\", \"updates\": 2679, \"skipped\": 0, \"loss\": 0.7474608421325684, \"spectra_per_second\": 1521.3}\n"}
+,{"stream_name":"stdout","time":28766.563987591,"data":"MIST_PHASE_END {\"phase\": \"distill\", \"updates\": 2760, \"skipped\": 0, \"spectra\": 2826240, \"elapsed\": 1858.1, \"minimum_student_spectra\": 98304}\n"}
+,{"stream_name":"stdout","time":28766.776484875,"data":"MIST_PHASE_END {\"phase\": \"distill\", \"updates\": 2760, \"skipped\": 0, \"spectra\": 2826240, \"elapsed\": 1858.1, \"minimum_student_spectra\": 98304}\n"}
+,{"stream_name":"stdout","time":28774.855644919,"data":"MIST_DISTILL_DECISION {\"cycle\": 4, \"accepted\": true, \"enough_training\": true, \"ratio\": 0.9966958376641656, \"tanimoto\": 0.3719920678766325, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":28775.06019931,"data":"MIST_DISTILL_DECISION {\"cycle\": 4, \"accepted\": true, \"enough_training\": true, \"ratio\": 0.9966958376641656, \"tanimoto\": 0.3719920678766325, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":28775.989396823,"data":"MIST_REGROW_PARITY {\"cycle\": 4, \"max_abs_delta\": 3.0994415283203125e-06}\n"}
+,{"stream_name":"stdout","time":28776.189498014,"data":"MIST_REGROW_PARITY {\"cycle\": 4, \"max_abs_delta\": 3.0994415283203125e-06}\n"}
+,{"stream_name":"stdout","time":28776.952817958,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1, \"skipped\": 0, \"loss\": 0.7043190002441406, \"spectra_per_second\": 1024.0}\n"}
+,{"stream_name":"stdout","time":28777.155104944,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1, \"skipped\": 0, \"loss\": 0.7043190002441406, \"spectra_per_second\": 1024.0}\n"}
+,{"stream_name":"stdout","time":29077.016826138,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 550, \"skipped\": 0, \"loss\": 0.7158054113388062, \"spectra_per_second\": 1872.9}\n"}
+,{"stream_name":"stdout","time":29077.230665084,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 550, \"skipped\": 0, \"loss\": 0.7158054113388062, \"spectra_per_second\": 1872.9}\n"}
+,{"stream_name":"stdout","time":29377.183636861,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1099, \"skipped\": 0, \"loss\": 0.7111878395080566, \"spectra_per_second\": 1872.9}\n"}
+,{"stream_name":"stdout","time":29377.39681898,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1099, \"skipped\": 0, \"loss\": 0.7111878395080566, \"spectra_per_second\": 1872.9}\n"}
+,{"stream_name":"stdout","time":29677.497821296,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1648, \"skipped\": 0, \"loss\": 0.7329043745994568, \"spectra_per_second\": 1872.6}\n"}
+,{"stream_name":"stdout","time":29677.710945671,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 1648, \"skipped\": 0, \"loss\": 0.7329043745994568, \"spectra_per_second\": 1872.6}\n"}
+,{"stream_name":"stdout","time":29977.526856918,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 2196, \"skipped\": 0, \"loss\": 0.7773969173431396, \"spectra_per_second\": 1872.0}\n"}
+,{"stream_name":"stdout","time":29977.741115665,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 2196, \"skipped\": 0, \"loss\": 0.7773969173431396, \"spectra_per_second\": 1872.0}\n"}
+,{"stream_name":"stdout","time":30277.780161998,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 2744, \"skipped\": 0, \"loss\": 0.7034252882003784, \"spectra_per_second\": 1871.4}\n"}
+,{"stream_name":"stdout","time":30277.993242267,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 2744, \"skipped\": 0, \"loss\": 0.7034252882003784, \"spectra_per_second\": 1871.4}\n"}
+,{"stream_name":"stdout","time":30578.301704245,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 3293, \"skipped\": 0, \"loss\": 0.7103005647659302, \"spectra_per_second\": 1871.3}\n"}
+,{"stream_name":"stdout","time":30578.514812364,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 3293, \"skipped\": 0, \"loss\": 0.7103005647659302, \"spectra_per_second\": 1871.3}\n"}
+,{"stream_name":"stdout","time":30878.350390424,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 3841, \"skipped\": 0, \"loss\": 0.7445263862609863, \"spectra_per_second\": 1871.1}\n"}
+,{"stream_name":"stdout","time":30878.563412017,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 3841, \"skipped\": 0, \"loss\": 0.7445263862609863, \"spectra_per_second\": 1871.1}\n"}
+,{"stream_name":"stdout","time":31178.534021895,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 4389, \"skipped\": 0, \"loss\": 0.7322165369987488, \"spectra_per_second\": 1870.9}\n"}
+,{"stream_name":"stdout","time":31178.748120382,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 4389, \"skipped\": 0, \"loss\": 0.7322165369987488, \"spectra_per_second\": 1870.9}\n"}
+,{"stream_name":"stdout","time":31478.713973859,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 4936, \"skipped\": 0, \"loss\": 0.7068960070610046, \"spectra_per_second\": 1870.4}\n"}
+,{"stream_name":"stdout","time":31478.928351581,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 4936, \"skipped\": 0, \"loss\": 0.7068960070610046, \"spectra_per_second\": 1870.4}\n"}
+,{"stream_name":"stdout","time":31779.095094864,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 5484, \"skipped\": 0, \"loss\": 0.7101374268531799, \"spectra_per_second\": 1870.1}\n"}
+,{"stream_name":"stdout","time":31779.308778203,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 5484, \"skipped\": 0, \"loss\": 0.7101374268531799, \"spectra_per_second\": 1870.1}\n"}
+,{"stream_name":"stdout","time":32079.550783138,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 6032, \"skipped\": 0, \"loss\": 0.6972962021827698, \"spectra_per_second\": 1869.9}\n"}
+,{"stream_name":"stdout","time":32079.76380197,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 6032, \"skipped\": 0, \"loss\": 0.6972962021827698, \"spectra_per_second\": 1869.9}\n"}
+,{"stream_name":"stdout","time":32379.742957127,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 6579, \"skipped\": 0, \"loss\": 0.745986819267273, \"spectra_per_second\": 1869.6}\n"}
+,{"stream_name":"stdout","time":32379.956396687,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 6579, \"skipped\": 0, \"loss\": 0.745986819267273, \"spectra_per_second\": 1869.6}\n"}
+,{"stream_name":"stdout","time":32679.813164891,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 7126, \"skipped\": 0, \"loss\": 0.7046147584915161, \"spectra_per_second\": 1869.4}\n"}
+,{"stream_name":"stdout","time":32680.026625689,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 7126, \"skipped\": 0, \"loss\": 0.7046147584915161, \"spectra_per_second\": 1869.4}\n"}
+,{"stream_name":"stdout","time":32980.296663433,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 7674, \"skipped\": 0, \"loss\": 0.7022861242294312, \"spectra_per_second\": 1869.2}\n"}
+,{"stream_name":"stdout","time":32980.510343947,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 7674, \"skipped\": 0, \"loss\": 0.7022861242294312, \"spectra_per_second\": 1869.2}\n"}
+,{"stream_name":"stdout","time":33280.623916125,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 8222, \"skipped\": 0, \"loss\": 0.6944047808647156, \"spectra_per_second\": 1869.2}\n"}
+,{"stream_name":"stdout","time":33280.837526397,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 8222, \"skipped\": 0, \"loss\": 0.6944047808647156, \"spectra_per_second\": 1869.2}\n"}
+,{"stream_name":"stdout","time":33580.944725404,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 8770, \"skipped\": 0, \"loss\": 0.7184122800827026, \"spectra_per_second\": 1869.1}\n"}
+,{"stream_name":"stdout","time":33581.163394569,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 8770, \"skipped\": 0, \"loss\": 0.7184122800827026, \"spectra_per_second\": 1869.1}\n"}
+,{"stream_name":"stdout","time":33881.290375996,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 9318, \"skipped\": 0, \"loss\": 0.6767409443855286, \"spectra_per_second\": 1869.1}\n"}
+,{"stream_name":"stdout","time":33881.503116211,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 9318, \"skipped\": 0, \"loss\": 0.6767409443855286, \"spectra_per_second\": 1869.1}\n"}
+,{"stream_name":"stdout","time":34181.686725902,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 9866, \"skipped\": 0, \"loss\": 0.7392683625221252, \"spectra_per_second\": 1869.0}\n"}
+,{"stream_name":"stdout","time":34181.90026074,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 9866, \"skipped\": 0, \"loss\": 0.7392683625221252, \"spectra_per_second\": 1869.0}\n"}
+,{"stream_name":"stdout","time":34481.760624106,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 10413, \"skipped\": 0, \"loss\": 0.7160529494285583, \"spectra_per_second\": 1868.9}\n"}
+,{"stream_name":"stdout","time":34481.975987847,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 10413, \"skipped\": 0, \"loss\": 0.7160529494285583, \"spectra_per_second\": 1868.9}\n"}
+,{"stream_name":"stdout","time":34782.090338685,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 10961, \"skipped\": 0, \"loss\": 0.7139279842376709, \"spectra_per_second\": 1868.9}\n"}
+,{"stream_name":"stdout","time":34782.305136789,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 10961, \"skipped\": 0, \"loss\": 0.7139279842376709, \"spectra_per_second\": 1868.9}\n"}
+,{"stream_name":"stdout","time":35082.462234994,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 11509, \"skipped\": 0, \"loss\": 0.6862125992774963, \"spectra_per_second\": 1868.8}\n"}
+,{"stream_name":"stdout","time":35082.675735596,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 11509, \"skipped\": 0, \"loss\": 0.6862125992774963, \"spectra_per_second\": 1868.8}\n"}
+,{"stream_name":"stdout","time":35382.790200976,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 12057, \"skipped\": 0, \"loss\": 0.6740522980690002, \"spectra_per_second\": 1868.8}\n"}
+,{"stream_name":"stdout","time":35383.007736719,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 12057, \"skipped\": 0, \"loss\": 0.6740522980690002, \"spectra_per_second\": 1868.8}\n"}
+,{"stream_name":"stdout","time":35682.879089107,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 12604, \"skipped\": 0, \"loss\": 0.7061739563941956, \"spectra_per_second\": 1868.7}\n"}
+,{"stream_name":"stdout","time":35683.093033565,"data":"MIST_PHASE_PROGRESS {\"phase\": \"expanded\", \"updates\": 12604, \"skipped\": 0, \"loss\": 0.7061739563941956, \"spectra_per_second\": 1868.7}\n"}
+,{"stream_name":"stdout","time":35891.359145397,"data":"MIST_PHASE_END {\"phase\": \"expanded\", \"updates\": 12984, \"skipped\": 0, \"spectra\": 13295616, \"elapsed\": 7115.0, \"minimum_student_spectra\": 98304}\n"}
+,{"stream_name":"stdout","time":35891.57448025,"data":"MIST_PHASE_END {\"phase\": \"expanded\", \"updates\": 12984, \"skipped\": 0, \"spectra\": 13295616, \"elapsed\": 7115.0, \"minimum_student_spectra\": 98304}\n"}
+,{"stream_name":"stdout","time":35900.450063067,"data":"MIST_CYCLE_DECISION {\"cycle\": 4, \"advanced\": false, \"student_accepted\": true, \"next_denominator\": 3, \"tanimoto\": 0.3719806022930605, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":35900.655490051,"data":"MIST_CYCLE_DECISION {\"cycle\": 4, \"advanced\": false, \"student_accepted\": true, \"next_denominator\": 3, \"tanimoto\": 0.3719806022930605, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":35910.261755349,"data":"MIST_CHECKPOINT_RELOAD {\"cycle\": 4, \"tanimoto\": 0.3732252647391655, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":35910.464856981,"data":"MIST_CHECKPOINT_RELOAD {\"cycle\": 4, \"tanimoto\": 0.3732252647391655, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":35910.497016432,"data":"MIST_RUN_COMPLETE {\"rehearsal\": false, \"elapsed_seconds\": 35873.0, \"tanimoto\": 0.3732252647391655, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stdout","time":35910.699473865,"data":"MIST_RUN_COMPLETE {\"rehearsal\": false, \"elapsed_seconds\": 35873.0, \"tanimoto\": 0.3732252647391655, \"threshold\": 0.4, \"spectra\": 8192}\n"}
+,{"stream_name":"stderr","time":35917.354583683,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":35917.354613992,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":35917.496387884,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":35917.496415659,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":35918.326548693,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":35918.418663153,"data":"[NbConvertApp] Writing 285659 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":35921.068182018,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":35921.649027698,"data":"[NbConvertApp] Writing 604287 bytes to __results__.html\n"}
+]

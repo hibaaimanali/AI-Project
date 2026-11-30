@@ -1,0 +1,46 @@
+{
+  "source": {
+    "path": "enveda-CASMI26-molecule-id-mass-spectra\\train.parquet",
+    "bytes": 3033286496,
+    "modified_ns": 1794506778465278800
+  },
+  "indices": {
+    "path": "spectrum_encoder_module\\artifacts\\mist_distill_expand\\splits\\validation_rows.npy",
+    "bytes": 65664,
+    "modified_ns": 1795412763779945600
+  },
+  "vocabulary": {
+    "path": "spectrum_encoder_module\\artifacts\\mist_distill_expand\\raw_vocabulary.json",
+    "bytes": 4929,
+    "modified_ns": 1795412781752965900
+  },
+  "record_size": 1127,
+  "selected_spectra": 8192,
+  "usable_spectra": 8192,
+  "usable_by_adduct": {
+    "[M+H]+": 3985,
+    "[M+Na]+": 1112,
+    "[M+NH4]+": 231,
+    "[2M+Na]+": 96,
+    "[M-H]-": 2132,
+    "[2M+H]+": 56,
+    "[2M-H]-": 71,
+    "[M+Cl]-": 69,
+    "[M+CH2O2-H]-": 131,
+    "[M-H2O+H]+": 71,
+    "[M+K]+": 147,
+    "[M+C2H4O2-H]-": 10,
+    "[M]+": 48,
+    "[2M+Na-2H]-": 5,
+    "[M-2H2O+H]+": 7,
+    "[M+2H]2+": 1,
+    "[2M+NH4]+": 3,
+    "[M-2H]-": 9,
+    "[M-CH3]-": 2,
+    "[M-H2O-H]-": 5,
+    "[2M+Ca]2+": 1
+  },
+  "usable_without_formula": 117,
+  "skip_counts": {},
+  "seconds": 35.10733490000712
+}

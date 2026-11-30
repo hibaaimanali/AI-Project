@@ -1,0 +1,223 @@
+{
+  "summary": {
+    "evaluated_molecules": 4,
+    "test_molecules": 77,
+    "unsupported_or_missing_formulas": 0,
+    "samples_per_molecule_per_arm": 4,
+    "threshold": 0.2,
+    "fingerprint": {
+      "tanimoto": 0.1474624255180387,
+      "precision": 0.385,
+      "recall": 0.19507575757575757,
+      "predicted_bits": 25.25,
+      "true_bits": 49.5
+    },
+    "predicted": {
+      "top1": 0,
+      "recovered": 0,
+      "has_formula_match": 0,
+      "valid_samples": 4
+    },
+    "oracle": {
+      "top1": 3,
+      "recovered": 3,
+      "has_formula_match": 3,
+      "valid_samples": 16
+    }
+  },
+  "molecules": [
+    {
+      "inchikey14": "OGHNVEJMJSYVRP",
+      "parquet_position": [
+        0,
+        1385
+      ],
+      "provided_formula": "C24H26N2O4",
+      "seed": 42,
+      "fingerprint": {
+        "tanimoto": 0.19672131147540983,
+        "precision": 0.48,
+        "recall": 0.25,
+        "predicted_bits": 25.0,
+        "true_bits": 48.0
+      },
+      "predicted": {
+        "top1": false,
+        "recovered": false,
+        "has_formula_match": false,
+        "valid_samples": 2,
+        "candidates": [
+          {
+            "key": "CPHYNKZTZBSYJG",
+            "formula": "C24H25NO6",
+            "smiles": "CC1=CC(C)=C(C(=O)C(=O)C(=O)C(=O)C2=C(C)C=C2)CCN1C(=O)C(=O)C(C)=C(C)C",
+            "count": 1
+          },
+          {
+            "key": "QHIRLVBBACAWIX",
+            "formula": "C26H28N2O4",
+            "smiles": "O=C(NOc1ccccc1)C1CC1.O=C(NOc1ccccc1)C1CC1.c1ccccc1",
+            "count": 1
+          }
+        ]
+      },
+      "oracle": {
+        "top1": true,
+        "recovered": true,
+        "has_formula_match": true,
+        "valid_samples": 4,
+        "candidates": [
+          {
+            "key": "OGHNVEJMJSYVRP",
+            "formula": "C24H26N2O4",
+            "smiles": "COc1ccccc1OCCNCC(O)COc1cccc2[nH]c3ccccc3c12",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "inchikey14": "TYFTWYMXUWCOOB",
+      "parquet_position": [
+        0,
+        1914
+      ],
+      "provided_formula": "C32H50N4O8",
+      "seed": 43,
+      "fingerprint": {
+        "tanimoto": 0.16455696202531644,
+        "precision": 0.5,
+        "recall": 0.19696969696969696,
+        "predicted_bits": 26.0,
+        "true_bits": 66.0
+      },
+      "predicted": {
+        "top1": false,
+        "recovered": false,
+        "has_formula_match": false,
+        "valid_samples": 0,
+        "candidates": []
+      },
+      "oracle": {
+        "top1": false,
+        "recovered": false,
+        "has_formula_match": false,
+        "valid_samples": 4,
+        "candidates": [
+          {
+            "key": "GUASIQCRDCBIJT",
+            "formula": "C33H52N4O9",
+            "smiles": "CC(C=O)NC(N)=O.CCC(C)C(NC(=O)OC(C)(C)C)C(=O)NC(C)C(=O)C(C)(C)C(C=O)CCC(=O)OCc1ccccc1",
+            "count": 1
+          },
+          {
+            "key": "KBSOATQWKCCXJF",
+            "formula": "C32H50N4O9",
+            "smiles": "CCC(C)C(OC(=O)C(CCC(=O)OC(C)(C)C)NC(=O)OCc1ccccc1)C(=O)NC(C)C(=O)NNC(C=O)CC(C)C",
+            "count": 1
+          },
+          {
+            "key": "QHZAKHFXNSEVMR",
+            "formula": "C33H55N5O7",
+            "smiles": "CC(C)(C)NC(N)=O.CCC(C)C(C=O)NC1CCC(=O)OC(CC(C)C)C(=O)NC(C)(C)C1=O.O=CNCc1ccccc1",
+            "count": 1
+          },
+          {
+            "key": "ZQSMNUUIHAFDHH",
+            "formula": "C31H46N4O8",
+            "smiles": "CCC(C)C(C=O)N=C(NC(C=O)C=O)C(C(CC(C)C)NC(=O)OC(C)(C)C)C(C=O)OC(=O)NCc1ccccc1",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "inchikey14": "DTOUUUZOYKYHEP",
+      "parquet_position": [
+        0,
+        403
+      ],
+      "provided_formula": "C21H45N3",
+      "seed": 44,
+      "fingerprint": {
+        "tanimoto": 0.1,
+        "precision": 0.2,
+        "recall": 0.16666666666666666,
+        "predicted_bits": 25.0,
+        "true_bits": 30.0
+      },
+      "predicted": {
+        "top1": false,
+        "recovered": false,
+        "has_formula_match": false,
+        "valid_samples": 1,
+        "candidates": [
+          {
+            "key": "LRYJEEJIEHANQP",
+            "formula": "C22H44N3Si",
+            "smiles": "CC1CCN1NC1CC1.CC[N]CC.C[Si](C)(C)C.Cc1ccccc1",
+            "count": 1
+          }
+        ]
+      },
+      "oracle": {
+        "top1": true,
+        "recovered": true,
+        "has_formula_match": true,
+        "valid_samples": 4,
+        "candidates": [
+          {
+            "key": "DTOUUUZOYKYHEP",
+            "formula": "C21H45N3",
+            "smiles": "CCCCC(CC)CN1CN(CC(CC)CCCC)CC(C)(N)C1",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "inchikey14": "NRSGWEVTVGZDFC",
+      "parquet_position": [
+        0,
+        1331
+      ],
+      "provided_formula": "C18H13ClF2N6O",
+      "seed": 45,
+      "fingerprint": {
+        "tanimoto": 0.12857142857142856,
+        "precision": 0.36,
+        "recall": 0.16666666666666666,
+        "predicted_bits": 25.0,
+        "true_bits": 54.0
+      },
+      "predicted": {
+        "top1": false,
+        "recovered": false,
+        "has_formula_match": false,
+        "valid_samples": 1,
+        "candidates": [
+          {
+            "key": "TXABWLGXCBLELC",
+            "formula": "C19H16N6OSi",
+            "smiles": "C[Si](c1ccccc1)(c1ccccc1)n1c2nccn2c(=O)c2ncnn21",
+            "count": 1
+          }
+        ]
+      },
+      "oracle": {
+        "top1": true,
+        "recovered": true,
+        "has_formula_match": true,
+        "valid_samples": 4,
+        "candidates": [
+          {
+            "key": "NRSGWEVTVGZDFC",
+            "formula": "C18H13ClF2N6O",
+            "smiles": "Cc1c[nH]c2nccc(Oc3c(F)cc(Nc4cc(Cl)nc(N)n4)cc3F)c12",
+            "count": 4
+          }
+        ]
+      }
+    }
+  ]
+}

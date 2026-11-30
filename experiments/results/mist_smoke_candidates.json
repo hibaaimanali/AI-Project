@@ -1,0 +1,374 @@
+{
+  "summary": {
+    "encoder": "MIST",
+    "checkpoint": "mist_msg_noaug.ckpt",
+    "parameters": 72296996,
+    "seed": 42,
+    "max_rows": 8192,
+    "max_molecules": 512,
+    "validation_molecules": 77,
+    "validation_encoded": 70,
+    "validation_skips": {
+      "no_assigned_fragments": 1,
+      "unsupported_adduct": 6
+    },
+    "validation_threshold_sweep": [
+      {
+        "threshold": 0.005,
+        "tanimoto": 0.04014315215477807,
+        "precision": 0.04085791925465839,
+        "recall": 0.7245656744533622,
+        "predicted_bits": 736.0,
+        "true_bits": 42.3
+      },
+      {
+        "threshold": 0.01,
+        "tanimoto": 0.051892376713062634,
+        "precision": 0.05353620738236122,
+        "recall": 0.6551161729726319,
+        "predicted_bits": 507.0,
+        "true_bits": 42.3
+      },
+      {
+        "threshold": 0.015,
+        "tanimoto": 0.06270391985164198,
+        "precision": 0.06569178852643419,
+        "recall": 0.6044549160264023,
+        "predicted_bits": 381.0,
+        "true_bits": 42.3
+      },
+      {
+        "threshold": 0.02,
+        "tanimoto": 0.07025393188214105,
+        "precision": 0.07444543034605147,
+        "recall": 0.5803809871613901,
+        "predicted_bits": 322.0,
+        "true_bits": 42.3
+      },
+      {
+        "threshold": 0.03,
+        "tanimoto": 0.08272150648824651,
+        "precision": 0.08959999999999997,
+        "recall": 0.5430220847628728,
+        "predicted_bits": 250.0,
+        "true_bits": 42.3
+      },
+      {
+        "threshold": 0.04,
+        "tanimoto": 0.09882962933997083,
+        "precision": 0.11019345238095239,
+        "recall": 0.5129621006602839,
+        "predicted_bits": 192.0,
+        "true_bits": 42.3
+      },
+      {
+        "threshold": 0.05,
+        "tanimoto": 0.11121316193822452,
+        "precision": 0.12829131652661063,
+        "recall": 0.477320810630163,
+        "predicted_bits": 153.0,
+        "true_bits": 42.3
+      },
+      {
+        "threshold": 0.075,
+        "tanimoto": 0.13036016189276176,
+        "precision": 0.15997425997425993,
+        "recall": 0.43349098826622934,
+        "predicted_bits": 111.0,
+        "true_bits": 42.3
+      },
+      {
+        "threshold": 0.1,
+        "tanimoto": 0.15441700129897853,
+        "precision": 0.20952380952380956,
+        "recall": 0.38585435530113854,
+        "predicted_bits": 75.0,
+        "true_bits": 42.3
+      },
+      {
+        "threshold": 0.15,
+        "tanimoto": 0.18010265165013398,
+        "precision": 0.29492063492063486,
+        "recall": 0.3271910948223199,
+        "predicted_bits": 45.0,
+        "true_bits": 42.3
+      },
+      {
+        "threshold": 0.2,
+        "tanimoto": 0.1930630351192804,
+        "precision": 0.3723214285714286,
+        "recall": 0.29360601102858364,
+        "predicted_bits": 32.0,
+        "true_bits": 42.3
+      },
+      {
+        "threshold": 0.3,
+        "tanimoto": 0.18945213354777035,
+        "precision": 0.4878571428571427,
+        "recall": 0.23987775033353992,
+        "predicted_bits": 20.0,
+        "true_bits": 42.3
+      },
+      {
+        "threshold": 0.5,
+        "tanimoto": 0.1583258094030063,
+        "precision": 0.6298701298701297,
+        "recall": 0.17477158758690423,
+        "predicted_bits": 11.0,
+        "true_bits": 42.3
+      },
+      {
+        "threshold": 0.7,
+        "tanimoto": 0.1376695323526138,
+        "precision": 0.7196428571428571,
+        "recall": 0.14567462300437825,
+        "predicted_bits": 8.0,
+        "true_bits": 42.3
+      }
+    ],
+    "test_molecules": 77,
+    "test_encoded": 69,
+    "test_skips": {
+      "unsupported_adduct": 6,
+      "unsupported_formula": 2
+    },
+    "test_fingerprint": {
+      "tanimoto": 0.19553371269206873,
+      "precision": 0.3894927536231884,
+      "recall": 0.300101101736867,
+      "predicted_bits": 32.0,
+      "true_bits": 44.85507246376812
+    },
+    "evaluated_molecules": 4,
+    "decoder_unsupported_formulas": 0,
+    "samples_per_molecule_per_arm": 4,
+    "threshold": 0.2,
+    "fingerprint": {
+      "tanimoto": 0.24452963631134467,
+      "precision": 0.453125,
+      "recall": 0.3465317791018362,
+      "predicted_bits": 32.0,
+      "true_bits": 42.25
+    },
+    "predicted": {
+      "top1": 0,
+      "recovered": 0,
+      "has_formula_match": 0,
+      "valid_samples": 9
+    },
+    "oracle": {
+      "top1": 4,
+      "recovered": 4,
+      "has_formula_match": 4,
+      "valid_samples": 16
+    }
+  },
+  "molecules": [
+    {
+      "inchikey14": "ACSNGTAEMJIRLG",
+      "parquet_position": [
+        0,
+        7554
+      ],
+      "provided_formula": "C21H26N2O3",
+      "seed": 42,
+      "fingerprint": {
+        "tanimoto": 0.2459016393442623,
+        "precision": 0.46875,
+        "recall": 0.3409090909090909,
+        "predicted_bits": 32.0,
+        "true_bits": 44.0
+      },
+      "predicted": {
+        "top1": false,
+        "recovered": false,
+        "has_formula_match": false,
+        "valid_samples": 1,
+        "candidates": [
+          {
+            "key": "NNMXSBIENGCXPW",
+            "formula": "C22H25NO3Si",
+            "smiles": "COC1=C(C(N[Si](C)(C)C)C(=O)O)C2c3ccccc3C1c1ccccc12",
+            "count": 1
+          }
+        ]
+      },
+      "oracle": {
+        "top1": true,
+        "recovered": true,
+        "has_formula_match": true,
+        "valid_samples": 4,
+        "candidates": [
+          {
+            "key": "ACSNGTAEMJIRLG",
+            "formula": "C21H26N2O3",
+            "smiles": "COc1ccccc1CCC(=O)NC(CC(=O)N(C)C)c1ccccc1",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "inchikey14": "MYSWGUAQZAJSOK",
+      "parquet_position": [
+        0,
+        1250
+      ],
+      "provided_formula": "C17H18FN3O3",
+      "seed": 43,
+      "fingerprint": {
+        "tanimoto": 0.19696969696969696,
+        "precision": 0.40625,
+        "recall": 0.2765957446808511,
+        "predicted_bits": 32.0,
+        "true_bits": 47.0
+      },
+      "predicted": {
+        "top1": false,
+        "recovered": false,
+        "has_formula_match": false,
+        "valid_samples": 1,
+        "candidates": [
+          {
+            "key": "QKLVQUOTARWQCE",
+            "formula": "C17H19N3O3",
+            "smiles": "COC1=C(OC)N2C3CCC4C(=O)N(NC1c1ccccc14)C32",
+            "count": 1
+          }
+        ]
+      },
+      "oracle": {
+        "top1": true,
+        "recovered": true,
+        "has_formula_match": true,
+        "valid_samples": 4,
+        "candidates": [
+          {
+            "key": "MYSWGUAQZAJSOK",
+            "formula": "C17H18FN3O3",
+            "smiles": "O=C(O)c1cn(C2CC2)c2cc(N3CCNCC3)c(F)cc2c1=O",
+            "count": 4
+          }
+        ]
+      }
+    },
+    {
+      "inchikey14": "NENPYTRHICXVCS",
+      "parquet_position": [
+        0,
+        1276
+      ],
+      "provided_formula": "C14H24N2O4",
+      "seed": 44,
+      "fingerprint": {
+        "tanimoto": 0.2807017543859649,
+        "precision": 0.5,
+        "recall": 0.3902439024390244,
+        "predicted_bits": 32.0,
+        "true_bits": 41.0
+      },
+      "predicted": {
+        "top1": false,
+        "recovered": false,
+        "has_formula_match": false,
+        "valid_samples": 3,
+        "candidates": [
+          {
+            "key": "PUDRZDGRRSDMAF",
+            "formula": "C14H24N2O5",
+            "smiles": "COC1=C(OC)C(OC)(C(NN2CC2)C(=O)O)C1C(C)C",
+            "count": 1
+          },
+          {
+            "key": "QNGSHHKASAJUEI",
+            "formula": "C15H28N2O4Si",
+            "smiles": "COC1=C(OC)N(NC(C(=O)O)C2CC2)C1C(C)[Si](C)(C)C",
+            "count": 1
+          },
+          {
+            "key": "WIOWWBQQOLLBEP",
+            "formula": "C15H26N2O4",
+            "smiles": "CCC1NC(OC)=C(OC)C(C2CC2)(C(CC)C(=O)O)N1",
+            "count": 1
+          }
+        ]
+      },
+      "oracle": {
+        "top1": true,
+        "recovered": true,
+        "has_formula_match": true,
+        "valid_samples": 4,
+        "candidates": [
+          {
+            "key": "NENPYTRHICXVCS",
+            "formula": "C14H24N2O4",
+            "smiles": "CCC(CC)OC1C=C(C(=O)O)CC(N)C1NC(C)=O",
+            "count": 2
+          },
+          {
+            "key": "PXIJLPIAMWJOST",
+            "formula": "C14H25N2O4",
+            "smiles": "CCC(CC)OC1C=C(C(=O)O)CC(N)C1N[C](C)O",
+            "count": 1
+          },
+          {
+            "key": "UBAJLPWUTDARRC",
+            "formula": "C14H23NO4",
+            "smiles": "CCC(CC)OC1C=C(C(=O)O)CC(N)C1C(C)=O",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "inchikey14": "UHDGCWIWMRVCDJ",
+      "parquet_position": [
+        0,
+        1944
+      ],
+      "provided_formula": "C9H13N3O5",
+      "seed": 45,
+      "fingerprint": {
+        "tanimoto": 0.2545454545454545,
+        "precision": 0.4375,
+        "recall": 0.3783783783783784,
+        "predicted_bits": 32.0,
+        "true_bits": 37.0
+      },
+      "predicted": {
+        "top1": false,
+        "recovered": false,
+        "has_formula_match": false,
+        "valid_samples": 4,
+        "candidates": [
+          {
+            "key": "ZKPPHZLKWLJPLI",
+            "formula": "C9H13N3O6",
+            "smiles": "CONC1(C2CC2)C(=O)N1NC(C(=O)O)C(=O)O",
+            "count": 3
+          },
+          {
+            "key": "ISBPUMJSNUCEGS",
+            "formula": "C9H15N3O5",
+            "smiles": "CONC(C(=O)O)C1(C2CC2)NC(=O)N1OC",
+            "count": 1
+          }
+        ]
+      },
+      "oracle": {
+        "top1": true,
+        "recovered": true,
+        "has_formula_match": true,
+        "valid_samples": 4,
+        "candidates": [
+          {
+            "key": "UHDGCWIWMRVCDJ",
+            "formula": "C9H13N3O5",
+            "smiles": "Nc1ccn(C2OC(CO)C(O)C2O)c(=O)n1",
+            "count": 4
+          }
+        ]
+      }
+    }
+  ]
+}

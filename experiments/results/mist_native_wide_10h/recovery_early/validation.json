@@ -1,0 +1,635 @@
+{
+  "step": 56948,
+  "active_seconds": 10687.953019999957,
+  "primary_exposures": 6378176,
+  "completed_primary_epochs": 2,
+  "validation": {
+    "threshold": 0.4,
+    "spectra": 8192,
+    "tanimoto": 0.36911004140830805,
+    "precision": 0.5912012162934726,
+    "recall": 0.4584203107447267,
+    "predicted_bits": 33.7940673828125,
+    "true_bits": 43.9683837890625,
+    "per_adduct": {
+      "[2M+Ca]2+": {
+        "spectra": 1,
+        "tanimoto": 0.34375,
+        "precision": 0.55,
+        "recall": 0.4782608695652174,
+        "predicted_bits": 40.0,
+        "true_bits": 46.0
+      },
+      "[2M+H]+": {
+        "spectra": 56,
+        "tanimoto": 0.33264766350666636,
+        "precision": 0.6235947831700239,
+        "recall": 0.4067043729527305,
+        "predicted_bits": 29.303571428571427,
+        "true_bits": 45.464285714285715
+      },
+      "[2M+NH4]+": {
+        "spectra": 3,
+        "tanimoto": 0.42184426703690847,
+        "precision": 0.7116402116402116,
+        "recall": 0.46802721088435373,
+        "predicted_bits": 27.333333333333332,
+        "true_bits": 43.0
+      },
+      "[2M+Na-2H]-": {
+        "spectra": 5,
+        "tanimoto": 0.27737095737845363,
+        "precision": 0.5417131062951496,
+        "recall": 0.37764957264957266,
+        "predicted_bits": 17.8,
+        "true_bits": 25.8
+      },
+      "[2M+Na]+": {
+        "spectra": 96,
+        "tanimoto": 0.2500742253923007,
+        "precision": 0.5875053266298287,
+        "recall": 0.3049950197690731,
+        "predicted_bits": 24.197916666666668,
+        "true_bits": 46.34375
+      },
+      "[2M-H]-": {
+        "spectra": 71,
+        "tanimoto": 0.376239029778834,
+        "precision": 0.6336581617530106,
+        "recall": 0.46643041957828135,
+        "predicted_bits": 29.183098591549296,
+        "true_bits": 40.732394366197184
+      },
+      "[M+2H]2+": {
+        "spectra": 1,
+        "tanimoto": 0.42718446601941745,
+        "precision": 0.6111111111111112,
+        "recall": 0.5866666666666667,
+        "predicted_bits": 72.0,
+        "true_bits": 75.0
+      },
+      "[M+C2H4O2-H]-": {
+        "spectra": 10,
+        "tanimoto": 0.8141782355575458,
+        "precision": 0.8697322098851051,
+        "recall": 0.8540422077922077,
+        "predicted_bits": 47.8,
+        "true_bits": 48.9
+      },
+      "[M+CH2O2-H]-": {
+        "spectra": 131,
+        "tanimoto": 0.3814424404825756,
+        "precision": 0.6475170580461533,
+        "recall": 0.4588008319164064,
+        "predicted_bits": 39.80152671755725,
+        "true_bits": 56.51908396946565
+      },
+      "[M+Cl]-": {
+        "spectra": 69,
+        "tanimoto": 0.31462126240792143,
+        "precision": 0.5883387857504949,
+        "recall": 0.38020010532673576,
+        "predicted_bits": 31.768115942028984,
+        "true_bits": 50.594202898550726
+      },
+      "[M+H]+": {
+        "spectra": 3985,
+        "tanimoto": 0.3905806892766368,
+        "precision": 0.6115125676808285,
+        "recall": 0.48125755209193116,
+        "predicted_bits": 33.31493099121706,
+        "true_bits": 42.91367628607277
+      },
+      "[M+K]+": {
+        "spectra": 147,
+        "tanimoto": 0.292377680979011,
+        "precision": 0.5122214941187361,
+        "recall": 0.38392047162408754,
+        "predicted_bits": 37.224489795918366,
+        "true_bits": 48.802721088435376
+      },
+      "[M+NH4]+": {
+        "spectra": 231,
+        "tanimoto": 0.4393392014423462,
+        "precision": 0.6192310953176183,
+        "recall": 0.5403207352681453,
+        "predicted_bits": 43.54112554112554,
+        "true_bits": 51.60606060606061
+      },
+      "[M+Na]+": {
+        "spectra": 1112,
+        "tanimoto": 0.23652463962690487,
+        "precision": 0.4264314386887311,
+        "recall": 0.32810651464088836,
+        "predicted_bits": 37.23201438848921,
+        "true_bits": 47.13309352517986
+      },
+      "[M-2H2O+H]+": {
+        "spectra": 7,
+        "tanimoto": 0.37807242433101695,
+        "precision": 0.5379478193202966,
+        "recall": 0.4819445482710788,
+        "predicted_bits": 37.714285714285715,
+        "true_bits": 43.285714285714285
+      },
+      "[M-2H]-": {
+        "spectra": 9,
+        "tanimoto": 0.39522719105154347,
+        "precision": 0.5734220330463765,
+        "recall": 0.5636363636363636,
+        "predicted_bits": 54.333333333333336,
+        "true_bits": 55.0
+      },
+      "[M-CH3]-": {
+        "spectra": 2,
+        "tanimoto": 0.3413793103448276,
+        "precision": 0.44666666666666666,
+        "recall": 0.5555555555555556,
+        "predicted_bits": 21.5,
+        "true_bits": 18.0
+      },
+      "[M-H2O+H]+": {
+        "spectra": 71,
+        "tanimoto": 0.39554567535727825,
+        "precision": 0.6280703791013239,
+        "recall": 0.48486307568685083,
+        "predicted_bits": 36.80281690140845,
+        "true_bits": 46.32394366197183
+      },
+      "[M-H2O-H]-": {
+        "spectra": 5,
+        "tanimoto": 0.24041547296018173,
+        "precision": 0.3483264320220842,
+        "recall": 0.6460317460317461,
+        "predicted_bits": 39.6,
+        "true_bits": 22.8
+      },
+      "[M-H]-": {
+        "spectra": 2132,
+        "tanimoto": 0.40112229060344773,
+        "precision": 0.6354071098825266,
+        "recall": 0.4874040980216064,
+        "predicted_bits": 31.76735459662289,
+        "true_bits": 42.06285178236398
+      },
+      "[M]+": {
+        "spectra": 48,
+        "tanimoto": 0.33014556724510535,
+        "precision": 0.5507530538510776,
+        "recall": 0.4312218924685096,
+        "predicted_bits": 33.5625,
+        "true_bits": 43.875
+      }
+    },
+    "threshold_sweep": [
+      {
+        "threshold": 0.005,
+        "tanimoto": 0.17391912809068844,
+        "precision": 0.18669211090677396,
+        "recall": 0.7670990039326919,
+        "predicted_bits": 455.73291015625,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.01,
+        "tanimoto": 0.20565648515081913,
+        "precision": 0.22465169827580495,
+        "recall": 0.7239074759387217,
+        "predicted_bits": 293.772216796875,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.015,
+        "tanimoto": 0.2264173886864008,
+        "precision": 0.2505436117586456,
+        "recall": 0.6970373524386966,
+        "predicted_bits": 224.7960205078125,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.02,
+        "tanimoto": 0.2417952582836636,
+        "precision": 0.27052867306202755,
+        "recall": 0.6777783712501786,
+        "predicted_bits": 185.8409423828125,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.025,
+        "tanimoto": 0.25429366155871186,
+        "precision": 0.28731856171948167,
+        "recall": 0.6624042440847365,
+        "predicted_bits": 160.3438720703125,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.03,
+        "tanimoto": 0.2646562495155619,
+        "precision": 0.30171472471607275,
+        "recall": 0.649633821650162,
+        "predicted_bits": 142.2840576171875,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.035,
+        "tanimoto": 0.27354105906413917,
+        "precision": 0.31449755383354316,
+        "recall": 0.6383589475228411,
+        "predicted_bits": 128.54443359375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.04,
+        "tanimoto": 0.2810508565807648,
+        "precision": 0.3256085083828094,
+        "recall": 0.6292015293524598,
+        "predicted_bits": 118.2520751953125,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.05,
+        "tanimoto": 0.2938712466943928,
+        "precision": 0.3454269449333576,
+        "recall": 0.6133101031526943,
+        "predicted_bits": 102.7252197265625,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.06,
+        "tanimoto": 0.30419469076977945,
+        "precision": 0.36246209512749245,
+        "recall": 0.600067935861189,
+        "predicted_bits": 91.74560546875,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.075,
+        "tanimoto": 0.3164678903689185,
+        "precision": 0.3844550929184962,
+        "recall": 0.5838133939027121,
+        "predicted_bits": 80.2032470703125,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.09,
+        "tanimoto": 0.32604704912714305,
+        "precision": 0.40329487683176557,
+        "recall": 0.5702300276143957,
+        "predicted_bits": 72.0413818359375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.1,
+        "tanimoto": 0.3313224916690666,
+        "precision": 0.4143370499373233,
+        "recall": 0.562825670079643,
+        "predicted_bits": 67.919677734375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.125,
+        "tanimoto": 0.3420047149292347,
+        "precision": 0.4395319563074416,
+        "recall": 0.5463301454602194,
+        "predicted_bits": 59.897216796875,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.15,
+        "tanimoto": 0.3499299587345649,
+        "precision": 0.4613426944114615,
+        "recall": 0.5329890202788132,
+        "predicted_bits": 54.2291259765625,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.175,
+        "tanimoto": 0.3555302537582207,
+        "precision": 0.48014405054331877,
+        "recall": 0.521187109303406,
+        "predicted_bits": 49.995361328125,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.2,
+        "tanimoto": 0.3597833421214701,
+        "precision": 0.4965467850276971,
+        "recall": 0.5117281588733475,
+        "predicted_bits": 46.82421875,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.25,
+        "tanimoto": 0.36540640383357825,
+        "precision": 0.525761873292595,
+        "recall": 0.4950546172540559,
+        "predicted_bits": 41.9862060546875,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.3,
+        "tanimoto": 0.36801005545869797,
+        "precision": 0.550149106840071,
+        "recall": 0.48115733366629526,
+        "predicted_bits": 38.5458984375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.35,
+        "tanimoto": 0.36890381511519205,
+        "precision": 0.57181275147196,
+        "recall": 0.46874827695965704,
+        "predicted_bits": 35.872802734375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.4,
+        "tanimoto": 0.36911004140830805,
+        "precision": 0.5912012162934726,
+        "recall": 0.4584203107447267,
+        "predicted_bits": 33.7940673828125,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.5,
+        "tanimoto": 0.3667198768382047,
+        "precision": 0.6253223699426078,
+        "recall": 0.4392660159866085,
+        "predicted_bits": 30.4517822265625,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.6,
+        "tanimoto": 0.3619015322780146,
+        "precision": 0.6563634398619863,
+        "recall": 0.4210985513846148,
+        "predicted_bits": 27.75439453125,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.7,
+        "tanimoto": 0.35397276147331763,
+        "precision": 0.6864352684851438,
+        "recall": 0.4020353379355873,
+        "predicted_bits": 25.327880859375,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.8,
+        "tanimoto": 0.3426105925721448,
+        "precision": 0.7184406711881879,
+        "recall": 0.38022530679543276,
+        "predicted_bits": 22.9080810546875,
+        "true_bits": 43.9683837890625
+      },
+      {
+        "threshold": 0.9,
+        "tanimoto": 0.32078330097399743,
+        "precision": 0.7620877960961674,
+        "recall": 0.3465025708427659,
+        "predicted_bits": 19.6790771484375,
+        "true_bits": 43.9683837890625
+      }
+    ],
+    "mist_rejected": {
+      "threshold": 0.4,
+      "spectra": 1160,
+      "tanimoto": 0.27560646613649314,
+      "precision": 0.4995124352362615,
+      "recall": 0.35995731133118986,
+      "predicted_bits": 32.227586206896554,
+      "true_bits": 43.67672413793103,
+      "per_adduct": {
+        "[2M+Ca]2+": {
+          "spectra": 1,
+          "tanimoto": 0.34375,
+          "precision": 0.55,
+          "recall": 0.4782608695652174,
+          "predicted_bits": 40.0,
+          "true_bits": 46.0
+        },
+        "[2M+H]+": {
+          "spectra": 56,
+          "tanimoto": 0.33264766350666636,
+          "precision": 0.6235947831700239,
+          "recall": 0.4067043729527305,
+          "predicted_bits": 29.303571428571427,
+          "true_bits": 45.464285714285715
+        },
+        "[2M+NH4]+": {
+          "spectra": 3,
+          "tanimoto": 0.42184426703690847,
+          "precision": 0.7116402116402116,
+          "recall": 0.46802721088435373,
+          "predicted_bits": 27.333333333333332,
+          "true_bits": 43.0
+        },
+        "[2M+Na-2H]-": {
+          "spectra": 5,
+          "tanimoto": 0.27737095737845363,
+          "precision": 0.5417131062951496,
+          "recall": 0.37764957264957266,
+          "predicted_bits": 17.8,
+          "true_bits": 25.8
+        },
+        "[2M+Na]+": {
+          "spectra": 96,
+          "tanimoto": 0.2500742253923007,
+          "precision": 0.5875053266298287,
+          "recall": 0.3049950197690731,
+          "predicted_bits": 24.197916666666668,
+          "true_bits": 46.34375
+        },
+        "[2M-H]-": {
+          "spectra": 71,
+          "tanimoto": 0.376239029778834,
+          "precision": 0.6336581617530106,
+          "recall": 0.46643041957828135,
+          "predicted_bits": 29.183098591549296,
+          "true_bits": 40.732394366197184
+        },
+        "[M+2H]2+": {
+          "spectra": 1,
+          "tanimoto": 0.42718446601941745,
+          "precision": 0.6111111111111112,
+          "recall": 0.5866666666666667,
+          "predicted_bits": 72.0,
+          "true_bits": 75.0
+        },
+        "[M+C2H4O2-H]-": {
+          "spectra": 10,
+          "tanimoto": 0.8141782355575458,
+          "precision": 0.8697322098851051,
+          "recall": 0.8540422077922077,
+          "predicted_bits": 47.8,
+          "true_bits": 48.9
+        },
+        "[M+CH2O2-H]-": {
+          "spectra": 131,
+          "tanimoto": 0.3814424404825756,
+          "precision": 0.6475170580461533,
+          "recall": 0.4588008319164064,
+          "predicted_bits": 39.80152671755725,
+          "true_bits": 56.51908396946565
+        },
+        "[M+Cl]-": {
+          "spectra": 69,
+          "tanimoto": 0.31462126240792143,
+          "precision": 0.5883387857504949,
+          "recall": 0.38020010532673576,
+          "predicted_bits": 31.768115942028984,
+          "true_bits": 50.594202898550726
+        },
+        "[M+H]+": {
+          "spectra": 339,
+          "tanimoto": 0.20119891252195776,
+          "precision": 0.3878350353251733,
+          "recall": 0.2826969024552391,
+          "predicted_bits": 30.71976401179941,
+          "true_bits": 39.84365781710915
+        },
+        "[M+K]+": {
+          "spectra": 11,
+          "tanimoto": 0.17074442756384098,
+          "precision": 0.35442601710298843,
+          "recall": 0.2544530028293757,
+          "predicted_bits": 31.727272727272727,
+          "true_bits": 40.36363636363637
+        },
+        "[M+NH4]+": {
+          "spectra": 9,
+          "tanimoto": 0.24117780178942894,
+          "precision": 0.4453737620404286,
+          "recall": 0.3250979878886856,
+          "predicted_bits": 30.444444444444443,
+          "true_bits": 41.44444444444444
+        },
+        "[M+Na]+": {
+          "spectra": 206,
+          "tanimoto": 0.22543780869962182,
+          "precision": 0.4077594311068003,
+          "recall": 0.31803032968751294,
+          "predicted_bits": 37.650485436893206,
+          "true_bits": 46.07281553398058
+        },
+        "[M-2H2O+H]+": {
+          "spectra": 7,
+          "tanimoto": 0.37807242433101695,
+          "precision": 0.5379478193202966,
+          "recall": 0.4819445482710788,
+          "predicted_bits": 37.714285714285715,
+          "true_bits": 43.285714285714285
+        },
+        "[M-2H]-": {
+          "spectra": 9,
+          "tanimoto": 0.39522719105154347,
+          "precision": 0.5734220330463765,
+          "recall": 0.5636363636363636,
+          "predicted_bits": 54.333333333333336,
+          "true_bits": 55.0
+        },
+        "[M-CH3]-": {
+          "spectra": 2,
+          "tanimoto": 0.3413793103448276,
+          "precision": 0.44666666666666666,
+          "recall": 0.5555555555555556,
+          "predicted_bits": 21.5,
+          "true_bits": 18.0
+        },
+        "[M-H2O-H]-": {
+          "spectra": 5,
+          "tanimoto": 0.24041547296018173,
+          "precision": 0.3483264320220842,
+          "recall": 0.6460317460317461,
+          "predicted_bits": 39.6,
+          "true_bits": 22.8
+        },
+        "[M-H]-": {
+          "spectra": 89,
+          "tanimoto": 0.30267596230190813,
+          "precision": 0.5197790346595621,
+          "recall": 0.4030435199139591,
+          "predicted_bits": 22.213483146067414,
+          "true_bits": 27.202247191011235
+        },
+        "[M]+": {
+          "spectra": 40,
+          "tanimoto": 0.3347561603631146,
+          "precision": 0.5449385884472588,
+          "recall": 0.43531785544943435,
+          "predicted_bits": 35.425,
+          "true_bits": 45.775
+        }
+      }
+    },
+    "mist_supported": {
+      "threshold": 0.4,
+      "spectra": 7032,
+      "tanimoto": 0.38453440820513757,
+      "precision": 0.606326214306323,
+      "recall": 0.474662785050714,
+      "predicted_bits": 34.052474402730375,
+      "true_bits": 44.0164960182025,
+      "per_adduct": {
+        "[M+H]+": {
+          "spectra": 3646,
+          "tanimoto": 0.4081891430121925,
+          "precision": 0.6323097929876214,
+          "recall": 0.4997194446390619,
+          "predicted_bits": 33.556226001097095,
+          "true_bits": 43.199122325836534
+        },
+        "[M+K]+": {
+          "spectra": 136,
+          "tanimoto": 0.3022156647111204,
+          "precision": 0.5249843635832451,
+          "recall": 0.39439210512954215,
+          "predicted_bits": 37.669117647058826,
+          "true_bits": 49.48529411764706
+        },
+        "[M+NH4]+": {
+          "spectra": 222,
+          "tanimoto": 0.4473727716985456,
+          "precision": 0.6262793655856124,
+          "recall": 0.5490459817835286,
+          "predicted_bits": 44.072072072072075,
+          "true_bits": 52.01801801801802
+        },
+        "[M+Na]+": {
+          "spectra": 906,
+          "tanimoto": 0.23904548639403547,
+          "precision": 0.4306769503464329,
+          "recall": 0.3303975677318325,
+          "predicted_bits": 37.136865342163354,
+          "true_bits": 47.37417218543046
+        },
+        "[M-H2O+H]+": {
+          "spectra": 71,
+          "tanimoto": 0.39554567535727825,
+          "precision": 0.6280703791013239,
+          "recall": 0.48486307568685083,
+          "predicted_bits": 36.80281690140845,
+          "true_bits": 46.32394366197183
+        },
+        "[M-H]-": {
+          "spectra": 2043,
+          "tanimoto": 0.40541094611927597,
+          "precision": 0.6404442604918481,
+          "recall": 0.4910791305480776,
+          "predicted_bits": 32.183553597650516,
+          "true_bits": 42.71023005384239
+        },
+        "[M]+": {
+          "spectra": 8,
+          "tanimoto": 0.30709260165505914,
+          "precision": 0.579825380870171,
+          "recall": 0.41074207756388603,
+          "predicted_bits": 24.25,
+          "true_bits": 34.375
+        }
+      }
+    }
+  },
+  "eligible": false,
+  "recovery_checkpoint": "spectrum_encoder_module\\artifacts\\mist_native_wide_10h\\recovery_early\\step_56948\\resume.pt"
+}

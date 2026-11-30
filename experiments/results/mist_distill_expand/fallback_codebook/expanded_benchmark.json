@@ -1,0 +1,29 @@
+{
+  "batch_size": 64,
+  "steps_per_block": 12,
+  "max_seconds": 240.0,
+  "recommended_backend": "eager",
+  "status": "worker_failed",
+  "modes": {
+    "eager": {
+      "backend": "eager",
+      "first_two_steps_seconds": 0.4444171999930404,
+      "first_loss": 1.5070676803588867,
+      "timed_block_seconds": [
+        1.2816938000032678,
+        1.281222399964463,
+        1.2817432000301778
+      ],
+      "last_batch_losses": [
+        1.43815279006958,
+        1.432934045791626,
+        1.4460768699645996
+      ],
+      "median_spectra_per_second": 599.2070805039721,
+      "peak_cuda_allocated_gib": 2.207170009613037
+    }
+  },
+  "stopped_mode": "inductor",
+  "returncode": 1,
+  "seconds": 51.2525927000097
+}

@@ -1,0 +1,50 @@
+{
+  "source": {
+    "path": "enveda-CASMI26-molecule-id-mass-spectra\\train.parquet",
+    "bytes": 3033286496,
+    "modified_ns": 1794506778465278800
+  },
+  "indices": {
+    "path": "spectrum_encoder_module\\artifacts\\mist_distill_expand\\splits\\test_rows.npy",
+    "bytes": 40128,
+    "modified_ns": 1795412763780946100
+  },
+  "vocabulary": {
+    "path": "spectrum_encoder_module\\artifacts\\mist_distill_expand\\raw_vocabulary.json",
+    "bytes": 4929,
+    "modified_ns": 1795412781752965900
+  },
+  "record_size": 1127,
+  "selected_spectra": 5000,
+  "usable_spectra": 5000,
+  "usable_by_adduct": {
+    "[M+H]+": 2550,
+    "[M+NH4]+": 129,
+    "[2M+Na]+": 386,
+    "[2M+H]+": 202,
+    "[M-H]-": 933,
+    "[M+Na]+": 333,
+    "[2M-H]-": 117,
+    "[M+Cl]-": 52,
+    "[M+CH2O2-H]-": 147,
+    "[M+K]+": 31,
+    "[M]+": 26,
+    "[M-H2O+H]+": 58,
+    "[2M+Na-2H]-": 4,
+    "[2M+K]+": 1,
+    "[M-H5O3]+": 1,
+    "[M-2H2O+H]+": 6,
+    "[M-2H]-": 1,
+    "[2M-H]+": 1,
+    "[M+C2H4O2-H]-": 12,
+    "[M+C2H4N]+": 1,
+    "[M+2H]2+": 4,
+    "[M-H2O]+": 1,
+    "[M]-": 1,
+    "[M-CH3]-": 2,
+    "[M+2Na-H]+": 1
+  },
+  "usable_without_formula": 35,
+  "skip_counts": {},
+  "seconds": 13.64002829999663
+}

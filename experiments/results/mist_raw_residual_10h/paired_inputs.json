@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "source": {
+      "path": "enveda-CASMI26-molecule-id-mass-spectra\\train.parquet",
+      "bytes": 3033286496,
+      "modified_ns": 1794506778465278800
+    },
+    "raw_train": {
+      "path": "spectrum_encoder_module\\artifacts\\mist_distill_expand\\raw_train.bin",
+      "bytes": 2553430376,
+      "modified_ns": 1795412924267244800
+    },
+    "sample_rows": 98304
+  },
+  "accepted": 75923,
+  "sampled": 98304
+}

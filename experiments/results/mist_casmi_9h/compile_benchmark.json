@@ -1,0 +1,15 @@
+{
+  "backend": "inductor",
+  "batch_size": 64,
+  "steps_per_block": 20,
+  "gpu": "NVIDIA GeForce RTX 4060",
+  "concurrent_timed_training": true,
+  "eager_warmup_seconds": 0.7101229999680072,
+  "eager_blocks_seconds": [
+    2.21097410004586
+  ],
+  "state": "failed",
+  "seconds_before_error": 32.76049299992155,
+  "error_type": "BackendCompilerFailed",
+  "error": "backend='inductor' raised:\nAssertionError: pass_fds not supported on Windows.\n\nSet TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS=\"+dynamo\"\n"
+}

@@ -1,0 +1,7 @@
+{
+  "stage": "complete",
+  "selected_arm": "residual",
+  "checkpoint": "spectrum_encoder_module\\artifacts\\mist_raw_residual_10h\\final_encoder.ckpt",
+  "report": "spectrum_encoder_module\\artifacts\\mist_raw_residual_10h\\test_report.json",
+  "unlabeled_predictions": "spectrum_encoder_module\\artifacts\\mist_raw_residual_10h\\competition_fingerprints.npz"
+}

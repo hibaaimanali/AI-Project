@@ -1,0 +1,42 @@
+{
+  "stage": "training",
+  "settings": {
+    "phase": "distill",
+    "batch_size": 64,
+    "eval_batch_size": 64,
+    "seconds_budget": 10800.0,
+    "ema_decay": 0.999,
+    "learning_rate": 3e-05,
+    "seed": 42,
+    "device": "cuda",
+    "inputs": {
+      "teacher_checkpoint": {
+        "path": "spectrum_encoder_module\\artifacts\\mist_casmi_9h\\mist_finetuned.ckpt",
+        "bytes": 289230116,
+        "modified_ns": 1794995754571840500
+      },
+      "training_cache": {
+        "path": "spectrum_encoder_module\\artifacts\\mist_casmi_9h\\train.bin",
+        "bytes": 759379362,
+        "modified_ns": 1794941665193200100
+      },
+      "validation_cache": {
+        "path": "spectrum_encoder_module\\artifacts\\mist_casmi_9h\\validation.bin",
+        "bytes": 969864,
+        "modified_ns": 1794941289286360400
+      }
+    },
+    "stop_at_margin": true
+  },
+  "training_seconds": 4541.416726800031,
+  "optimizer_steps": 75101,
+  "spectrum_exposures": 4806434,
+  "usable_spectra": 786107,
+  "completed_passes": 6.11422363622255,
+  "seconds_remaining": 6258.583273199969,
+  "spectra_per_second": 1058.3556385909349,
+  "parameters": 48684324,
+  "peak_cuda_allocated_gib": 1.4455366134643555,
+  "best_validation_tanimoto": 0.4849806416742678,
+  "last_loss": 0.35908323526382446
+}

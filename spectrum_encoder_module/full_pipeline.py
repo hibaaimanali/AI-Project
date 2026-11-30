@@ -33,6 +33,11 @@ from .metrics import fingerprint_metrics
 COLUMNS = LABEL_COLUMNS + PEAK_COLUMNS + (FORMULA_COLUMN, "precursor_mz", "adduct", "instrument_type")
 ARMS = ("predicted", "oracle")
 ORACLE_COLUMNS = LABEL_COLUMNS + (FORMULA_COLUMN,)
+RAW_OPTIONAL_COLUMNS = ("ionization_mode", "collision_energy_ev")
+
+
+def _encoder_columns(source):
+    return COLUMNS + tuple(name for name in RAW_OPTIONAL_COLUMNS if name in source.schema_arrow.names)
 
 
 def _batches(source, start, stop, batch_size, columns=COLUMNS):
@@ -97,10 +102,7 @@ class CandidateCache:
         return [pools[key] for key in keys]
 
 
-def _encode_batch(rows, encoder, reference_fingerprint, threshold, formula_supported, *,
-                  competition=False, allow_negative=False):
-    from .mist_encoder import spectrum_to_mist
-
+def _encode_batch(rows, encoder, reference_fingerprint, threshold, formula_supported, *, competition=False):
     results, features, accepted = [], [], []
     for index, row in enumerate(rows):
         key, smiles = (row[name] for name in LABEL_COLUMNS)
@@ -118,7 +120,7 @@ def _encode_batch(rows, encoder, reference_fingerprint, threshold, formula_suppo
             has_reference = bool(smiles) if competition else bool(key and smiles)
             result["status"] = "invalid_reference" if has_reference else "missing_reference"
             continue
-        feature, reason = spectrum_to_mist(row, allow_negative=allow_negative)
+        feature, reason = encoder.featurize(row)
         if reason:
             result["status"] = reason
             continue
@@ -128,7 +130,9 @@ def _encode_batch(rows, encoder, reference_fingerprint, threshold, formula_suppo
     if not features:
         return results, [], [], [], []
 
-    predicted_fingerprints = encoder.predict(features) >= threshold
+    thresholds = (np.asarray([encoder.threshold_for_feature(feature) for feature in features])[:, None]
+                  if getattr(encoder, "requires_checkpoint_threshold", False) else threshold)
+    predicted_fingerprints = encoder.predict(features) >= thresholds
     eligible, fingerprints, targets, formulas = [], [], [], []
     for (index, target), predicted in zip(accepted, predicted_fingerprints, strict=True):
         result = results[index]
@@ -400,7 +404,7 @@ def _run_staged(source, connection, config, progress, previous, encode_only, ran
     competition = "competition_scoring" in config
     allow_negative = config.get("allow_negative", False)
     arms = ("oracle",) if oracle_only else ARMS
-    columns = ORACLE_COLUMNS if oracle_only else COLUMNS
+    columns = ORACLE_COLUMNS if oracle_only else _encoder_columns(source)
     stage_name = "Oracle fingerprints" if oracle_only else "MIST"
     torch.cuda.reset_peak_memory_stats()
     with connection:
@@ -419,10 +423,10 @@ def _run_staged(source, connection, config, progress, previous, encode_only, ran
         if start < stop:
             encoder = None
             if not oracle_only:
-                from .mist_encoder import MistEncoder
+                from .expanded_encoder import load_spectrum_encoder
 
                 began = perf_counter()
-                encoder = MistEncoder(
+                encoder = load_spectrum_encoder(
                     config["mist_checkpoint"]["path"], config["device"], allow_negative=allow_negative,
                 )
                 if config["compile_backend"] != "eager":
@@ -439,7 +443,7 @@ def _run_staged(source, connection, config, progress, previous, encode_only, ran
                     else:
                         encoded = _encode_batch(
                             rows, encoder, _reference_fingerprint, config["threshold"], supports_formula,
-                            competition=competition, allow_negative=allow_negative,
+                            competition=competition,
                         )
                 last = first + len(rows)
                 with connection:
@@ -630,9 +634,9 @@ def run_pipeline(data, checkpoint, database, *, max_rows=None, threshold=0.20, s
 
         print(f"{config['gpu']} | {start:,}/{stop:,} spectra already processed", flush=True)
         torch.cuda.reset_peak_memory_stats()
-        from .mist_encoder import MistEncoder
+        from .expanded_encoder import load_spectrum_encoder
 
-        encoder = MistEncoder(checkpoint, device, allow_negative=False)
+        encoder = load_spectrum_encoder(checkpoint, device, allow_negative=False)
         if compile_backend != "eager":
             encoder.model.compile(backend=compile_backend, dynamic=True)
         decoder = _load_decoder(config, decoder_batch_size if reuse_candidates else batch_size)
@@ -649,7 +653,7 @@ def run_pipeline(data, checkpoint, database, *, max_rows=None, threshold=0.20, s
         totals = Counter(progress["totals"])
         prior_elapsed = progress["elapsed_seconds"]
         began = perf_counter()
-        for first, rows in _batches(source, start, stop, batch_size):
+        for first, rows in _batches(source, start, stop, batch_size, _encoder_columns(source)):
             # Keep repeated chemistry diagnostics from flooding notebook output.
             with connection:
                 if candidate_cache is not None:

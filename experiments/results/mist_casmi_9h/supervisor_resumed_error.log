@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "spectrum_encoder_module\mist_experiment.py", line 259, in <module>
+    main()
+    ~~~~^^
+  File "spectrum_encoder_module\mist_experiment.py", line 249, in main
+    run(args)
+    ~~~^^^^^^
+  File "spectrum_encoder_module\mist_experiment.py", line 218, in run
+    run_stage(output, "training", "spectrum_encoder_module.finetune_mist", [
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "full", "--data", args.data, "--output", output, "--checkpoint", args.checkpoint,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "--workers", args.workers, "--batch-size", args.batch_size, "--hours", args.hours,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ])
+    ^^
+  File "spectrum_encoder_module\mist_experiment.py", line 42, in run_stage
+    raise RuntimeError(f"{name} failed twice (last exit code {result.returncode}). See {log}.")
+RuntimeError: training failed twice (last exit code 1). See spectrum_encoder_module\artifacts\mist_casmi_9h\training.log.

@@ -1,0 +1,16 @@
+SMILES_decoder_module\.upstream\src\ms_gpt\models\conditional_mlm.py:75: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.self_attn = nn.TransformerEncoder(encoder_layer, num_layers=num_layers)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "spectrum_encoder_module\casmi_submission.py", line 301, in <module>
+  File "spectrum_encoder_module\casmi_submission.py", line 297, in main
+    args.output.mkdir(parents=True, exist_ok=True)
+        ^^^^^^^^^
+  File "spectrum_encoder_module\casmi_submission.py", line 247, in run
+    decoder = _load_decoder({"device": "cuda", "compile_backend": "eager", "generation": args.generation},
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "spectrum_encoder_module\casmi_submission.py", line 118, in _decode
+    with connection:
+         ^^^^^^^^^^
+sqlite3.OperationalError: database is locked
