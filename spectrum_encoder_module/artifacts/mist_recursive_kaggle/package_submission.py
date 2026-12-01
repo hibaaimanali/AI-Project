@@ -14,6 +14,7 @@ OWNER = 'strictsphagetti'
 ASSETS = 'casmi-recursive-mist-assets'
 WHEELS = 'casmi-offline-wheels'
 COMPETITION = 'enveda-casmi26-molecule-id-mass-spectra'
+CONTINUATION = 'recursive-mist-ddp-continuation'
 
 
 def checksum(path):
@@ -95,7 +96,7 @@ def assets():
     print(values)
 
 
-def submission(preflight=False, hybrid=False):
+def submission(preflight=False, hybrid=False, soft_tanimoto=False):
     with zipfile.ZipFile(HERE / 'asset_upload/casmi_source_bundle.zip') as archive:
         source_hashes = {name: sha256(archive.read(name)).hexdigest() for name in archive.namelist()}
     overlay = {f'spectrum_encoder_module/{name}': base64.b64encode(
@@ -187,13 +188,33 @@ subprocess.run([sys.executable, '-c', probe, str(assets / 'recursive_mist.ckpt')
     if hybrid:
         source = source.replace("'--output', str(run)]", "'--output', str(run), '--formulas', '8', "
                                 "'--representatives', '2', '--samples', '32']")
+    upstream = (f'{OWNER}/{WHEELS}',)
     folder = 'hybrid_job' if hybrid else 'submission_job'
+    if soft_tanimoto:
+        folder = 'soft_tanimoto_submission_job'
+        upstream += (f'{OWNER}/{CONTINUATION}',)
+        source = source.replace("run = working / 'casmi_inference'\n", '''training_events = mounted('mist-cycle-events.jsonl')
+completed = [event for line in training_events.read_text().splitlines()
+             if (event := json.loads(line))['event'] == 'MIST_CONTINUATION_COMPLETE']
+if len(completed) != 1 or completed[0]['loss_name'] != 'soft-tanimoto' or not completed[0]['improved']:
+    raise RuntimeError('The selected soft-Tanimoto training run is missing or did not improve')
+checkpoint = training_events.with_name('selected.ckpt')
+import torch
+payload = torch.load(checkpoint, map_location='cpu', weights_only=True, mmap=True)
+expected = completed[0]['best']
+if payload['selection']['validation'] != expected or abs(expected['tanimoto'] - 0.37390546401865216) > 1e-9:
+    raise RuntimeError('Mounted checkpoint differs from the selected soft-Tanimoto checkpoint')
+del payload
+print('CASMI_SELECTED_CHECKPOINT', checkpoint, expected, flush=True)
+run = working / 'casmi_inference'
+''').replace("str(assets / 'recursive_mist.ckpt')", "str(checkpoint)")
     notebook(HERE / folder, 'casmi-recursive-mist-submission', 'CASMI Recursive MIST Submission', source,
-             gpu=True, datasets=(f'{OWNER}/{ASSETS}',), upstream=(f'{OWNER}/{WHEELS}',), competition=True)
+             gpu=True, datasets=(f'{OWNER}/{ASSETS}',), upstream=upstream, competition=True)
 
 
 if __name__ == '__main__':
     import sys
     for task in sys.argv[1:]:
         {'wheels': wheels, 'assets': assets, 'submission': submission, 'preflight': lambda: submission(True),
-         'hybrid': lambda: submission(hybrid=True)}[task]()
+         'hybrid': lambda: submission(hybrid=True),
+         'soft-tanimoto': lambda: submission(hybrid=True, soft_tanimoto=True)}[task]()
