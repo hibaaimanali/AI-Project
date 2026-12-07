@@ -1,0 +1,1582 @@
+[
+  {
+    "source_row": 1423412,
+    "key": "LWEUFDJHDOPWFE",
+    "formulas": [
+      "C15H16O10",
+      "C19H16O5S",
+      "C9H17N4O9P"
+    ],
+    "truth_formula": "C15H16O10",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "O=C(C=Cc1ccc(O)cc1)OC(C(=O)O)C(O)C(O)C(O)C(=O)O"
+    ]
+  },
+  {
+    "source_row": 1327719,
+    "key": "ULGNGSQNNMKROG",
+    "formulas": [
+      "C22H29N3O4",
+      "C20H28F3N3O2",
+      "C17H29N5O6"
+    ],
+    "truth_formula": "C22H29N3O4",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 5,
+    "top_25": [
+      "O=C(NCCCOc1ccc2[nH]c(=O)ccc2c1)N(C1CC1)C1CCCCC1O",
+      "O=C(NC1CCCCC1O)N(CCCOc1ccc2[nH]c(=O)ccc2c1)C1CC1",
+      "O=C(NC1CCCCC1O)C1CCN1CCCOc1ccc2[nH]c(=O)ccc2c1",
+      "CCNC(=O)N(C1CCCCC1O)C1(COc2ccc3[nH]c(=O)ccc3c2)CC1",
+      "O=C(NCCCOc1ccc2[nH]c(=O)ccc2c1)C1(NC2CCCCC2O)CC1"
+    ]
+  },
+  {
+    "source_row": 2052548,
+    "key": "VYJNFCSVFUWJCY",
+    "formulas": [
+      "C19H23N5O",
+      "C18H27NO5",
+      "C16H24FN5O2"
+    ],
+    "truth_formula": "C19H23N5O",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CCCCNC(=O)Cc1c(C)nc2nc(-c3ccccc3)nn2c1C"
+    ]
+  },
+  {
+    "source_row": 285469,
+    "key": "GXOORKDTWXJREA",
+    "formulas": [
+      "C17H16N2O3S",
+      "C14H17FN2O4S",
+      "C17H13FN2O4"
+    ],
+    "truth_formula": "C17H16N2O3S",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "COc1ccc(-c2nc(C[S+]([O-])c3cccc(C)c3)no2)cc1"
+    ]
+  },
+  {
+    "source_row": 1245861,
+    "key": "KSQNKZMAMGACTL",
+    "formulas": [
+      "C17H16N2O2",
+      "C16H21ClO2",
+      "C14H17FN2O3"
+    ],
+    "truth_formula": "C17H16N2O2",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 1042674,
+    "key": "XOHFJBLXWHKCBV",
+    "formulas": [
+      "C17H19FN2O",
+      "C14H20F2N2O2",
+      "C20H18N2"
+    ],
+    "truth_formula": "C17H19FN2O",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CN(C)c1ccc(C(=O)NCCc2cccc(F)c2)cc1"
+    ]
+  },
+  {
+    "source_row": 1415685,
+    "key": "JXOHGGNKMLTUBP",
+    "formulas": [
+      "C7H7ClO3",
+      "C6H7O4P",
+      "C8H2N2O3"
+    ],
+    "truth_formula": "C7H10O5",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 1364404,
+    "key": "YMSMEZAYZIYFGA",
+    "formulas": [
+      "C9H10F3N",
+      "C6H11F4NO",
+      "C7H7N7"
+    ],
+    "truth_formula": "C9H10F3N",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CNCc1ccc(C(F)(F)F)cc1"
+    ]
+  },
+  {
+    "source_row": 1420008,
+    "key": "LASJEFFANGIOGZ",
+    "formulas": [
+      "C17H27NO3",
+      "C14H31NO3S",
+      "C14H28FNO4"
+    ],
+    "truth_formula": "C17H27NO3",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "COc1ccc(C(C[N+](C)(C)[O-])C2(O)CCCCC2)cc1"
+    ]
+  },
+  {
+    "source_row": 1049032,
+    "key": "XSJGBBVBBJOJJQ",
+    "formulas": [
+      "C17H25F2N3O",
+      "C14H26F3N3O2",
+      "C20H24FN3"
+    ],
+    "truth_formula": "C17H25F2N3O",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 2,
+    "top_25": [
+      "CCC1CCC(N(C(=O)c2cnn(C)c2C(F)F)C2CC2)CC1",
+      "CCC1CCC(N(C(=O)C2CC2)c2cnn(C)c2C(F)F)CC1"
+    ]
+  },
+  {
+    "source_row": 796663,
+    "key": "RQCKFMRGZSOQEA",
+    "formulas": [
+      "C18H24N4O2",
+      "C23H24N2",
+      "C17H28O6"
+    ],
+    "truth_formula": "C18H24N4O2",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "Cc1occc1C(=O)N1CC(c2n[nH]c(C(C)C)n2)C(C2CC2)C1"
+    ]
+  },
+  {
+    "source_row": 1602059,
+    "key": "SJRACCTZSAUMGO",
+    "formulas": [
+      "C19H20O10",
+      "C20H16N4O6",
+      "C23H20O5S"
+    ],
+    "truth_formula": "C19H20O10",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "COc1c2ccoc2cc2oc(COC3OC(CO)C(O)C(O)C3O)cc(=O)c12"
+    ]
+  },
+  {
+    "source_row": 236630,
+    "key": "FXJFFABCHPBCHY",
+    "formulas": [
+      "C13H15N3O4S",
+      "C18H15NO2S",
+      "C15H16FNO3S"
+    ],
+    "truth_formula": "C13H15N3O4S",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "COc1ccc(S(=O)(=O)Nc2nnc(C3CC3)o2)c(C)c1"
+    ]
+  },
+  {
+    "source_row": 690931,
+    "key": "PJVZQNGFQYZDNX",
+    "formulas": [
+      "C20H29N3O3",
+      "C17H33N3O3S",
+      "C18H28F3N3O"
+    ],
+    "truth_formula": "C20H29N3O3",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 2043531,
+    "key": "VNONINPVFQTJOC",
+    "formulas": [
+      "C45H72O16",
+      "C45H73O14P",
+      "C38H76O21"
+    ],
+    "truth_formula": "C45H72O16",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 2,
+    "top_25": [
+      "CC1CCC2(OC1)OC1CC3C4CC=C5CC(OC6OC(CO)C(OC7OC(C)C(O)C(O)C7O)C(O)C6OC6OC(C)C(O)C(O)C6O)CCC5(C)C4CCC3(C)C1C2C",
+      "CC1CCC2(OC1)OC1CC3C4CC=C5CC(OC6OC(C)C(O)C(O)C6O)CCC5(C)C4CCC3(C)C1C2C.CC1OC(OC2C3OC(CO)C(O3)C2O)C(O)C(O)C1O"
+    ]
+  },
+  {
+    "source_row": 273643,
+    "key": "GRJMLXFXHDOJHV",
+    "formulas": [
+      "C15H21NO4S",
+      "C18H17NO4",
+      "C16H14FN5O"
+    ],
+    "truth_formula": "C15H21NO4S",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "COCc1ccc(C(=O)N2CCS(=O)(=O)CCC2C)cc1"
+    ]
+  },
+  {
+    "source_row": 2093857,
+    "key": "XVOKUMIPKHGGTN",
+    "formulas": [
+      "C15H19N3O3",
+      "C14H24ClNO3",
+      "C13H24NO4P"
+    ],
+    "truth_formula": "C15H19N3O3",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CCc1cnc(C2=NC(=O)C(C)(C(C)C)N2)c(C(=O)O)c1"
+    ]
+  },
+  {
+    "source_row": 1450875,
+    "key": "SDQYMWWODQDLBO",
+    "formulas": [
+      "C41H76NO8P",
+      "C37H75NO13",
+      "C44H71NO8"
+    ],
+    "truth_formula": "C41H76NO8P",
+    "rank": null,
+    "draws": 36,
+    "candidates": 3,
+    "top_25": [
+      "CCCCCCCCCC=CCC=CCCC(=O)OCC(COP(=O)(O)OCCN)OC(=O)CCC=CCCCCCCCCCCCCCC",
+      "CCCCCCCCCCCC=CCCC(=O)OC(COC(=O)CCC=CCC=CCCCCCCCCCCCC)COP(=O)(O)OCCN",
+      "CCCCCCCCC=CCC=CCCC(=O)OCC(COP(=O)(O)OCCN)OC(=O)CCC=CCCCCCCCCCCCCCCC"
+    ]
+  },
+  {
+    "source_row": 2517623,
+    "key": "PPZGAVYYQFVBPK",
+    "formulas": [
+      "C57H92O6",
+      "C50H97O9P",
+      "C52H92N2O8"
+    ],
+    "truth_formula": "C57H92O6",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 2025843,
+    "key": "URSQNPPONHUJDL",
+    "formulas": [
+      "C23H19N3O3S2",
+      "C20H20FN3O4S2",
+      "C20H17F2N3O5S"
+    ],
+    "truth_formula": "C23H19N3O3S2",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "O=C(Nc1ccc(S(=O)(=O)Nc2nccs2)cc1)C(c1ccccc1)c1ccccc1"
+    ]
+  },
+  {
+    "source_row": 2147082,
+    "key": "AIULWNKTYPZYAN",
+    "formulas": [
+      "C20H17NO5",
+      "C14H13N3O4S2",
+      "C17H19F2N3O3"
+    ],
+    "truth_formula": "C21H34O4",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 329678,
+    "key": "HVJXTYTXFQPIBZ",
+    "formulas": [
+      "C15H24N4O",
+      "C13H29N2O2P",
+      "C12H25FN4O2"
+    ],
+    "truth_formula": "C15H24N4O",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "O=C(NC1CCCCC1)N1CCC(n2ccnc2)CC1"
+    ]
+  },
+  {
+    "source_row": 1041009,
+    "key": "XNHCYEMFHXSDJG",
+    "formulas": [
+      "C16H21N3O2",
+      "C13H22FN3O3",
+      "C13H25N3O2S"
+    ],
+    "truth_formula": "C16H21N3O2",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CN1CCN(C(=O)NC2CC2c2ccccc2)CCC1=O"
+    ]
+  },
+  {
+    "source_row": 1209748,
+    "key": "GTUIRORNXIOHQR",
+    "formulas": [
+      "C17H16F3N3O5S",
+      "C16H19Cl2N5O5",
+      "C21H18ClNO7"
+    ],
+    "truth_formula": "C17H16F3N3O5S",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CC1COC2(CCN(c3nc(=O)c4cc(C(F)(F)F)cc([N+](=O)[O-])c4s3)CC2)O1"
+    ]
+  },
+  {
+    "source_row": 1989272,
+    "key": "SGKHIKFUKZGYTG",
+    "formulas": [
+      "C20H15N3O2",
+      "C19H20ClNO2",
+      "C18H14F3N3"
+    ],
+    "truth_formula": "C20H15N3O2",
+    "rank": 2,
+    "draws": 36,
+    "candidates": 2,
+    "top_25": [
+      "Cc1cccc(-c2nc3cc(NC(=O)c4cccnc4)ccc3o2)c1",
+      "Cc1cccc(-c2nc3cc(NC(=O)c4ccccn4)ccc3o2)c1"
+    ]
+  },
+  {
+    "source_row": 657341,
+    "key": "ORRMMRPDFTZHPR",
+    "formulas": [
+      "C19H19NO3",
+      "C16H20FNO4",
+      "C15H15N7O"
+    ],
+    "truth_formula": "C19H19NO3",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "O=C(O)CC(NC(=O)C1CCc2ccccc21)c1ccccc1"
+    ]
+  },
+  {
+    "source_row": 2279993,
+    "key": "KUBCEEMXQZUPDQ",
+    "formulas": [
+      "C5H15N3O3",
+      "C3H12FN7"
+    ],
+    "truth_formula": "C10H15NO",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 2448697,
+    "key": "XEMVQWDHRXAQNR",
+    "formulas": [
+      "C44H70O18",
+      "C51H66O13",
+      "C52H62N4O9"
+    ],
+    "truth_formula": "C44H70O18",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CC1CCC2(OC1)OC1CC3(O)C4CC=C5CC(OC6OC(CO)C(O)C(OC7OCC(O)C(O)C7O)C6OC6OC(C)C(O)C(O)C6O)CCC5(C)C4CCC3(C)C1(O)C2C"
+    ]
+  },
+  {
+    "source_row": 1277019,
+    "key": "YUCUBMIVKFSCFE",
+    "formulas": [
+      "C22H42N2O3",
+      "C27H42O",
+      "C18H38N8O"
+    ],
+    "truth_formula": "C22H42N2O3",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 1633363,
+    "key": "AYPGKYCMSXMRJI",
+    "formulas": [
+      "C20H26ClN3O3",
+      "C17H27ClFN3O4",
+      "C18H25ClF3N3O"
+    ],
+    "truth_formula": "C20H26ClN3O3",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 2,
+    "top_25": [
+      "CC(C)N1CC(NC(=O)C2CCCN(C(=O)c3ccc(Cl)cc3)C2)CC1=O",
+      "CC(C)N1CC(NC(=O)C2CCCN(C(=O)c3cccc(Cl)c3)C2)CC1=O"
+    ]
+  },
+  {
+    "source_row": 2006278,
+    "key": "SZZLWPQDROZMEG",
+    "formulas": [
+      "C20H23N5",
+      "C17H24FN5O",
+      "C19H27NO4"
+    ],
+    "truth_formula": "C20H23N5",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 1761568,
+    "key": "HVELZGXJEVCSAE",
+    "formulas": [
+      "C17H18N2O3S",
+      "C16H23ClO3S",
+      "C15H23O4PS"
+    ],
+    "truth_formula": "C17H18N2O3S",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "COc1c(C)cc(S(=O)(=O)n2cnc3ccccc32)c(C)c1C"
+    ]
+  },
+  {
+    "source_row": 1983891,
+    "key": "RZNKYAXXVTULOJ",
+    "formulas": [
+      "C9H11F2NO3",
+      "C12H13NOS",
+      "C12H10FNO2"
+    ],
+    "truth_formula": "C9H11F2NO3",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CC(C)(C)c1nc(C(F)F)c(C(=O)O)o1"
+    ]
+  },
+  {
+    "source_row": 344276,
+    "key": "IDJSXWFWTMXWCM",
+    "formulas": [
+      "C17H23N3O2",
+      "C14H24FN3O3",
+      "C22H23N"
+    ],
+    "truth_formula": "C17H23N3O2",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "Cc1ccc(N2CCC(C(=O)N3CCC(N)C3)C2=O)cc1C"
+    ]
+  },
+  {
+    "source_row": 2484377,
+    "key": "ZSKDVJYWOHBGNI",
+    "formulas": [
+      "C17H12O6",
+      "C14H13FO7",
+      "C14H16O6S"
+    ],
+    "truth_formula": "C17H12O6",
+    "rank": 3,
+    "draws": 36,
+    "candidates": 3,
+    "top_25": [
+      "O=C(O)c1cc(O)c2cc(-c3ccc(O)c(O)c3)c(O)cc2c1",
+      "O=C(O)c1ccc2c(O)c(O)c(-c3ccc(O)c(O)c3)cc2c1",
+      "O=C(O)c1cc(-c2ccc(O)c(O)c2)c2cc(O)c(O)cc2c1"
+    ]
+  },
+  {
+    "source_row": 632440,
+    "key": "OEJJWSLNTKFXJV",
+    "formulas": [
+      "C15H17N3O3S2",
+      "C17H18ClNO3S",
+      "C15H14FN3O4S"
+    ],
+    "truth_formula": "C15H17N3O3S2",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 2,
+    "top_25": [
+      "O=C(CNC(=O)CNC(=O)c1cccs1)NCCc1cccs1",
+      "O=C(NCCc1cccs1)c1cccs1.O=C1CNC(=O)CN1"
+    ]
+  },
+  {
+    "source_row": 1075909,
+    "key": "YHIWKOSOXDHWMR",
+    "formulas": [
+      "C21H25N3O2",
+      "C16H25N5O4",
+      "C18H26FN3O3"
+    ],
+    "truth_formula": "C21H25N3O2",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 3,
+    "top_25": [
+      "CN1CCN(C(=O)CC(NC(=O)c2ccccc2)c2ccccc2)CC1",
+      "[11CH3]NC(CC(=O)N1CCN(C(=O)c2ccccc2)CC1)c1ccccc1",
+      "CN1CCN(C(=O)C(=O)CC(Nc2ccccc2)c2ccccc2)CC1"
+    ]
+  },
+  {
+    "source_row": 1492943,
+    "key": "DQKXQSGTHWVTAD",
+    "formulas": [
+      "C17H27NO3",
+      "C13H23N7O",
+      "C14H28FNO4"
+    ],
+    "truth_formula": "C17H27NO3",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CCCCOc1ccc(OCCCN2CCOCC2)cc1"
+    ]
+  },
+  {
+    "source_row": 1107962,
+    "key": "YZFDJZAITMYYIJ",
+    "formulas": [
+      "C15H14F2N2O4S",
+      "C12H15F3N2O5S",
+      "C18H13FN2O3S"
+    ],
+    "truth_formula": "C15H14F2N2O4S",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CS(=O)(=O)Nc1ccc(NC(=O)c2cccc(OC(F)F)c2)cc1"
+    ]
+  },
+  {
+    "source_row": 1877680,
+    "key": "NDAHMSFENNOMIA",
+    "formulas": [
+      "C18H21F3N4O",
+      "C20H22N4O3",
+      "C19H26O7"
+    ],
+    "truth_formula": "C18H21F3N4O",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "O=C(NCc1ccccc1-n1cccn1)C1CCCN(CC(F)(F)F)C1"
+    ]
+  },
+  {
+    "source_row": 297918,
+    "key": "HEKCDRMBCIKRBC",
+    "formulas": [
+      "C13H19N3O3S",
+      "C15H20ClNO3",
+      "C16H15N3O3"
+    ],
+    "truth_formula": "C13H19N3O3S",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CNS(=O)(=O)Cc1ccc(CNC(=O)N2CCC2)cc1"
+    ]
+  },
+  {
+    "source_row": 1057950,
+    "key": "XXKRUWWKOKZDHN",
+    "formulas": [
+      "C11H9N7O",
+      "C10H13N3O5",
+      "C10H14ClN5O"
+    ],
+    "truth_formula": "C11H9N7O",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 1563533,
+    "key": "XSFJVAJPIHIPKU",
+    "formulas": [
+      "C24H31FO6",
+      "C27H30O5",
+      "C24H34O5S"
+    ],
+    "truth_formula": "C24H31FO6",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 685341,
+    "key": "PGXATDZNEHYMLF",
+    "formulas": [
+      "C13H19N3O3",
+      "C12H24ClNO3",
+      "C11H16FN7"
+    ],
+    "truth_formula": "C13H19N3O3",
+    "rank": null,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CCC(CC)(CNC(=O)c1cc(C)ncn1)C(=O)O"
+    ]
+  },
+  {
+    "source_row": 1550997,
+    "key": "UCMIRNVEIXFBKS",
+    "formulas": [
+      "C3H7NO2"
+    ],
+    "truth_formula": "C3H7NO2",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "NCCC(=O)O"
+    ]
+  },
+  {
+    "source_row": 103559,
+    "key": "CCWWNZJMFULHCR",
+    "formulas": [
+      "C19H15FN4O",
+      "C16H16F2N4O2",
+      "C18H20ClFN2O"
+    ],
+    "truth_formula": "C19H15FN4O",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CCn1c(-c2ccc(Oc3cnccn3)cc2)nc2ccc(F)cc21"
+    ]
+  },
+  {
+    "source_row": 1461368,
+    "key": "VJKIZWMSJFYGTI",
+    "formulas": [
+      "C45H77O14P",
+      "C45H76O16",
+      "C49H76O11S"
+    ],
+    "truth_formula": "C45H77O14P",
+    "rank": null,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CCC=CCC=CCC(O)C=CC=CCC=CCCCC(=O)OCC(COP(=O)(O)OC1C(O)C(O)C(O)C(O)C1O)OC(=O)CCCCCCCCCCCCCCC"
+    ]
+  },
+  {
+    "source_row": 1183182,
+    "key": "CYHFCBVFHBCQHF",
+    "formulas": [
+      "C35H50N2O5",
+      "C30H50N4O7",
+      "C32H54N2O5S"
+    ],
+    "truth_formula": "C35H50N2O5",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CC(CCC(=O)NC(Cc1c[nH]c2ccccc12)C(=O)O)C1CCC2C3C(O)CC4CC(O)CCC4(C)C3CCC12C"
+    ]
+  },
+  {
+    "source_row": 2196524,
+    "key": "FAYYTQMQTAKHRM",
+    "formulas": [
+      "C27H46O6",
+      "C24H47FO7",
+      "C24H50O6S"
+    ],
+    "truth_formula": "C27H46O6",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CC(CCC(O)C(C)C(=O)O)C1CCC2C3C(O)CC4CC(O)CCC4(C)C3CC(O)C12C"
+    ]
+  },
+  {
+    "source_row": 2293848,
+    "key": "LOUPRKONTZGTKE",
+    "formulas": [
+      "C20H24N2O2",
+      "C15H24N4O4",
+      "C14H28O8"
+    ],
+    "truth_formula": "C20H24N2O2",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "C=CC1CN2CCC1CC2C(O)c1ccnc2ccc(OC)cc12"
+    ]
+  },
+  {
+    "source_row": 195040,
+    "key": "FAWIFMKBPCVJRO",
+    "formulas": [
+      "C14H15F2N5O2",
+      "C17H14FN5O",
+      "C11H16F3N5O3"
+    ],
+    "truth_formula": "C14H15F2N5O2",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "Cn1cnc2c(C(=O)NCC34CCCC3C4(F)F)[nH]nc2c1=O"
+    ]
+  },
+  {
+    "source_row": 732281,
+    "key": "QGNDCGCYKJIRMF",
+    "formulas": [
+      "C17H18N4O3",
+      "C15H17F3N4O",
+      "C14H19FN4O4"
+    ],
+    "truth_formula": "C17H18N4O3",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "Cn1cc(OC2COCC2NC(=O)c2ccc3[nH]ccc3c2)cn1"
+    ]
+  },
+  {
+    "source_row": 2116798,
+    "key": "YXSQSVWHKZZWDD",
+    "formulas": [
+      "C36H56O12",
+      "C31H56N2O14",
+      "C32H52N6O10"
+    ],
+    "truth_formula": "C36H56O12",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CC1CCC2(C(=O)OC3OC(CO)C(O)C(O)C3O)CCC3(C)C(=CCC4C5(C)CC(O)C(O)C(C)(C(=O)O)C5CCC43C)C2C1(C)O"
+    ]
+  },
+  {
+    "source_row": 665011,
+    "key": "OVUPXKXRKGROQE",
+    "formulas": [
+      "C16H19N3O2",
+      "C13H20FN3O3",
+      "C13H23N3O2S"
+    ],
+    "truth_formula": "C16H19N3O2",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "Cc1cccc(C)c1OCC(=O)N1CCc2[nH]ncc2C1"
+    ]
+  },
+  {
+    "source_row": 89974,
+    "key": "BVPIPULZSZQWOC",
+    "formulas": [
+      "C11H15N3O2S2",
+      "C13H16ClNO2S",
+      "C9H20NO3PS2"
+    ],
+    "truth_formula": "C11H15N3O2S2",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "Cc1cc2sc(NC(=O)NC(C)(C)CO)nc2s1"
+    ]
+  },
+  {
+    "source_row": 2404485,
+    "key": "TYIYMOAHACZAMQ",
+    "formulas": [
+      "C20H20FNO4",
+      "C17H21F2NO5",
+      "C23H19NO3"
+    ],
+    "truth_formula": "C20H20FNO4",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 52403,
+    "key": "BAVTXSXALKJBRJ",
+    "formulas": [
+      "C17H21N3O2",
+      "C14H22FN3O3",
+      "C14H25N3O2S"
+    ],
+    "truth_formula": "C17H21N3O2",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "COc1ccc(C2CCCN2C(=O)Cn2cccn2)cc1C"
+    ]
+  },
+  {
+    "source_row": 520409,
+    "key": "LVFBCOAKDPNDOL",
+    "formulas": [
+      "C13H16N2O3S",
+      "C15H17ClO3",
+      "C14H17O4P"
+    ],
+    "truth_formula": "C13H16N2O3S",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "COc1cc(S(=O)(=O)n2ccc(C)n2)c(C)cc1C"
+    ]
+  },
+  {
+    "source_row": 2319644,
+    "key": "NLZCOTZRUWYPTP",
+    "formulas": [
+      "C22H22O10",
+      "C22H23ClN2O6",
+      "C24H19FN4O2S"
+    ],
+    "truth_formula": "C22H22O10",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "COc1ccc(-c2cc(=O)c3c(O)cc(OC4OC(CO)C(O)C(O)C4O)cc3o2)cc1"
+    ]
+  },
+  {
+    "source_row": 2029092,
+    "key": "UVZKVRWSYKNEDF",
+    "formulas": [
+      "C18H16ClN3O",
+      "C16H15N5OS",
+      "C16H12FN5O2"
+    ],
+    "truth_formula": "C18H16ClN3O",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 2,
+    "top_25": [
+      "O=C(CC(c1ccccc1)n1cccc1)Nc1ccc(Cl)nc1",
+      "O=C(CC(c1ccccc1)n1cccc1)Nc1ccc(Cl)cn1"
+    ]
+  },
+  {
+    "source_row": 191158,
+    "key": "DYUPDGSUEGHPKP",
+    "formulas": [
+      "C19H22N2O2",
+      "C16H23FN2O3",
+      "C14H22N4O4"
+    ],
+    "truth_formula": "C19H22N2O2",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CNC(=O)CC(=O)N1CCCC1Cc1ccc2ccccc2c1"
+    ]
+  },
+  {
+    "source_row": 331654,
+    "key": "HWKSNXYBUBDYHY",
+    "formulas": [
+      "C15H22BrN3O2",
+      "C14H27BrClNO2",
+      "C17H23BrFNO"
+    ],
+    "truth_formula": "C15H22BrN3O2",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "Cn1cc(Br)cc1C(=O)NC1CCCC1N1CCC(O)C1"
+    ]
+  },
+  {
+    "source_row": 367384,
+    "key": "IQDIPDHSJRYJIK",
+    "formulas": [
+      "C18H21N3O4",
+      "C16H20F3N3O2",
+      "C15H25N3O4S"
+    ],
+    "truth_formula": "C18H21N3O4",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "COc1cccc(N2CCN(C(=O)c3c[nH]c(=O)cc3OC)CC2)c1"
+    ]
+  },
+  {
+    "source_row": 2502418,
+    "key": "INUXWFRRIHHHCL",
+    "formulas": [
+      "C41H82NO10P",
+      "C48H77NO7",
+      "C41H81NO12"
+    ],
+    "truth_formula": "C41H82NO10P",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 543651,
+    "key": "MHWROHGGTAIXGH",
+    "formulas": [
+      "C14H14N6",
+      "C13H18N2O4",
+      "C13H19ClN4"
+    ],
+    "truth_formula": "C14H14N6",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "Cc1cc(CNc2ncccn2)ccc1-n1cncn1"
+    ]
+  },
+  {
+    "source_row": 635942,
+    "key": "OGGBSAJXFSZUPW",
+    "formulas": [
+      "C16H22N2O3S",
+      "C14H16F2N6O",
+      "C19H18N2O3"
+    ],
+    "truth_formula": "C16H22N2O3S",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "O=C(Nc1cccc(S(=O)(=O)N2CCCCC2)c1)C1CCC1"
+    ]
+  },
+  {
+    "source_row": 2409476,
+    "key": "UFKTZIXVYHGAES",
+    "formulas": [
+      "C13H24N2OS",
+      "C18H21F",
+      "C10H20N6O2"
+    ],
+    "truth_formula": "C16H20N2O",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 2142626,
+    "key": "AEDDIBAIWPIIBD",
+    "formulas": [
+      "C19H18O11",
+      "C20H19ClO8",
+      "C20H20Cl2N2O4"
+    ],
+    "truth_formula": "C19H18O11",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "O=c1c2cc(O)c(O)cc2oc2cc(O)c(C3OC(CO)C(O)C(O)C3O)c(O)c12"
+    ]
+  },
+  {
+    "source_row": 994637,
+    "key": "WNSNWIWUNAIFQF",
+    "formulas": [
+      "C13H26N4O4S",
+      "C16H22N4O4",
+      "C18H23FN2O3"
+    ],
+    "truth_formula": "C13H26N4O4S",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 2,
+    "top_25": [
+      "CCN(CCCNC(=O)N1CCC(C(N)=O)CC1)S(C)(=O)=O",
+      "CCN(CCCNC(N)=O)S(C)(=O)=O.O=C1C2CCN1CC2"
+    ]
+  },
+  {
+    "source_row": 1472142,
+    "key": "YCBRTSYWJMECAH",
+    "formulas": [
+      "C26H55P",
+      "C25H51FN2",
+      "C22H50N6"
+    ],
+    "truth_formula": "C26H56P+",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 496138,
+    "key": "LICZFQPHOLOIIG",
+    "formulas": [
+      "C19H18F3N3O2",
+      "C22H17F2N3O",
+      "C16H19F4N3O3"
+    ],
+    "truth_formula": "C19H18F3N3O2",
+    "rank": 2,
+    "draws": 36,
+    "candidates": 2,
+    "top_25": [
+      "CC(=O)Nc1ccc(NC2CCN(c3ccccc3)C2=O)cc1C(F)(F)F",
+      "CC(=O)Nc1ccc(NC2CCN(c3ccccc3)C2=O)c(C(F)(F)F)c1"
+    ]
+  },
+  {
+    "source_row": 471808,
+    "key": "KVBXAZVWHFNKSJ",
+    "formulas": [
+      "C13H13F4N3O",
+      "C16H12F3N3",
+      "C13H16F3N3S"
+    ],
+    "truth_formula": "C13H13F4N3O",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CC(C)(CC(=O)Nc1[nH]nc2cc(F)ccc12)C(F)(F)F"
+    ]
+  },
+  {
+    "source_row": 2496796,
+    "key": "FYJGEHHLYUAEHD",
+    "formulas": [
+      "C44H77O10P",
+      "C44H76O12",
+      "C41H81O10PS"
+    ],
+    "truth_formula": "C44H77O10P",
+    "rank": null,
+    "draws": 36,
+    "candidates": 3,
+    "top_25": [
+      "CCCCCC=CCC=CCC=CCCCCCCC(=O)OCC(COP(=O)(O)OCC(O)CO)OC(=O)CCCCCCCC=CCC=CCCCCC",
+      "CCCCCC=CCC=CCC=CCCCCCCCC(=O)OCC(COP(=O)(O)OCC(O)CO)OC(=O)CCCCCCC=CCC=CCCCCC",
+      "CCCCCC=CCC=CCC=CCCCCCCCCC(=O)OCC(COP(=O)(O)OCC(O)CO)OC(=O)CCCCCC=CCC=CCCCCC"
+    ]
+  },
+  {
+    "source_row": 1208984,
+    "key": "GRJLXWBXDGYECL",
+    "formulas": [
+      "C18H22N4O2",
+      "C17H27ClN2O2",
+      "C17H26O6"
+    ],
+    "truth_formula": "C18H22N4O2",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "Cc1cccc(-c2nc(C(=O)N3CC(=O)N(C)C(C)C3)c(C)[nH]2)c1"
+    ]
+  },
+  {
+    "source_row": 718586,
+    "key": "PZFNQEUKYGCNBU",
+    "formulas": [
+      "C18H20N4O2",
+      "C15H21FN4O3",
+      "C17H25ClN2O2"
+    ],
+    "truth_formula": "C18H20N4O2",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "Cc1noc(C2(C)CCN(C(=O)c3cccc4cc[nH]c34)CC2)n1"
+    ]
+  },
+  {
+    "source_row": 2089550,
+    "key": "XQUGJIFOYBNDBQ",
+    "formulas": [
+      "C18H28O3",
+      "C14H24N6O",
+      "C15H29FO4"
+    ],
+    "truth_formula": "C18H28O3",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CC1C=CC2CCCCC2C1CCC1CC(O)CC(=O)O1"
+    ]
+  },
+  {
+    "source_row": 554440,
+    "key": "MNSHCAUDSAYQBT",
+    "formulas": [
+      "C15H17ClN2O3S",
+      "C13H16N4O3S2",
+      "C12H18ClFN2O4S"
+    ],
+    "truth_formula": "C15H17ClN2O3S",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CCCCC(Sc1nnc(-c2ccccc2Cl)o1)C(=O)OC"
+    ]
+  },
+  {
+    "source_row": 1020852,
+    "key": "XBZKNHCENZEQFR",
+    "formulas": [
+      "C16H25NO3S",
+      "C13H26FNO4S",
+      "C16H27NOP2"
+    ],
+    "truth_formula": "C16H25NO3S",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 2,
+    "top_25": [
+      "Cc1cc(C)cc(C(C)NC(=O)CS(=O)(=O)CC(C)C)c1",
+      "Cc1cc(C)cc(C(C)(C)CNC(=O)CP(C)(C)=P)c1"
+    ]
+  },
+  {
+    "source_row": 126438,
+    "key": "CPIWUHSTLNKLHE",
+    "formulas": [
+      "C15H23FN2O2S",
+      "C12H24F2N2O3S",
+      "C18H19FN2O2"
+    ],
+    "truth_formula": "C15H23FN2O2S",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 2,
+    "top_25": [
+      "CCN1CCCN(S(=O)(=O)Cc2cccc(F)c2)C(C)C1",
+      "CCN1CCCN(S(=O)(=O)Cc2ccc(F)cc2)C(C)C1"
+    ]
+  },
+  {
+    "source_row": 891467,
+    "key": "UJTPJCHFZXXYSM",
+    "formulas": [
+      "C16H11N3O2S2",
+      "C18H12ClNO2S",
+      "C13H15N3O2S3"
+    ],
+    "truth_formula": "C16H11N3O2S2",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "COc1ccc(-c2cc3[nH]c(-c4nccs4)nc(=O)c3s2)cc1"
+    ]
+  },
+  {
+    "source_row": 2504709,
+    "key": "JOFTYVPERBCMPJ",
+    "formulas": [
+      "C19H14O5",
+      "C17H13F3O3",
+      "C14H15ClN4O3"
+    ],
+    "truth_formula": "C19H14O5",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "COC(=O)C(=C1OC(=O)C(c2ccccc2)C1=O)c1ccccc1"
+    ]
+  },
+  {
+    "source_row": 1918991,
+    "key": "IMVWGCIUSSJUAA",
+    "formulas": [
+      "C14H10N4O5",
+      "C13H15ClN2O5",
+      "C11H11FN4O6"
+    ],
+    "truth_formula": "C14H10N4O5",
+    "rank": null,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "O=Nn1cc(O)[nH]c1=O.OCC1OC1N=Cc1ccc(F)o1"
+    ]
+  },
+  {
+    "source_row": 2298873,
+    "key": "LVRFTAZAXQPQHI",
+    "formulas": [
+      "C4H4O5",
+      "C5H8S2",
+      "C4H5ClN2O"
+    ],
+    "truth_formula": "C6H12O3",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 434058,
+    "key": "KAVGGKMPMRLKBM",
+    "formulas": [
+      "C13H16N2O2S",
+      "C13H13FN2O3",
+      "C9H16N2O7"
+    ],
+    "truth_formula": "C13H16N2O2S",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "Cc1coc(C)c1C(=O)NC(C)(C)c1nccs1"
+    ]
+  },
+  {
+    "source_row": 1079531,
+    "key": "YJJSMOIJNUEVLL",
+    "formulas": [
+      "C15H20N2O2",
+      "C12H21FN2O3",
+      "C12H24N2O2S"
+    ],
+    "truth_formula": "C15H20N2O2",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 1179821,
+    "key": "COHUFMBRBUPZPA",
+    "formulas": [
+      "C18H23NO6",
+      "C16H22F3NO4",
+      "C15H24FNO7"
+    ],
+    "truth_formula": "C18H23NO6",
+    "rank": null,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CC=C1CC2=CC[N+]3([O-])CCC4OC(=O)C(C)(OC43C1CO)C2C=O"
+    ]
+  },
+  {
+    "source_row": 2190168,
+    "key": "DOFJNFPSMUCECH",
+    "formulas": [
+      "C20H20O8",
+      "C13H24O13",
+      "C18H20N4O4S"
+    ],
+    "truth_formula": "C20H20O8",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 197208,
+    "key": "FCASANQBGCTFCC",
+    "formulas": [
+      "C18H18N4O2",
+      "C17H23ClN2O2",
+      "C15H19FN4O3"
+    ],
+    "truth_formula": "C18H18N4O2",
+    "rank": 2,
+    "draws": 36,
+    "candidates": 3,
+    "top_25": [
+      "N#Cc1cccc(CCNC(=O)NCc2cccc(C(N)=O)c2)c1",
+      "N#Cc1ccc(CNC(=O)NCCc2cccc(C(N)=O)c2)cc1",
+      "N#Cc1cccc(CCN(Cc2cccc(C(N)=O)c2)C(N)=O)c1"
+    ]
+  },
+  {
+    "source_row": 1154064,
+    "key": "ZYRLYKIMCHWPTB",
+    "formulas": [
+      "C19H26N4O2",
+      "C18H30O6",
+      "C16H27FN4O3"
+    ],
+    "truth_formula": "C19H26N4O2",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 1229997,
+    "key": "IYGKIJUHLXBVCF",
+    "formulas": [
+      "C28H36O7",
+      "C26H35F3O5",
+      "C25H40O7S"
+    ],
+    "truth_formula": "C28H36O7",
+    "rank": null,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CC(=O)OC1CC2C3(C)CCC(C(=O)O)C(C)(C)C3CC(O)C2(C)C23OC12C=CC3c1ccoc1"
+    ]
+  },
+  {
+    "source_row": 2399820,
+    "key": "STKUCSFEBXPTAY",
+    "formulas": [
+      "C31H42O17",
+      "C38H38O12",
+      "C32H38N4O13"
+    ],
+    "truth_formula": "C31H42O17",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 2,
+    "top_25": [
+      "CC=C1C(OC2OC(CO)C(O)C(O)C2O)OC=C(C(=O)OC)C1CC(=O)OCC1OC(OCCc2ccc(O)cc2)C(O)C(O)C1O",
+      "CC=C1C(OC2OC(COC)C(O)C(O)C2O)OC=C(C(=O)OC)C1CC(=O)OCCc1ccc(O)cc1.OC1C2OC(O2)C(O)C1O"
+    ]
+  },
+  {
+    "source_row": 1157915,
+    "key": "AEHJMNVBLRLZKK",
+    "formulas": [
+      "C18H14Cl4F3NO3",
+      "C16H13Cl3F3N3O3S",
+      "C19H9Cl3F3N3O3"
+    ],
+    "truth_formula": "C18H14Cl4F3NO3",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 2488238,
+    "key": "AIHLFBCFZUPLMI",
+    "formulas": [
+      "C26H26N3O10P",
+      "C21H26N5O12P",
+      "C25H31ClNO10P"
+    ],
+    "truth_formula": "C26H26N3O10P",
+    "rank": null,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "Nc1ccccc1C(=O)OCC1OC(n2ccc3ccccc32)C(OP(=O)(O)O)C(OC(=O)c2ccc[nH]2)C1O"
+    ]
+  },
+  {
+    "source_row": 1663176,
+    "key": "CHMLCXSRTYZTHV",
+    "formulas": [
+      "C14H20FN3O3S",
+      "C17H19N3O2S",
+      "C15H13F2N7"
+    ],
+    "truth_formula": "C14H20FN3O3S",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 1348966,
+    "key": "WWEDBAHOPWNDRR",
+    "formulas": [
+      "C32H45NO6",
+      "C29H49NO6S",
+      "C27H45N3O8"
+    ],
+    "truth_formula": "C29H48O9",
+    "rank": null,
+    "draws": 36,
+    "candidates": 0,
+    "top_25": []
+  },
+  {
+    "source_row": 2028219,
+    "key": "UUZCDECNMLERSA",
+    "formulas": [
+      "C22H21NO6",
+      "C19H22FNO7",
+      "C19H25NO6S"
+    ],
+    "truth_formula": "C22H21NO6",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "COc1ccc2c(C)c(CCC(=O)NC(C(=O)O)c3ccccc3)c(=O)oc2c1"
+    ]
+  },
+  {
+    "source_row": 536681,
+    "key": "MECCSUDRJLTBJQ",
+    "formulas": [
+      "C23H33N5O",
+      "C22H37NO5",
+      "C20H34FN5O2"
+    ],
+    "truth_formula": "C23H33N5O",
+    "rank": null,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CN(CCC1CCC(N)C1)C(=O)NCC1(C)Cc2cnn(-c3ccccc3)c2C1"
+    ]
+  },
+  {
+    "source_row": 678534,
+    "key": "PDDVNLYRNMSXJZ",
+    "formulas": [
+      "C16H21N7O",
+      "C20H25NO3",
+      "C15H25N3O5"
+    ],
+    "truth_formula": "C16H21N7O",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "Cn1nncc1C(=O)N1CC(c2n[nH]c(C3CC3)n2)C(C2CC2)C1"
+    ]
+  },
+  {
+    "source_row": 1021146,
+    "key": "XCDJOSHCANYMQP",
+    "formulas": [
+      "C18H27N5O2",
+      "C17H31NO6",
+      "C15H31N5O2S"
+    ],
+    "truth_formula": "C18H27N5O2",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "CC(C)(C)n1cc(C#N)cc1NC(=O)NCCN1CCCCCC1=O"
+    ]
+  },
+  {
+    "source_row": 659780,
+    "key": "OSYWWZDWOZKPCV",
+    "formulas": [
+      "C13H15N7",
+      "C12H20ClN5",
+      "C10H16FN7O"
+    ],
+    "truth_formula": "C13H15N7",
+    "rank": 1,
+    "draws": 36,
+    "candidates": 1,
+    "top_25": [
+      "Cn1cc(CNc2ncnc3c2ncn3C2CC2)cn1"
+    ]
+  }
+]

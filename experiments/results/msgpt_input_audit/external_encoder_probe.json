@@ -1,0 +1,35 @@
+{
+  "checkpoint": "abrilrisso/massspecgym-reconstructor-focal",
+  "molecules": 100,
+  "threshold": 0.5,
+  "overall": {
+    "tanimoto": 0.11018854263534561,
+    "precision": 0.761233662848841,
+    "recall": 0.11758424999419115,
+    "mean_predicted_active": 8.54,
+    "mean_true_active": 46.32,
+    "mean_true_positive": 5.52,
+    "mean_extra": 3.02,
+    "mean_missing": 40.8
+  },
+  "positive": {
+    "tanimoto": 0.11365155961187173,
+    "precision": 0.7524877104808646,
+    "recall": 0.12182225954471315,
+    "mean_predicted_active": 8.960526315789474,
+    "mean_true_active": 45.96052631578947,
+    "mean_true_positive": 5.776315789473684,
+    "mean_extra": 3.1842105263157894,
+    "mean_missing": 40.18421052631579
+  },
+  "negative": {
+    "tanimoto": 0.09922232220967948,
+    "precision": 0.7889291786807667,
+    "recall": 0.10416388641753811,
+    "mean_predicted_active": 7.208333333333333,
+    "mean_true_active": 47.458333333333336,
+    "mean_true_positive": 4.708333333333333,
+    "mean_extra": 2.5,
+    "mean_missing": 42.75
+  }
+}

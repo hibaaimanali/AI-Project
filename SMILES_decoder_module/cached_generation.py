@@ -45,6 +45,26 @@ def _encode_compact_condition(model, fingerprint, formula_vec):
     return context, torch.cat((mask, torch.ones_like(formula[:, :, 0], dtype=torch.bool)), dim=1)
 
 
+def encode_soft_condition(model, probabilities, formula_vec):
+    """Keep the strongest bits individually and pool uncertainty across all bits."""
+    encoder = model.fp_encoder
+    values, indices = probabilities.topk(min(64, encoder.max_active_bits), dim=1)
+    bit_tokens = encoder.combine(torch.cat((encoder.bit_embedding(indices),
+                                            encoder.value_proj(values.unsqueeze(-1))), dim=-1))
+    groups = 16
+    weights = probabilities.reshape(len(probabilities), -1, groups)
+    embeddings = encoder.bit_embedding.weight.reshape(-1, groups, encoder.d_model)
+    summaries = torch.einsum("bcg,cgd->bgd", weights, embeddings)
+    totals = weights.sum(dim=1)
+    summaries = summaries / totals.clamp_min(1e-6).unsqueeze(-1)
+    summary_tokens = encoder.combine(torch.cat((summaries, encoder.value_proj(totals.clamp(max=1).unsqueeze(-1))), dim=-1))
+    embedded = torch.cat((bit_tokens, summary_tokens), dim=1)
+    embedded = encoder.norm(encoder.self_attn(embedded))
+    formula = model.formula_encoder(formula_vec)
+    context = model.context_proj(torch.cat((embedded, formula), dim=1))
+    return context, torch.ones(context.shape[:2], dtype=torch.bool, device=context.device)
+
+
 def _sample_full_vocabulary(logits):
     cutoff = torch.topk(logits, 50).values[..., -1:]
     logits = logits.masked_fill(logits < cutoff, float("-inf"))
@@ -157,14 +177,16 @@ class GraphedDecodeStep:
 
 
 class CachedGeneration:
-    def __init__(self, model, backend, *, cuda_graph=False, graph_batch_size=None, prefix_attention=False):
+    def __init__(self, model, backend, *, cuda_graph=False, graph_batch_size=None, prefix_attention=False,
+                 soft_fingerprints=False, cast_graph_weights=True):
         self.model = model
         self.cuda_graph = cuda_graph
         self.prefix_attention = prefix_attention
         self.graph_batch_size = graph_batch_size
+        self.soft_fingerprints = soft_fingerprints
         self.graphed_step = None
         self.graph_shape = None
-        if cuda_graph:
+        if cuda_graph and cast_graph_weights:
             # Keep the matrix weights in FP16 so graph replay skips autocast copies.
             # The positional embedding keeps the residual stream in FP32.
             for module in (model.gpt2, model.cross_attn_layers):
@@ -192,7 +214,9 @@ class CachedGeneration:
             fingerprint = torch.cat((fingerprint, fingerprint[:1].expand(pad, -1)))
             formula_vec = torch.cat((formula_vec, formula_vec[:1].expand(pad, -1)))
         with torch.autocast("cuda", enabled=False):
-            if self.cuda_graph:
+            if self.soft_fingerprints:
+                context, context_mask = encode_soft_condition(model, fingerprint.float(), formula_vec.float())
+            elif self.cuda_graph:
                 context, context_mask = _encode_compact_condition(model, fingerprint.float(), formula_vec.float())
             else:
                 context, context_mask = model.encode_condition(fingerprint.float(), formula_vec.float())

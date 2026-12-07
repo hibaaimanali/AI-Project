@@ -41,10 +41,10 @@ def _cosine(query, reference):
             cosine += product
             used_query.add(i)
             used_ref.add(j)
-    return min(cosine, 1.0), len(used_query)
+    return float(min(cosine, 1.0)), len(used_query)
 
 
-def spectral_matches(training, queries, *, skip_identical=False):
+def spectral_matches(training, queries, *, skip_identical=False, row_indices=None):
     """Keep the best reference match per query spectrum and training connectivity."""
     groups = defaultdict(list)
     for molecule, rows in queries.items():
@@ -63,7 +63,13 @@ def spectral_matches(training, queries, *, skip_identical=False):
     columns = ["adduct", "precursor_mz", "inchikey14", "normalized_smiles",
                "ms2_mzs", "ms2_normalized_intensities"]
     with pq.ParquetFile(training) as source:
-        for batch in source.iter_batches(batch_size=32768, columns=columns):
+        batches = source.iter_batches(batch_size=32768, columns=columns)
+        if row_indices is not None:
+            from .finetune_data import _project_rows
+
+            batches = (batch for table in _project_rows(training, row_indices, columns)
+                       for batch in table.to_batches(max_chunksize=32768))
+        for batch in batches:
             adducts = batch.column(0).to_numpy(zero_copy_only=False)
             precursors = batch.column(1).to_numpy(zero_copy_only=False)
             for adduct, query_masses in masses.items():

@@ -1,0 +1,1288 @@
+[
+  {
+    "source_row": 52403,
+    "truth": "C17H21N3O2",
+    "adduct": "[2M+Na]+",
+    "formulas": [
+      "C17H21N3O2",
+      "C14H22FN3O3",
+      "C14H25N3O2S",
+      "C22H21N",
+      "C13H17N9"
+    ],
+    "effective_adduct": "[2M+Na]+"
+  },
+  {
+    "source_row": 89974,
+    "truth": "C11H15N3O2S2",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C11H15N3O2S2",
+      "C13H16ClNO2S",
+      "C9H20NO3PS2",
+      "C8H16NO8P",
+      "C9H12N5O4P"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 103559,
+    "truth": "C19H15FN4O",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C19H15FN4O",
+      "C16H16F2N4O2",
+      "C18H20ClFN2O",
+      "C16H19FN4OS",
+      "C20H19N2OP"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 126438,
+    "truth": "C15H23FN2O2S",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C15H23FN2O2S",
+      "C12H24F2N2O3S",
+      "C18H19FN2O2",
+      "C18H22N2OS",
+      "C13H17F3N6"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 191158,
+    "truth": "C19H22N2O2",
+    "adduct": "[2M+Na]+",
+    "formulas": [
+      "C19H22N2O2",
+      "C16H23FN2O3",
+      "C14H22N4O4",
+      "C15H18N8",
+      "C16H26N2O2S"
+    ],
+    "effective_adduct": "[2M+Na]+"
+  },
+  {
+    "source_row": 195040,
+    "truth": "C14H15F2N5O2",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C14H15F2N5O2",
+      "C17H14FN5O",
+      "C11H16F3N5O3",
+      "C16H18FNO5",
+      "C14H20F3NO2S"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 197208,
+    "truth": "C18H18N4O2",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C18H18N4O2",
+      "C17H23ClN2O2",
+      "C15H19FN4O3",
+      "C23H18N2",
+      "C17H22O6"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 236630,
+    "truth": "C13H15N3O4S",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C13H15N3O4S",
+      "C18H15NO2S",
+      "C15H16FNO3S",
+      "C10H16FN3O5S",
+      "C13H13ClFN5O"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 273643,
+    "truth": "C15H21NO4S",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C15H21NO4S",
+      "C18H17NO4",
+      "C16H14FN5O",
+      "C15H18FNO5",
+      "C13H15F2N5O2"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 285469,
+    "truth": "C17H16N2O3S",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C17H16N2O3S",
+      "C14H17FN2O4S",
+      "C17H13FN2O4",
+      "C14H20N2O3S2",
+      "C14H14F2N2O5"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 297918,
+    "truth": "C13H19N3O3S",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C13H19N3O3S",
+      "C15H20ClNO3",
+      "C16H15N3O3",
+      "C14H20NO4P",
+      "C18H19NOS"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 329678,
+    "truth": "C15H24N4O",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C15H24N4O",
+      "C13H29N2O2P",
+      "C12H25FN4O2",
+      "C14H28O5",
+      "C14H29ClN2O"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 331654,
+    "truth": "C15H22BrN3O2",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C15H22BrN3O2",
+      "C14H27BrClNO2",
+      "C17H23BrFNO",
+      "C20H22BrN",
+      "C13H23Cl2N3O2S"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 344276,
+    "truth": "C17H23N3O2",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C17H23N3O2",
+      "C14H24FN3O3",
+      "C22H23N",
+      "C16H28ClNO2",
+      "C13H19N9"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 367384,
+    "truth": "C18H21N3O4",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C18H21N3O4",
+      "C16H20F3N3O2",
+      "C15H25N3O4S",
+      "C15H22FN3O5",
+      "C13H21N5O6"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 434058,
+    "truth": "C13H16N2O2S",
+    "adduct": "[2M+Na]+",
+    "formulas": [
+      "C13H16N2O2S",
+      "C13H13FN2O3",
+      "C9H16N2O7",
+      "C10H17FN2O3S",
+      "C11H10F2N6"
+    ],
+    "effective_adduct": "[2M+Na]+"
+  },
+  {
+    "source_row": 471808,
+    "truth": "C13H13F4N3O",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C13H13F4N3O",
+      "C16H12F3N3",
+      "C13H16F3N3S",
+      "C15H14FN3O3",
+      "C11H10FN9O"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 496138,
+    "truth": "C19H18F3N3O2",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C19H18F3N3O2",
+      "C22H17F2N3O",
+      "C16H19F4N3O3",
+      "C19H21F2N3OS",
+      "C17H17F6N3"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 520409,
+    "truth": "C13H16N2O3S",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C13H16N2O3S",
+      "C15H17ClO3",
+      "C14H17O4P",
+      "C10H17FN2O4S",
+      "C21H12O"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 536681,
+    "truth": "C23H33N5O",
+    "adduct": "[2M+H]+",
+    "formulas": [
+      "C23H33N5O",
+      "C22H37NO5",
+      "C20H34FN5O2",
+      "C18H33N7O3",
+      "C20H37N5OS"
+    ],
+    "effective_adduct": "[2M+H]+"
+  },
+  {
+    "source_row": 543651,
+    "truth": "C14H14N6",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C14H14N6",
+      "C13H18N2O4",
+      "C13H19ClN4",
+      "C11H15FN6O",
+      "C18H18O2"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 554440,
+    "truth": "C15H17ClN2O3S",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C15H17ClN2O3S",
+      "C13H16N4O3S2",
+      "C12H18ClFN2O4S",
+      "C15H14ClFN2O4",
+      "C12H20O7S2"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 632440,
+    "truth": "C15H17N3O3S2",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C15H17N3O3S2",
+      "C17H18ClNO3S",
+      "C15H14FN3O4S",
+      "C12H15F2N3O5S",
+      "C13H16F3N3OS2"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 635942,
+    "truth": "C16H22N2O3S",
+    "adduct": "[M-H]-",
+    "formulas": [
+      "C16H22N2O3S",
+      "C14H16F2N6O",
+      "C19H18N2O3",
+      "C17H15FN6",
+      "C18H19N4P"
+    ],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 657341,
+    "truth": "C19H19NO3",
+    "adduct": "[2M+H]+",
+    "formulas": [
+      "C19H19NO3",
+      "C16H20FNO4",
+      "C15H15N7O",
+      "C14H20ClN5O",
+      "C16H23NO3S"
+    ],
+    "effective_adduct": "[2M+H]+"
+  },
+  {
+    "source_row": 659780,
+    "truth": "C13H15N7",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C13H15N7",
+      "C12H20ClN5",
+      "C10H16FN7O",
+      "C12H19N3O4",
+      "C10H19N7S"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 665011,
+    "truth": "C16H19N3O2",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C16H19N3O2",
+      "C13H20FN3O3",
+      "C13H23N3O2S",
+      "C15H24ClNO2",
+      "C11H20ClN7"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 678534,
+    "truth": "C16H21N7O",
+    "adduct": "[2M-H]-",
+    "formulas": [
+      "C16H21N7O",
+      "C20H25NO3",
+      "C15H25N3O5",
+      "C15H26ClN5O",
+      "C18H24F3NO"
+    ],
+    "effective_adduct": "[2M-H]-"
+  },
+  {
+    "source_row": 685341,
+    "truth": "C13H19N3O3",
+    "adduct": "[2M-H]-",
+    "formulas": [
+      "C13H19N3O3",
+      "C12H24ClNO3",
+      "C11H16FN7",
+      "C10H20FN3O4",
+      "C11H24NO4P"
+    ],
+    "effective_adduct": "[2M-H]-"
+  },
+  {
+    "source_row": 690931,
+    "truth": "C20H29N3O3",
+    "adduct": "[2M+Na]+",
+    "formulas": [
+      "C20H29N3O3",
+      "C17H33N3O3S",
+      "C18H28F3N3O",
+      "C17H30FN3O4",
+      "C18H26FN7"
+    ],
+    "effective_adduct": "[2M+Na]+"
+  },
+  {
+    "source_row": 718586,
+    "truth": "C18H20N4O2",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C18H20N4O2",
+      "C15H21FN4O3",
+      "C17H25ClN2O2",
+      "C13H20N6O4",
+      "C15H24N4O2S"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 732281,
+    "truth": "C17H18N4O3",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C17H18N4O3",
+      "C15H17F3N4O",
+      "C14H19FN4O4",
+      "C22H18N2O",
+      "C13H14N10O"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 796663,
+    "truth": "C18H24N4O2",
+    "adduct": "[2M+Na]+",
+    "formulas": [
+      "C18H24N4O2",
+      "C23H24N2",
+      "C17H28O6",
+      "C15H25FN4O3",
+      "C14H20N10"
+    ],
+    "effective_adduct": "[2M+Na]+"
+  },
+  {
+    "source_row": 891467,
+    "truth": "C16H11N3O2S2",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C16H11N3O2S2",
+      "C18H12ClNO2S",
+      "C13H15N3O2S3",
+      "C13H12FN3O3S2",
+      "C15H16ClNO2S2"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 994637,
+    "truth": "C13H26N4O4S",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C13H26N4O4S",
+      "C16H22N4O4",
+      "C18H23FN2O3",
+      "C21H22N2O2",
+      "C18H26N2O2S"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1020852,
+    "truth": "C16H25NO3S",
+    "adduct": "[M-H]-",
+    "formulas": [
+      "C16H25NO3S",
+      "C13H26FNO4S",
+      "C16H27NOP2",
+      "C13H29NO3S2",
+      "C10H28N5P3"
+    ],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 1021146,
+    "truth": "C18H27N5O2",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C18H27N5O2",
+      "C17H31NO6",
+      "C15H31N5O2S",
+      "C17H32ClN3O2",
+      "C23H27N3"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1041009,
+    "truth": "C16H21N3O2",
+    "adduct": "[2M+Na]+",
+    "formulas": [
+      "C16H21N3O2",
+      "C13H22FN3O3",
+      "C13H25N3O2S",
+      "C21H21N",
+      "C12H17N9"
+    ],
+    "effective_adduct": "[2M+Na]+"
+  },
+  {
+    "source_row": 1042674,
+    "truth": "C17H19FN2O",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C17H19FN2O",
+      "C14H20F2N2O2",
+      "C20H18N2",
+      "C17H22N2S",
+      "C14H23FN2OS"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1049032,
+    "truth": "C17H25F2N3O",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C17H25F2N3O",
+      "C14H26F3N3O2",
+      "C20H24FN3",
+      "C18H29FNOP",
+      "C17H28FN3S"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1057950,
+    "truth": "C11H9N7O",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C11H9N7O",
+      "C10H13N3O5",
+      "C10H14ClN5O",
+      "C15H13NO3",
+      "C8H18NO6P"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1075909,
+    "truth": "C21H25N3O2",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C21H25N3O2",
+      "C16H25N5O4",
+      "C18H26FN3O3",
+      "C18H29N3O2S",
+      "C17H21N9"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1079531,
+    "truth": "C15H20N2O2",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C15H20N2O2",
+      "C12H21FN2O3",
+      "C12H24N2O2S",
+      "C11H16N8",
+      "C10H21ClN6"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1107962,
+    "truth": "C15H14F2N2O4S",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C15H14F2N2O4S",
+      "C12H15F3N2O5S",
+      "C18H13FN2O3S",
+      "C15H11F3N2O5",
+      "C13H13F5N2O2S"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1154064,
+    "truth": "C19H26N4O2",
+    "adduct": "[2M+H]+",
+    "formulas": [
+      "C19H26N4O2",
+      "C18H30O6",
+      "C16H27FN4O3",
+      "C24H26N2",
+      "C16H30N4O2S"
+    ],
+    "effective_adduct": "[2M+H]+"
+  },
+  {
+    "source_row": 1157915,
+    "truth": "C18H14Cl4F3NO3",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C18H14Cl4F3NO3",
+      "C16H13Cl3F3N3O3S",
+      "C19H9Cl3F3N3O3",
+      "C21H13Cl4F2NO2",
+      "C19H12Cl3F2N3O2S"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1179821,
+    "truth": "C18H23NO6",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C18H23NO6",
+      "C16H22F3NO4",
+      "C15H24FNO7",
+      "C19H21F2NO3",
+      "C19H24FNO2S"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1183182,
+    "truth": "C35H50N2O5",
+    "adduct": "[2M+H]+",
+    "formulas": [
+      "C35H50N2O5",
+      "C30H50N4O7",
+      "C32H54N2O5S",
+      "C32H51FN2O6",
+      "C40H50O3"
+    ],
+    "effective_adduct": "[2M+H]+"
+  },
+  {
+    "source_row": 1208984,
+    "truth": "C18H22N4O2",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C18H22N4O2",
+      "C17H27ClN2O2",
+      "C17H26O6",
+      "C15H23FN4O3",
+      "C23H22N2"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1209748,
+    "truth": "C17H16F3N3O5S",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C17H16F3N3O5S",
+      "C16H19Cl2N5O5",
+      "C21H18ClNO7",
+      "C18H26BrNO4S",
+      "C21H22BrNO4"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1229997,
+    "truth": "C28H36O7",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C28H36O7",
+      "C26H35F3O5",
+      "C25H40O7S",
+      "C25H37FO8",
+      "C21H41O10P"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1245861,
+    "truth": "C17H16N2O2",
+    "adduct": "[M+K]+",
+    "formulas": [
+      "C17H16N2O2",
+      "C16H21ClO2",
+      "C14H17FN2O3",
+      "C15H21O3P",
+      "C12H16N4O4"
+    ],
+    "effective_adduct": "[M+K]+"
+  },
+  {
+    "source_row": 1277019,
+    "truth": "C22H42N2O3",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C22H42N2O3",
+      "C27H42O",
+      "C18H38N8O",
+      "C24H44FP",
+      "C24H43FO2"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1327719,
+    "truth": "C22H29N3O4",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C22H29N3O4",
+      "C20H28F3N3O2",
+      "C17H29N5O6",
+      "C18H25N9O2",
+      "C19H33N3O4S"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1348966,
+    "truth": "C29H48O9",
+    "adduct": "[M-H2O+H]+",
+    "formulas": [
+      "C32H45NO6",
+      "C29H49NO6S",
+      "C27H45N3O8",
+      "C29H46FNO7",
+      "C25H50NO9P"
+    ],
+    "effective_adduct": "[M-H2O+H]+"
+  },
+  {
+    "source_row": 1364404,
+    "truth": "C9H10F3N",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C9H10F3N",
+      "C6H11F4NO",
+      "C7H7N7",
+      "C6H11N3O4",
+      "C8H16NPS"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1415685,
+    "truth": "C7H10O5",
+    "adduct": "[M-H]-",
+    "formulas": [
+      "C7H7ClO3",
+      "C6H7O4P",
+      "C8H2N2O3",
+      "C3H8FO5P",
+      "C5H3FN2O4"
+    ],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 1420008,
+    "truth": "C17H27NO3",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C17H27NO3",
+      "C14H31NO3S",
+      "C14H28FNO4",
+      "C18H25F2N",
+      "C15H26F3NO"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1423412,
+    "truth": "C15H16O10",
+    "adduct": "[M-H]-",
+    "formulas": [
+      "C15H16O10",
+      "C19H16O5S",
+      "C9H17N4O9P",
+      "C11H12N6O8",
+      "C10H16N2O12"
+    ],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 1450875,
+    "truth": "C41H76NO8P",
+    "adduct": "[M-H]-",
+    "formulas": [
+      "C41H76NO8P",
+      "C37H75NO13",
+      "C44H71NO8",
+      "C38H79NO8S2",
+      "C42H80BrNO4"
+    ],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 1461368,
+    "truth": "C45H77O14P",
+    "adduct": "[M-H]-",
+    "formulas": [
+      "C45H77O14P",
+      "C45H76O16",
+      "C49H76O11S",
+      "C41H76O19",
+      "C52H72O11"
+    ],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 1472142,
+    "truth": "C26H56P+",
+    "adduct": "[M]+",
+    "formulas": [
+      "C26H55P",
+      "C23H50N4O",
+      "C22H50N6",
+      "C25H51FN2"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1492943,
+    "truth": "C17H27NO3",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C17H27NO3",
+      "C13H23N7O",
+      "C14H28FNO4",
+      "C12H27N3O5",
+      "C15H26F3NO"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1550997,
+    "truth": "C3H7NO2",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C3H7NO2"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1563533,
+    "truth": "C24H31FO6",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C24H31FO6",
+      "C27H30O5",
+      "C24H34O5S",
+      "C25H29F3O3",
+      "C21H32F2O7"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1602059,
+    "truth": "C19H20O10",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C19H20O10",
+      "C20H16N4O6",
+      "C23H20O5S",
+      "C21H17FN4O2S",
+      "C12H25O13P"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1633363,
+    "truth": "C20H26ClN3O3",
+    "adduct": "[M-H]-",
+    "formulas": [
+      "C20H26ClN3O3",
+      "C17H27ClFN3O4",
+      "C18H25ClF3N3O",
+      "C18H22FN5O4",
+      "C22H27ClFNO2"
+    ],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 1663176,
+    "truth": "C14H20FN3O3S",
+    "adduct": "[M-H]-",
+    "formulas": [
+      "C14H20FN3O3S",
+      "C17H19N3O2S",
+      "C15H13F2N7",
+      "C12H14F3N7O",
+      "C22H16FNO"
+    ],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 1761568,
+    "truth": "C17H18N2O3S",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C17H18N2O3S",
+      "C16H23ClO3S",
+      "C15H23O4PS",
+      "C14H19FN2O4S",
+      "C18H19O4P"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1877680,
+    "truth": "C18H21F3N4O",
+    "adduct": "[M+Cl]-",
+    "formulas": [
+      "C18H21F3N4O",
+      "C20H22N4O3",
+      "C19H26O7",
+      "C15H22N6O5",
+      "C20H24F2O4"
+    ],
+    "effective_adduct": "[M+Cl]-"
+  },
+  {
+    "source_row": 1918991,
+    "truth": "C14H10N4O5",
+    "adduct": "[M-H]-",
+    "formulas": [
+      "C14H10N4O5",
+      "C13H15ClN2O5",
+      "C11H11FN4O6",
+      "C11H14ClF3N2O3",
+      "C12H12F2N4O2S"
+    ],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 1983891,
+    "truth": "C9H11F2NO3",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C9H11F2NO3",
+      "C12H13NOS",
+      "C12H10FNO2",
+      "C9H14FNO2S",
+      "C6H12F3NO4"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 1989272,
+    "truth": "C20H15N3O2",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C20H15N3O2",
+      "C19H20ClNO2",
+      "C18H14F3N3",
+      "C17H16FN3O3",
+      "C15H16ClN7"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 2006278,
+    "truth": "C20H23N5",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C20H23N5",
+      "C17H24FN5O",
+      "C19H27NO4",
+      "C19H28ClN3",
+      "C17H27N5S"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 2025843,
+    "truth": "C23H19N3O3S2",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C23H19N3O3S2",
+      "C20H20FN3O4S2",
+      "C20H17F2N3O5S",
+      "C25H20ClNO3S",
+      "C23H16FN3O4S"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 2028219,
+    "truth": "C22H21NO6",
+    "adduct": "[M-H]-",
+    "formulas": [
+      "C22H21NO6",
+      "C19H22FNO7",
+      "C19H25NO6S",
+      "C17H22ClN5O4",
+      "C20H20F3NO4"
+    ],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 2029092,
+    "truth": "C18H16ClN3O",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C18H16ClN3O",
+      "C16H15N5OS",
+      "C16H12FN5O2",
+      "C15H17ClFN3O2",
+      "C15H19NO5S"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 2043531,
+    "truth": "C45H72O16",
+    "adduct": "[M+NH4]+",
+    "formulas": [
+      "C45H72O16",
+      "C45H73O14P",
+      "C38H76O21",
+      "C46H68N4O12",
+      "C52H68O11"
+    ],
+    "effective_adduct": "[M+NH4]+"
+  },
+  {
+    "source_row": 2052548,
+    "truth": "C19H23N5O",
+    "adduct": "[M+Cl]-",
+    "formulas": [
+      "C19H23N5O",
+      "C18H27NO5",
+      "C16H24FN5O2",
+      "C18H28ClN3O",
+      "C15H31NO5S"
+    ],
+    "effective_adduct": "[M+Cl]-"
+  },
+  {
+    "source_row": 2089550,
+    "truth": "C18H28O3",
+    "adduct": "[M+CH2O2-H]-",
+    "formulas": [
+      "C18H28O3",
+      "C14H24N6O",
+      "C15H29FO4",
+      "C15H32O3S",
+      "C16H25FN4"
+    ],
+    "effective_adduct": "[M+CH2O2-H]-"
+  },
+  {
+    "source_row": 2093857,
+    "truth": "C15H19N3O3",
+    "adduct": "[M-H]-",
+    "formulas": [
+      "C15H19N3O3",
+      "C14H24ClNO3",
+      "C13H24NO4P",
+      "C20H19NO",
+      "C12H20FN3O4"
+    ],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 2116798,
+    "truth": "C36H56O12",
+    "adduct": "[M-H]-",
+    "formulas": [
+      "C36H56O12",
+      "C31H56N2O14",
+      "C32H52N6O10",
+      "C37H52N4O8",
+      "C33H60O12S"
+    ],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 2142626,
+    "truth": "C19H18O11",
+    "adduct": "[M+Na]+",
+    "formulas": [
+      "C19H18O11",
+      "C20H19ClO8",
+      "C20H20Cl2N2O4",
+      "C19H22N2O3S3",
+      "C26H14O6"
+    ],
+    "effective_adduct": "[M+Na]+"
+  },
+  {
+    "source_row": 2147082,
+    "truth": "C21H34O4",
+    "adduct": "[M-H]-",
+    "formulas": [],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 2190168,
+    "truth": "C20H20O8",
+    "adduct": "[M+Na]+",
+    "formulas": [
+      "C20H20O8",
+      "C13H24O13",
+      "C18H20N4O4S",
+      "C17H24O8S",
+      "C20H21ClN2O4"
+    ],
+    "effective_adduct": "[M+Na]+"
+  },
+  {
+    "source_row": 2196524,
+    "truth": "C27H46O6",
+    "adduct": "[M-2H2O+H]+",
+    "formulas": [
+      "C27H46O6",
+      "C24H47FO7",
+      "C24H50O6S",
+      "C28H42N4O2",
+      "C23H42N6O4"
+    ],
+    "effective_adduct": "[M-2H2O+H]+"
+  },
+  {
+    "source_row": 2279993,
+    "truth": "C10H15NO",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C5H15N3O3",
+      "C3H12FN7"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 2293848,
+    "truth": "C20H24N2O2",
+    "adduct": "[M+Na]+",
+    "formulas": [
+      "C20H24N2O2",
+      "C15H24N4O4",
+      "C14H28O8",
+      "C16H20N8",
+      "C18H29O3P"
+    ],
+    "effective_adduct": "[M+Na]+"
+  },
+  {
+    "source_row": 2298873,
+    "truth": "C6H12O3",
+    "adduct": "[M-H]-",
+    "formulas": [
+      "C4H4O5",
+      "C5H8S2",
+      "C4H5ClN2O",
+      "C2HFN4O2",
+      "CH4F3N2P"
+    ],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 2319644,
+    "truth": "C22H22O10",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C22H22O10",
+      "C22H23ClN2O6",
+      "C24H19FN4O2S",
+      "C23H21ClF2N2O3",
+      "C26H23ClN2OS"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 2399820,
+    "truth": "C31H42O17",
+    "adduct": "[M+Na]+",
+    "formulas": [
+      "C31H42O17",
+      "C38H38O12",
+      "C32H38N4O13",
+      "C24H46O22",
+      "C35H42O12S"
+    ],
+    "effective_adduct": "[M+Na]+"
+  },
+  {
+    "source_row": 2404485,
+    "truth": "C20H20FNO4",
+    "adduct": "[M-H]-",
+    "formulas": [
+      "C20H20FNO4",
+      "C17H21F2NO5",
+      "C23H19NO3",
+      "C18H19F4NO2",
+      "C17H24FNO4S"
+    ],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 2409476,
+    "truth": "C16H20N2O",
+    "adduct": "[M+H]+",
+    "formulas": [
+      "C13H24N2OS",
+      "C18H21F",
+      "C10H20N6O2",
+      "C6H16N12",
+      "C15H25ClO"
+    ],
+    "effective_adduct": "[M+H]+"
+  },
+  {
+    "source_row": 2448697,
+    "truth": "C44H70O18",
+    "adduct": "[M+Na]+",
+    "formulas": [
+      "C44H70O18",
+      "C51H66O13",
+      "C52H62N4O9",
+      "C47H62N6O11",
+      "C46H66N2O15"
+    ],
+    "effective_adduct": "[M+Na]+"
+  },
+  {
+    "source_row": 2484377,
+    "truth": "C17H12O6",
+    "adduct": "[M+NH4]+",
+    "formulas": [
+      "C17H12O6",
+      "C14H13FO7",
+      "C14H16O6S",
+      "C15H11F3O4",
+      "C12H13ClN4O4"
+    ],
+    "effective_adduct": "[M+NH4]+"
+  },
+  {
+    "source_row": 2488238,
+    "truth": "C26H26N3O10P",
+    "adduct": "[M-H]-",
+    "formulas": [
+      "C26H26N3O10P",
+      "C21H26N5O12P",
+      "C25H31ClNO10P",
+      "C31H26NO8P",
+      "C23H30N3O10PS"
+    ],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 2496796,
+    "truth": "C44H77O10P",
+    "adduct": "[M-H]-",
+    "formulas": [
+      "C44H77O10P",
+      "C44H76O12",
+      "C41H81O10PS",
+      "C51H72O7",
+      "C46H72N2O9"
+    ],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 2502418,
+    "truth": "C41H82NO10P",
+    "adduct": "[M-H]-",
+    "formulas": [
+      "C41H82NO10P",
+      "C48H77NO7",
+      "C41H81NO12",
+      "C45H81NO7S",
+      "C43H77N3O9"
+    ],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 2504709,
+    "truth": "C19H14O5",
+    "adduct": "[M-H]-",
+    "formulas": [
+      "C19H14O5",
+      "C17H13F3O3",
+      "C14H15ClN4O3",
+      "C16H15FO6",
+      "C20H10N4O"
+    ],
+    "effective_adduct": "[M-H]-"
+  },
+  {
+    "source_row": 2517623,
+    "truth": "C57H92O6",
+    "adduct": "[M+NH4]+",
+    "formulas": [
+      "C57H92O6",
+      "C50H97O9P",
+      "C52H92N2O8",
+      "C54H93FO7",
+      "C57H93O4P"
+    ],
+    "effective_adduct": "[M+NH4]+"
+  }
+]

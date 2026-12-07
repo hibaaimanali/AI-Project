@@ -1,0 +1,24 @@
+{
+  "spectra": 100,
+  "annotated_inputs": 100,
+  "scores": {
+    "standalone": {
+      "with_formulas": 100,
+      "correct_at_1": 19,
+      "correct_at_3": 28,
+      "mrr_at_3": 0.2316666666666667
+    },
+    "mist": {
+      "with_formulas": 100,
+      "correct_at_1": 79,
+      "correct_at_3": 86,
+      "mrr_at_3": 0.8216666666666668
+    },
+    "buddy": {
+      "with_formulas": 99,
+      "correct_at_1": 93,
+      "correct_at_3": 93,
+      "mrr_at_3": 0.93
+    }
+  }
+}

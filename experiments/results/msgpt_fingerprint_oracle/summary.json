@@ -1,0 +1,10 @@
+{
+  "molecules": 100,
+  "fingerprint_source": "true structure",
+  "formulas": "inferred BUDDY with saved fallback",
+  "true_formula_in_top_3": 93,
+  "mrr_at_25": 0.85,
+  "exact_at_25": 86,
+  "exact_at_1": 84,
+  "draws": 3600
+}

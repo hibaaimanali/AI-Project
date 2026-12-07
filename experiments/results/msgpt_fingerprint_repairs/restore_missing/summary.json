@@ -1,0 +1,11 @@
+{
+  "molecules": 100,
+  "fingerprint_source": "restore_missing",
+  "formulas": "inferred BUDDY with saved fallback",
+  "true_formula_in_top_3": 93,
+  "mean_active_bits": 55.66,
+  "mrr_at_25": 0.6783333333333332,
+  "exact_at_25": 70,
+  "exact_at_1": 66,
+  "draws": 3600
+}

@@ -1,0 +1,469 @@
+{
+  "groups": {
+    "all": {
+      "molecules": 100,
+      "true_formula_in_top_3": 28,
+      "raw": {
+        "mrr_at_25": 0.0,
+        "exact_at_25": 0,
+        "exact_generated": 0,
+        "exact_at_1": 0,
+        "draws": 2376,
+        "with_candidates": 4
+      },
+      "edited": {
+        "mrr_at_25": 0.01,
+        "exact_at_25": 1,
+        "exact_generated": 1,
+        "exact_at_1": 1,
+        "draws": 2376,
+        "with_candidates": 5
+      },
+      "mist": {
+        "mrr_at_25": 0.01,
+        "exact_at_25": 1,
+        "exact_generated": 1,
+        "exact_at_1": 1,
+        "draws": 3600,
+        "with_candidates": 4
+      },
+      "edited_minus_raw": {
+        "mrr_at_25": 0.01,
+        "bootstrap_95": [
+          0.0,
+          0.03
+        ],
+        "wins": 1,
+        "losses": 0
+      }
+    },
+    "strong": {
+      "molecules": 20,
+      "true_formula_in_top_3": 6,
+      "raw": {
+        "mrr_at_25": 0.0,
+        "exact_at_25": 0,
+        "exact_generated": 0,
+        "exact_at_1": 0,
+        "draws": 720,
+        "with_candidates": 1
+      },
+      "edited": {
+        "mrr_at_25": 0.0,
+        "exact_at_25": 0,
+        "exact_generated": 0,
+        "exact_at_1": 0,
+        "draws": 720,
+        "with_candidates": 2
+      },
+      "mist": {
+        "mrr_at_25": 0.05,
+        "exact_at_25": 1,
+        "exact_generated": 1,
+        "exact_at_1": 1,
+        "draws": 720,
+        "with_candidates": 3
+      },
+      "edited_minus_raw": {
+        "mrr_at_25": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "weak": {
+      "molecules": 80,
+      "true_formula_in_top_3": 22,
+      "raw": {
+        "mrr_at_25": 0.0,
+        "exact_at_25": 0,
+        "exact_generated": 0,
+        "exact_at_1": 0,
+        "draws": 1656,
+        "with_candidates": 3
+      },
+      "edited": {
+        "mrr_at_25": 0.0125,
+        "exact_at_25": 1,
+        "exact_generated": 1,
+        "exact_at_1": 1,
+        "draws": 1656,
+        "with_candidates": 3
+      },
+      "mist": {
+        "mrr_at_25": 0.0,
+        "exact_at_25": 0,
+        "exact_generated": 0,
+        "exact_at_1": 0,
+        "draws": 2880,
+        "with_candidates": 1
+      },
+      "edited_minus_raw": {
+        "mrr_at_25": 0.0125,
+        "bootstrap_95": [
+          0.0,
+          0.0375
+        ],
+        "wins": 1,
+        "losses": 0
+      }
+    },
+    "no_analog": {
+      "molecules": 34,
+      "true_formula_in_top_3": 8,
+      "raw": {
+        "mrr_at_25": 0.0,
+        "exact_at_25": 0,
+        "exact_generated": 0,
+        "exact_at_1": 0,
+        "draws": 0,
+        "with_candidates": 0
+      },
+      "edited": {
+        "mrr_at_25": 0.0,
+        "exact_at_25": 0,
+        "exact_generated": 0,
+        "exact_at_1": 0,
+        "draws": 0,
+        "with_candidates": 0
+      },
+      "mist": {
+        "mrr_at_25": 0.0,
+        "exact_at_25": 0,
+        "exact_generated": 0,
+        "exact_at_1": 0,
+        "draws": 1224,
+        "with_candidates": 1
+      },
+      "edited_minus_raw": {
+        "mrr_at_25": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "weak_with_analog": {
+      "molecules": 46,
+      "true_formula_in_top_3": 14,
+      "raw": {
+        "mrr_at_25": 0.0,
+        "exact_at_25": 0,
+        "exact_generated": 0,
+        "exact_at_1": 0,
+        "draws": 1656,
+        "with_candidates": 3
+      },
+      "edited": {
+        "mrr_at_25": 0.021739130434782608,
+        "exact_at_25": 1,
+        "exact_generated": 1,
+        "exact_at_1": 1,
+        "draws": 1656,
+        "with_candidates": 3
+      },
+      "mist": {
+        "mrr_at_25": 0.0,
+        "exact_at_25": 0,
+        "exact_generated": 0,
+        "exact_at_1": 0,
+        "draws": 1656,
+        "with_candidates": 0
+      },
+      "edited_minus_raw": {
+        "mrr_at_25": 0.021739130434782608,
+        "bootstrap_95": [
+          0.0,
+          0.06521739130434782
+        ],
+        "wins": 1,
+        "losses": 0
+      }
+    },
+    "with_analog": {
+      "molecules": 66,
+      "true_formula_in_top_3": 20,
+      "raw": {
+        "mrr_at_25": 0.0,
+        "exact_at_25": 0,
+        "exact_generated": 0,
+        "exact_at_1": 0,
+        "draws": 2376,
+        "with_candidates": 4
+      },
+      "edited": {
+        "mrr_at_25": 0.015151515151515152,
+        "exact_at_25": 1,
+        "exact_generated": 1,
+        "exact_at_1": 1,
+        "draws": 2376,
+        "with_candidates": 5
+      },
+      "mist": {
+        "mrr_at_25": 0.015151515151515152,
+        "exact_at_25": 1,
+        "exact_generated": 1,
+        "exact_at_1": 1,
+        "draws": 2376,
+        "with_candidates": 3
+      },
+      "edited_minus_raw": {
+        "mrr_at_25": 0.015151515151515152,
+        "bootstrap_95": [
+          0.0,
+          0.045454545454545456
+        ],
+        "wins": 1,
+        "losses": 0
+      }
+    }
+  },
+  "fingerprints": {
+    "raw_pair_tanimoto": 0.13634498417377472,
+    "edited_pair_tanimoto": 0.19505421817302704,
+    "raw_top_neighbor_tanimoto": 0.17520757019519806,
+    "edited_top_neighbor_tanimoto": 0.21286113560199738,
+    "mean_added_bits": 12.004115104675293,
+    "mean_removed_bits": 20.55143928527832,
+    "thresholds": [
+      0.75,
+      0.975
+    ]
+  },
+  "checkpoint": "D:\\Habib\\7th Sem\\AI\\Project\\AI-Project\\spectrum_encoder_module\\artifacts\\msgpt_layer_distill\\kaggle_results\\msgpt_distill\\reduce_33\\student.pt",
+  "seed": 1037,
+  "draws_per_eligible_molecule": 36,
+  "strong_analog": {
+    "min_alignment": 0.55,
+    "min_matched_peaks": 5
+  },
+  "data": {
+    "library": "D:\\Habib\\7th Sem\\AI\\Project\\AI-Project\\spectrum_encoder_module\\artifacts\\peak_group_retrieval\\gnps-library.json",
+    "references": 7558,
+    "excluded_held_out_keys": 6202,
+    "seed": 1037,
+    "train_size": 8000,
+    "test_size": 100,
+    "seconds": 439.4
+  },
+  "training": {
+    "train_pairs": 18540,
+    "train_spectra": 5068,
+    "validation_pairs": 1110,
+    "best_epoch": 11,
+    "history": [
+      {
+        "epoch": 1,
+        "validation_tanimoto": 0.17703084647655487,
+        "thresholds": [
+          0.75,
+          0.95
+        ],
+        "loss": 0.5444796681404114,
+        "seconds": 1.5
+      },
+      {
+        "epoch": 2,
+        "validation_tanimoto": 0.18502691388130188,
+        "thresholds": [
+          0.75,
+          0.975
+        ],
+        "loss": 0.4655817449092865,
+        "seconds": 2.1
+      },
+      {
+        "epoch": 3,
+        "validation_tanimoto": 0.18887749314308167,
+        "thresholds": [
+          0.75,
+          0.975
+        ],
+        "loss": 0.43283700942993164,
+        "seconds": 2.7
+      },
+      {
+        "epoch": 4,
+        "validation_tanimoto": 0.19235949218273163,
+        "thresholds": [
+          0.75,
+          0.975
+        ],
+        "loss": 0.41201677918434143,
+        "seconds": 3.2
+      },
+      {
+        "epoch": 5,
+        "validation_tanimoto": 0.19577419757843018,
+        "thresholds": [
+          0.75,
+          0.975
+        ],
+        "loss": 0.3968733847141266,
+        "seconds": 3.8
+      },
+      {
+        "epoch": 6,
+        "validation_tanimoto": 0.19800978899002075,
+        "thresholds": [
+          0.75,
+          0.975
+        ],
+        "loss": 0.38419225811958313,
+        "seconds": 4.3
+      },
+      {
+        "epoch": 7,
+        "validation_tanimoto": 0.19824542105197906,
+        "thresholds": [
+          0.75,
+          0.975
+        ],
+        "loss": 0.3737371265888214,
+        "seconds": 4.9
+      },
+      {
+        "epoch": 8,
+        "validation_tanimoto": 0.19901923835277557,
+        "thresholds": [
+          0.75,
+          0.975
+        ],
+        "loss": 0.3644826412200928,
+        "seconds": 5.4
+      },
+      {
+        "epoch": 9,
+        "validation_tanimoto": 0.1993914246559143,
+        "thresholds": [
+          0.75,
+          0.975
+        ],
+        "loss": 0.35641345381736755,
+        "seconds": 5.9
+      },
+      {
+        "epoch": 10,
+        "validation_tanimoto": 0.1989901065826416,
+        "thresholds": [
+          0.75,
+          0.975
+        ],
+        "loss": 0.3487330377101898,
+        "seconds": 6.5
+      },
+      {
+        "epoch": 11,
+        "validation_tanimoto": 0.2021094560623169,
+        "thresholds": [
+          0.75,
+          0.975
+        ],
+        "loss": 0.3423290252685547,
+        "seconds": 7.0
+      },
+      {
+        "epoch": 12,
+        "validation_tanimoto": 0.20079068839550018,
+        "thresholds": [
+          0.75,
+          0.975
+        ],
+        "loss": 0.3367920517921448,
+        "seconds": 7.5
+      },
+      {
+        "epoch": 13,
+        "validation_tanimoto": 0.20060405135154724,
+        "thresholds": [
+          0.75,
+          0.99
+        ],
+        "loss": 0.3309321701526642,
+        "seconds": 8.0
+      },
+      {
+        "epoch": 14,
+        "validation_tanimoto": 0.19916950166225433,
+        "thresholds": [
+          0.75,
+          0.975
+        ],
+        "loss": 0.32628458738327026,
+        "seconds": 8.5
+      },
+      {
+        "epoch": 15,
+        "validation_tanimoto": 0.20201937854290009,
+        "thresholds": [
+          0.75,
+          0.975
+        ],
+        "loss": 0.32180193066596985,
+        "seconds": 9.0
+      },
+      {
+        "epoch": 16,
+        "validation_tanimoto": 0.2003844976425171,
+        "thresholds": [
+          0.75,
+          0.99
+        ],
+        "loss": 0.31810101866722107,
+        "seconds": 9.5
+      },
+      {
+        "epoch": 17,
+        "validation_tanimoto": 0.2019662857055664,
+        "thresholds": [
+          0.75,
+          0.99
+        ],
+        "loss": 0.31382665038108826,
+        "seconds": 10.0
+      },
+      {
+        "epoch": 18,
+        "validation_tanimoto": 0.20098038017749786,
+        "thresholds": [
+          0.75,
+          0.99
+        ],
+        "loss": 0.3100733458995819,
+        "seconds": 10.5
+      },
+      {
+        "epoch": 19,
+        "validation_tanimoto": 0.20163452625274658,
+        "thresholds": [
+          0.75,
+          0.99
+        ],
+        "loss": 0.306397944688797,
+        "seconds": 11.0
+      }
+    ]
+  },
+  "cohort": {
+    "train": {
+      "spectra": 8000,
+      "with_analog": 5068,
+      "same_formula_isomer_pairs": 46
+    },
+    "validation": {
+      "spectra": 512,
+      "with_analog": 313,
+      "same_formula_isomer_pairs": 11
+    },
+    "test": {
+      "spectra": 100,
+      "with_analog": 66,
+      "same_formula_isomer_pairs": 0
+    }
+  }
+}

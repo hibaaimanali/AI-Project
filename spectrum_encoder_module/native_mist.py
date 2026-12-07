@@ -91,16 +91,22 @@ class NativeSpectrumMist(nn.Module):
                 "inherited_effective_dense_scalars": inherited_count + effective_dense_extra,
                 "effective_dense_scalars": inherited_count + effective_dense_extra + adapters + residuals}
 
-    def _spectral_tokens(self, mz, intensity, padding):
+    def _project_peaks(self, mz, intensity):
         mz_phase = mz[..., None] * self.peak_frequencies
         scalars = torch.stack((mz / 1000, intensity, intensity.square()), dim=-1)
         bins = self.mass_bins((mz * 2).long().clamp(0, self.mass_bins.num_embeddings - 1))
-        projected = self.peak_projection(torch.cat((bins, mz_phase.sin(), mz_phase.cos(), scalars), dim=-1))
+        return self.peak_projection(torch.cat((bins, mz_phase.sin(), mz_phase.cos(), scalars), dim=-1))
+
+    def _spectral_tokens(self, mz, intensity, padding):
+        return self._attention_inputs(mz, intensity, padding, self._project_peaks(mz, intensity),
+                                      self.cls.expand(len(mz), -1, -1), EXPLICIT_PEAKS)
+
+    def _attention_inputs(self, mz, intensity, padding, projected, cls, explicit_peaks):
         weights = intensity.masked_fill(padding, 0)
         weights = weights / weights.sum(dim=1, keepdim=True).clamp_min(1e-8)
         summary = (projected * weights[..., None]).sum(dim=1, keepdim=True)
-        width = min(EXPLICIT_PEAKS, mz.shape[1])
-        tokens = torch.cat((self.cls.expand(len(mz), -1, -1), summary + self.summary_type, projected[:, :width]), dim=1)
+        width = min(explicit_peaks, mz.shape[1])
+        tokens = torch.cat((cls, summary + self.summary_type, projected[:, :width]), dim=1)
         padding = nn.functional.pad(padding[:, :width], (2, 0), value=False)
         masses = nn.functional.pad(mz[:, :width], (2, 0))
         amplitudes = nn.functional.pad(intensity[:, :width], (2, 0))
@@ -115,7 +121,7 @@ class NativeSpectrumMist(nn.Module):
         pairwise = self.pairwise_featurizer(self.pairwise_adapter(torch.cat((phase.sin(), phase.cos(), scalars), dim=-1)))
         return tokens.transpose(0, 1), pairwise, padding
 
-    def forward(self, batch):
+    def forward(self, batch, *, return_peaks=False):
         tokens, pairwise, padding = self._spectral_tokens(*batch)
         for index, block in enumerate(self.blocks):
             tokens, pairwise = block(tokens, pairwise_features=pairwise, src_key_padding_mask=padding)
@@ -130,7 +136,10 @@ class NativeSpectrumMist(nn.Module):
             for index, (brick, gate) in enumerate(zip(self.decoder.predict_bricks, self.decoder.gate_bricks, strict=True), start=1):
                 prediction = gate(hidden) * (brick[0](prediction) + self.unfolding_residuals[index](hidden)).sigmoid()
                 predictions.append(prediction)
-        return predictions[-1], {"intermediate_predictions": predictions[:-1], "summary": hidden}
+        details = {"intermediate_predictions": predictions[:-1], "summary": hidden}
+        if return_peaks:
+            details["peaks"] = tokens[2:].transpose(0, 1)
+        return predictions[-1], details
 
 
 class NativeSpectrumEncoder:

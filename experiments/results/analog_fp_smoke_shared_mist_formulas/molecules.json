@@ -1,0 +1,5159 @@
+[
+  {
+    "position": 2829,
+    "source_row": 1423412,
+    "key": "LWEUFDJHDOPWFE",
+    "neighbors": [
+      {
+        "key": "COUKTHZXLGYKPK",
+        "smiles": "OC(=O)c1c(cc(OC(=O)c2c(cc(O)c(c2O)C)C)c(c1O)C)C",
+        "formula": "C18H18O7",
+        "score": 0.5071636777314725,
+        "matches": 6,
+        "direct": 0
+      },
+      {
+        "key": "MPERTYMTWBNYSB",
+        "smiles": "O[C@@]12O[C@@]3(O[C@]1(O[C@]4(C)[C@H]2[C@@]3(O)C[C@]4(O)C)C)C",
+        "formula": "C12H18O6",
+        "score": 0.3485329245572648,
+        "matches": 3,
+        "direct": 1
+      },
+      {
+        "key": "KAJMZANRKFVVKV",
+        "smiles": "o1c2cc(O)cc(O)c2c(=O)c(O[C@@H]3O[C@@H](C)[C@H](O)[C@@H](O)C3O[C@@H]4O[C@H](COC(=O)C=Cc5ccc(O)cc5)[C@@H](O)[C@H](O)[C@H]4O)c1-c6ccc(O)cc6",
+        "formula": "C36H36O17",
+        "score": 0.2884472980753987,
+        "matches": 3,
+        "direct": 1
+      },
+      {
+        "key": "LNAYIVMXSQCRRC",
+        "smiles": "OC(=O)c1c(cc(OC(=O)c2c(cc(OC)cc2O)C)cc1O)CCCCCCC",
+        "formula": "C23H28O7",
+        "score": 0.28275586645831446,
+        "matches": 5,
+        "direct": 1
+      }
+    ],
+    "truth_formula": "C15H16O10",
+    "formulas": [
+      "C15H16O10",
+      "C16H14F2O7",
+      "C10H16N2O12"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "Cc1cc(Oc2cc(C)c(O)c(O)c2O)c(O)c(O)c1O.O=C(O)O"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "O=C(O)C(O)C(=O)c1ccc(CC(=O)C(O)C(O)C(O)C(=O)O)cc1"
+      ]
+    }
+  },
+  {
+    "position": 2654,
+    "source_row": 1327719,
+    "key": "ULGNGSQNNMKROG",
+    "neighbors": [
+      {
+        "key": "WOPKDKPJTJHLPB",
+        "smiles": "o1c2ccc(OCC=C(C)CCC=C(C)C)cc2c(=O)c3c1cc(O)cc3O",
+        "formula": "C23H24O5",
+        "score": 0.37592468790731814,
+        "matches": 12,
+        "direct": 11
+      },
+      {
+        "key": "SOCGNGRJAXUPHI",
+        "smiles": "Oc1ccc(cc1)C=CC(OC2CC3(C)CCC2C3(C)C)=O",
+        "formula": "C19H24O3",
+        "score": 0.36214893280568133,
+        "matches": 8,
+        "direct": 8
+      },
+      {
+        "key": "AGPGAIZOUMMHBB",
+        "smiles": "Brc1c(OC)c(O)cc(c1CCN(C)C)C/C=C(\\C)CCCC(C)[C@@H](O)CC=C(C)C",
+        "formula": "C26H42BrNO3",
+        "score": 0.3335620565487511,
+        "matches": 18,
+        "direct": 11
+      },
+      {
+        "key": "OTCWVYFQGYOYJO",
+        "smiles": "O(C)C(=O)CCCCCCCCC(OC1CC(N(C)C(C)(C)C1)(C)C)=O",
+        "formula": "C21H39NO4",
+        "score": 0.2902790302746584,
+        "matches": 12,
+        "direct": 12
+      }
+    ],
+    "truth_formula": "C22H29N3O4",
+    "formulas": [
+      "C22H29N3O4",
+      "C19H33N3O4S",
+      "C20H33NO5S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "CC(=O)C1CC(C)(C)N(OC(=O)C2C(C)(C)C2(C)S(=O)(=O)C2CC2)C1(C)C"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 4068,
+    "source_row": 2052548,
+    "key": "VYJNFCSVFUWJCY",
+    "neighbors": [],
+    "truth_formula": "C19H23N5O",
+    "formulas": [
+      "C19H23N5O",
+      "C18H27NO5",
+      "C16H24FN5O2"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 565,
+    "source_row": 285469,
+    "key": "GXOORKDTWXJREA",
+    "neighbors": [
+      {
+        "key": "SULYEHHGGXARJS",
+        "smiles": "Oc1cc(O)ccc1C(=O)C",
+        "formula": "C8H8O3",
+        "score": 0.6488587638880162,
+        "matches": 4,
+        "direct": 4
+      },
+      {
+        "key": "PECRJLBPKXQZDC",
+        "smiles": "Oc1c2c(cc(OC)c1O)C(=O)[C@]3(O[C@@]2(Oc4c3c(cc(OC)c4O)C=O)C)C",
+        "formula": "C20H18O9",
+        "score": 0.5475374974381235,
+        "matches": 28,
+        "direct": 7
+      },
+      {
+        "key": "IHVRWFJGOIWMGC",
+        "smiles": "Oc1cc(cc(O)c1)/C=C/c2ccc(OC)cc2",
+        "formula": "C15H14O3",
+        "score": 0.49487670688224694,
+        "matches": 20,
+        "direct": 15
+      },
+      {
+        "key": "CDRPUGZCRXZLFL",
+        "smiles": "Oc1ccc(cc1O)/C=C/c2cc(O)cc(O)c2",
+        "formula": "C14H12O4",
+        "score": 0.4904011303076307,
+        "matches": 24,
+        "direct": 18
+      }
+    ],
+    "truth_formula": "C17H16N2O3S",
+    "formulas": [
+      "C17H16N2O3S",
+      "C17H13FN2O4",
+      "C15H12F4N2O2"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2509,
+    "source_row": 1245861,
+    "key": "KSQNKZMAMGACTL",
+    "neighbors": [],
+    "truth_formula": "C17H16N2O2",
+    "formulas": [
+      "C17H16N2O2",
+      "C12H16N4O4",
+      "C14H17FN2O3"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2106,
+    "source_row": 1042674,
+    "key": "XOHFJBLXWHKCBV",
+    "neighbors": [
+      {
+        "key": "NDAUXUAQIAJITI",
+        "smiles": "OCc1cc(ccc1O)C(O)CNC(C)(C)C",
+        "formula": "C13H21NO3",
+        "score": 0.6383108181289209,
+        "matches": 32,
+        "direct": 29
+      },
+      {
+        "key": "COLNVLDHVKWLRT",
+        "smiles": "OC(=O)[C@@H](N)Cc1ccccc1",
+        "formula": "C9H11NO2",
+        "score": 0.5144158645572019,
+        "matches": 21,
+        "direct": 21
+      },
+      {
+        "key": "PNRZJIZSDSCWEH",
+        "smiles": "O(C)C(=O)[C@@H]1[C@H]2[N@@+]3([O-])C/C([C@@H]1C[C@H]3c4n(c5ccccc5c4C2)C)=C/C",
+        "formula": "C21H24N2O3",
+        "score": 0.4513567910641798,
+        "matches": 33,
+        "direct": 12
+      },
+      {
+        "key": "SERBNUYNEAQHNJ",
+        "smiles": "O=C(NCCc1ccccc1)Cc2ccccc2",
+        "formula": "C16H17NO",
+        "score": 0.42367768886369156,
+        "matches": 19,
+        "direct": 19
+      }
+    ],
+    "truth_formula": "C17H19FN2O",
+    "formulas": [
+      "C17H19FN2O",
+      "C14H20F2N2O2",
+      "C14H18N6O"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "ONc1ccn(-c2cc(NN3CC3)ccc2NN2CC2)c1"
+      ]
+    },
+    "mist": {
+      "rank": 1,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "CN(C)c1ccc(C(=O)NCCc2cccc(F)c2)cc1"
+      ]
+    }
+  },
+  {
+    "position": 2811,
+    "source_row": 1415685,
+    "key": "JXOHGGNKMLTUBP",
+    "neighbors": [],
+    "truth_formula": "C7H10O5",
+    "formulas": [
+      "C7H7ClO3",
+      "C6H7O4P",
+      "C5H6N2O3S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2726,
+    "source_row": 1364404,
+    "key": "YMSMEZAYZIYFGA",
+    "neighbors": [
+      {
+        "key": "MYWUZJCMWCOHBA",
+        "smiles": "N(C)C(C)Cc1ccccc1",
+        "formula": "C10H15N",
+        "score": 0.3936770287112616,
+        "matches": 11,
+        "direct": 6
+      },
+      {
+        "key": "YSMODUONRAFBET",
+        "smiles": "O[C@H](CC[C@H](N)C(O)=O)CN",
+        "formula": "C6H14N2O3",
+        "score": 0.35454694838543077,
+        "matches": 6,
+        "direct": 2
+      },
+      {
+        "key": "JRIBPWOXWIRQOQ",
+        "smiles": "o1c(=O)ccc2ccc3O[C@@H](Cc3c12)C(OC(=O)C(\\C)=C/C)(C)C",
+        "formula": "C19H20O5",
+        "score": 0.30288924170337533,
+        "matches": 5,
+        "direct": 5
+      },
+      {
+        "key": "GVTRUVGBZQJVTF",
+        "smiles": "Oc1c2c(ccc1OC)C[C@H]3N(C)CC[C@@]24C=C(OC)C(=O)C=C34",
+        "formula": "C19H21NO4",
+        "score": 0.24242473485299587,
+        "matches": 12,
+        "direct": 0
+      }
+    ],
+    "truth_formula": "C9H10F3N",
+    "formulas": [
+      "C9H10F3N",
+      "C6H11F4NO",
+      "C11H11NO2"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2821,
+    "source_row": 1420008,
+    "key": "LASJEFFANGIOGZ",
+    "neighbors": [
+      {
+        "key": "DKNWSYNQZKUICI",
+        "smiles": "NC12CC3CC(C1)CC(C2)C3",
+        "formula": "C10H17N",
+        "score": 0.6070993815780934,
+        "matches": 8,
+        "direct": 8
+      },
+      {
+        "key": "LIIALPBMIOVAHH",
+        "smiles": "o1c2cc(OC)ccc2ccc1=O",
+        "formula": "C10H8O3",
+        "score": 0.5599384622818587,
+        "matches": 11,
+        "direct": 11
+      },
+      {
+        "key": "UPKJTHPZSTZJNH",
+        "smiles": "O[C@]1(CCC2C3CCC4=CC(=O)CC[C@]4(C)C3CC[C@]12C)C#C",
+        "formula": "C21H28O2",
+        "score": 0.5207687240360452,
+        "matches": 11,
+        "direct": 7
+      },
+      {
+        "key": "YJQZYXCXBBCEAQ",
+        "smiles": "OC(c1ccc(O)cc1)CNC(C)CCc2ccc(O)cc2",
+        "formula": "C18H23NO3",
+        "score": 0.4818012782111131,
+        "matches": 12,
+        "direct": 12
+      }
+    ],
+    "truth_formula": "C17H27NO3",
+    "formulas": [
+      "C17H27NO3",
+      "C14H31NO3S",
+      "C14H28FNO4"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2116,
+    "source_row": 1049032,
+    "key": "XSJGBBVBBJOJJQ",
+    "neighbors": [
+      {
+        "key": "JYMSPANBDPOHPX",
+        "smiles": "O1C(C)(C)CCCC12OC(=O)c3ccccc23",
+        "formula": "C14H16O3",
+        "score": 0.47074758742441314,
+        "matches": 9,
+        "direct": 8
+      },
+      {
+        "key": "ZPXRQFLATDNYSS",
+        "smiles": "Oc1c(c(OC)c(c2c1C(OC2)=O)C)C/C=C(\\C)CCC(OC)=O",
+        "formula": "C18H22O6",
+        "score": 0.27821521480850064,
+        "matches": 13,
+        "direct": 10
+      },
+      {
+        "key": "IXWWTVSMMIIIFZ",
+        "smiles": "Oc1cccc2NC(=O)[C@@]3(c12)CCN4C[C@H](CC)[C@H](C[C@@H]34)C(=COC)C(OC)=O",
+        "formula": "C22H28N2O5",
+        "score": 0.22041350344258726,
+        "matches": 21,
+        "direct": 19
+      },
+      {
+        "key": "ZMCOANUSZBGLSK",
+        "smiles": "Oc1cc2c(cc1OC)CN3CCc4cc(OC)c(OC)cc4[C@@H]3C2",
+        "formula": "C20H23NO4",
+        "score": 0.20400551210772627,
+        "matches": 17,
+        "direct": 17
+      }
+    ],
+    "truth_formula": "C17H25F2N3O",
+    "formulas": [
+      "C17H25F2N3O",
+      "C14H26F3N3O2",
+      "C16H27F4NO"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "CC(C)N1CCCC1.CF.CF.COc1cc(F)ccc1F"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 1633,
+    "source_row": 796663,
+    "key": "RQCKFMRGZSOQEA",
+    "neighbors": [],
+    "truth_formula": "C18H24N4O2",
+    "formulas": [
+      "C18H24N4O2",
+      "C20H25FN2O",
+      "C15H28N4O2S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 3186,
+    "source_row": 1602059,
+    "key": "SJRACCTZSAUMGO",
+    "neighbors": [],
+    "truth_formula": "C19H20O10",
+    "formulas": [
+      "C19H20O10",
+      "C16H21FO11",
+      "C23H20O5S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 474,
+    "source_row": 236630,
+    "key": "FXJFFABCHPBCHY",
+    "neighbors": [
+      {
+        "key": "DZGWFCGJZKJUFP",
+        "smiles": "Oc1ccc(cc1)CCN",
+        "formula": "C8H11NO",
+        "score": 0.44882283033439263,
+        "matches": 13,
+        "direct": 13
+      },
+      {
+        "key": "VYQXIUVIYICVCM",
+        "smiles": "Oc1cccc(c1)CCc2cc(O)cc(OC)c2",
+        "formula": "C15H16O3",
+        "score": 0.3399224154944107,
+        "matches": 13,
+        "direct": 10
+      },
+      {
+        "key": "SDXKZPQOVUDXIY",
+        "smiles": "Oc1cc(cc(OC)c1)CCc2ccc(OC)c(O)c2",
+        "formula": "C16H18O4",
+        "score": 0.2979889929122158,
+        "matches": 6,
+        "direct": 5
+      },
+      {
+        "key": "LIIALPBMIOVAHH",
+        "smiles": "o1c2cc(OC)ccc2ccc1=O",
+        "formula": "C10H8O3",
+        "score": 0.29059328051804006,
+        "matches": 15,
+        "direct": 12
+      }
+    ],
+    "truth_formula": "C13H15N3O4S",
+    "formulas": [
+      "C13H15N3O4S",
+      "C15H16FNO3S",
+      "C15H16ClNO4"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "COc1ccc(S(=O)(=O)Nc2ccc(F)cc2C)c(C)c1"
+      ]
+    }
+  },
+  {
+    "position": 1393,
+    "source_row": 690931,
+    "key": "PJVZQNGFQYZDNX",
+    "neighbors": [],
+    "truth_formula": "C20H29N3O3",
+    "formulas": [
+      "C20H29N3O3",
+      "C17H33N3O3S",
+      "C16H25N9O"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 2,
+      "top_25": [
+        "CCS(=O)(=O)N1CCCC1C(=O)N1CCCCN(C)C(C)CCC1",
+        "CC1=C(C(=O)NC(=O)C(=O)C2CCCN2C2CCCN(C3CCC3)C2)C1"
+      ]
+    }
+  },
+  {
+    "position": 4048,
+    "source_row": 2043531,
+    "key": "VNONINPVFQTJOC",
+    "neighbors": [],
+    "truth_formula": "C45H72O16",
+    "formulas": [
+      "C45H72O16",
+      "C58H64N2O5",
+      "C46H76O11S2"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 544,
+    "source_row": 273643,
+    "key": "GRJMLXFXHDOJHV",
+    "neighbors": [
+      {
+        "key": "WQBVZBBQNNMLLX",
+        "smiles": "O[C@H]1[C@@H](NC(=O)C)[C@H](O[C@@H](Oc2ccc(cc2)/C=C/[N+]#[C-])[C@@H]1O)C",
+        "formula": "C17H20N2O5",
+        "score": 0.4404780292715918,
+        "matches": 4,
+        "direct": 0
+      },
+      {
+        "key": "PFTXVAZDLBYZMM",
+        "smiles": "OCCN(CCN(CCNC(=O)C)C(=O)c1ccccc1)C(=O)c2ccccc2",
+        "formula": "C22H27N3O4",
+        "score": 0.42038893170258196,
+        "matches": 3,
+        "direct": 2
+      },
+      {
+        "key": "GKAJCVFOJGXVIA",
+        "smiles": "OC[C@H]1O[C@@H](Oc2cc(cc(O)c2)/C=C/c3ccc(OC)c(O)c3)[C@H](O)[C@@H](O)[C@@H]1O",
+        "formula": "C21H24O9",
+        "score": 0.38318246903142733,
+        "matches": 6,
+        "direct": 1
+      },
+      {
+        "key": "MRXDGVXSWIXTQL",
+        "smiles": "OC(=O)[C@@H](NC(=O)N[C@@H](C(=O)N[C@@H](CC(C)C)C(=O)NC(Cc1ccccc1)C=O)[C@H]2NC(N)=NCC2)Cc3ccccc3",
+        "formula": "C31H41N7O6",
+        "score": 0.34520649381983776,
+        "matches": 3,
+        "direct": 0
+      }
+    ],
+    "truth_formula": "C15H21NO4S",
+    "formulas": [
+      "C18H17NO4",
+      "C15H21NO4S",
+      "C16H14FN5O"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 4151,
+    "source_row": 2093857,
+    "key": "XVOKUMIPKHGGTN",
+    "neighbors": [],
+    "truth_formula": "C15H19N3O3",
+    "formulas": [
+      "C15H19N3O3",
+      "C17H20FNO2",
+      "C12H23N3O3S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2878,
+    "source_row": 1450875,
+    "key": "SDQYMWWODQDLBO",
+    "neighbors": [],
+    "truth_formula": "C41H76NO8P",
+    "formulas": [
+      "C41H76NO8P",
+      "C36H76N3O10P",
+      "C38H81NO6P2S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 3,
+      "top_25": [
+        "CCCCCCCCCC=CCC=CCCC(=O)OCC(COP(=O)(O)OCCN)OC(=O)CCC=CCCCCCCCCCCCCCC",
+        "CCCCCCCCCCCC=CCCC(=O)OC(COC(=O)CCC=CCC=CCCCCCCCCCCCC)COP(=O)(O)OCCN",
+        "CCCCCCCCC=CCC=CCCC(=O)OCC(COP(=O)(O)OCCN)OC(=O)CCC=CCCCCCCCCCCCCCCC"
+      ]
+    }
+  },
+  {
+    "position": 4948,
+    "source_row": 2517623,
+    "key": "PPZGAVYYQFVBPK",
+    "neighbors": [],
+    "truth_formula": "C57H92O6",
+    "formulas": [
+      "C57H92O6",
+      "C49H96N2O8S",
+      "C54H93FO7"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 4013,
+    "source_row": 2025843,
+    "key": "URSQNPPONHUJDL",
+    "neighbors": [
+      {
+        "key": "ZMCHBSMFKQYNKA",
+        "smiles": "S(O)(=O)(=O)c1ccccc1N",
+        "formula": "C6H7NO3S",
+        "score": 0.36208938503572363,
+        "matches": 3,
+        "direct": 3
+      },
+      {
+        "key": "YVXVTLGIDOACBJ",
+        "smiles": "FC(F)(F)c1cc(NC(=O)[C@](O)(C)COc2ccc(NC(=O)C)cc2)ccc1[N+](=O)[O-]",
+        "formula": "C19H18F3N3O6",
+        "score": 0.25526362183209833,
+        "matches": 4,
+        "direct": 2
+      },
+      {
+        "key": "IIDJRNMFWXDHID",
+        "smiles": "P(O)(O)(=O)C(P(O)(O)=O)(O)Cc1cccnc1",
+        "formula": "C7H11NO7P2",
+        "score": 0.2388264728851514,
+        "matches": 3,
+        "direct": 1
+      },
+      {
+        "key": "FNTJVYCFNVUBOL",
+        "smiles": "o1c2cc(O)cc(O)c2c(=O)c(O[C@@H]3O[C@H](C(O)=O)[C@@H](O)[C@H](O)[C@H]3O)c1-c4ccc(O)cc4",
+        "formula": "C21H18O12",
+        "score": 0.1627170031282761,
+        "matches": 4,
+        "direct": 1
+      }
+    ],
+    "truth_formula": "C23H19N3O3S2",
+    "formulas": [
+      "C23H19N3O3S2",
+      "C20H20FN3O4S2",
+      "C20H17F2N3O5S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": 1,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "O=C(Nc1ccc(S(=O)(=O)Nc2nccs2)cc1)C(c1ccccc1)c1ccccc1"
+      ]
+    }
+  },
+  {
+    "position": 4256,
+    "source_row": 2147082,
+    "key": "AIULWNKTYPZYAN",
+    "neighbors": [],
+    "truth_formula": "C21H34O4",
+    "formulas": [
+      "C20H17NO5",
+      "C14H13N3O4S2",
+      "C17H19F2N3O3"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 645,
+    "source_row": 329678,
+    "key": "HVJXTYTXFQPIBZ",
+    "neighbors": [
+      {
+        "key": "DUGOZIWVEXMGBE",
+        "smiles": "O(C)C(=O)C(c1ccccc1)C2NCCCC2",
+        "formula": "C14H19NO2",
+        "score": 0.8978012021681006,
+        "matches": 5,
+        "direct": 5
+      },
+      {
+        "key": "HXEACLLIILLPRG",
+        "smiles": "OC(=O)[C@H]1NCCCC1",
+        "formula": "C6H11NO2",
+        "score": 0.88228566494722,
+        "matches": 6,
+        "direct": 6
+      },
+      {
+        "key": "VEYYWZRYIYDQJM",
+        "smiles": "OC(=O)C(NC(=O)C)CCCCN",
+        "formula": "C8H16N2O3",
+        "score": 0.8641519355745784,
+        "matches": 8,
+        "direct": 8
+      },
+      {
+        "key": "BOKVLBSSPUTWLV",
+        "smiles": "Oc1ccc(cc1)C[C@@H]2N(C)CCc3cc(OC)c(O)cc23",
+        "formula": "C18H21NO3",
+        "score": 0.5980091305761519,
+        "matches": 8,
+        "direct": 4
+      }
+    ],
+    "truth_formula": "C15H24N4O",
+    "formulas": [
+      "C15H24N4O",
+      "C12H28N4OS",
+      "C12H25FN4O2"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": 1,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "O=C(NC1CCCCC1)N1CCC(n2ccnc2)CC1"
+      ]
+    }
+  },
+  {
+    "position": 2102,
+    "source_row": 1041009,
+    "key": "XNHCYEMFHXSDJG",
+    "neighbors": [],
+    "truth_formula": "C16H21N3O2",
+    "formulas": [
+      "C16H21N3O2",
+      "C13H22FN3O3",
+      "C13H25N3O2S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2434,
+    "source_row": 1209748,
+    "key": "GTUIRORNXIOHQR",
+    "neighbors": [
+      {
+        "key": "OZJPLYNZGCXSJM",
+        "smiles": "O1CCCCC1=O",
+        "formula": "C5H8O2",
+        "score": 0.5020493085692498,
+        "matches": 5,
+        "direct": 5
+      },
+      {
+        "key": "HLBAOWQFVZMNJK",
+        "smiles": "O(CC(CC(=O)C=C(C)C)CCCC=1COC(=O)C=1)C(=O)C",
+        "formula": "C17H24O5",
+        "score": 0.44148046098337207,
+        "matches": 4,
+        "direct": 3
+      },
+      {
+        "key": "MQTOSJVFKKJCRP",
+        "smiles": "O[C@H]1[C@@H](O[C@@H](O[C@@H]2[C@@H](C)C(O[C@H](CC)[C@](O)(C)[C@H](O)[C@H](N(C)C[C@H](C)C[C@](O)(C)[C@H](O[C@@H]3O[C@H](C)C[C@H](N(C)C)[C@H]3O)[C@H]2C)C)=O)C[C@]1(OC)C)C",
+        "formula": "C38H72N2O12",
+        "score": 0.3822785039260819,
+        "matches": 3,
+        "direct": 3
+      },
+      {
+        "key": "JJMDCOVWQOJGCB",
+        "smiles": "OC(=O)CCCCN",
+        "formula": "C5H11NO2",
+        "score": 0.37988738813720274,
+        "matches": 4,
+        "direct": 3
+      }
+    ],
+    "truth_formula": "C17H16F3N3O5S",
+    "formulas": [
+      "C21H18ClNO7",
+      "C16H19Cl2N5O5",
+      "C17H16F3N3O5S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "C=CC(=O)NON1C(NNc2ccc(Cl)c(Cl)c2)COCC1NOC(=O)C=C"
+      ]
+    }
+  },
+  {
+    "position": 3932,
+    "source_row": 1989272,
+    "key": "SGKHIKFUKZGYTG",
+    "neighbors": [],
+    "truth_formula": "C20H15N3O2",
+    "formulas": [
+      "C20H15N3O2",
+      "C17H19N3O2S",
+      "C19H20ClNO2"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "Cc1cccnc1.O=[SH](=O)Nc1cccnc1.c1ccccc1"
+      ]
+    }
+  },
+  {
+    "position": 1334,
+    "source_row": 657341,
+    "key": "ORRMMRPDFTZHPR",
+    "neighbors": [],
+    "truth_formula": "C19H19NO3",
+    "formulas": [
+      "C19H19NO3",
+      "C16H20FNO4",
+      "C16H23NO3S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "C1CC2CCC1CC2.O=C(O)COc1cccc(NS)c1"
+      ]
+    }
+  },
+  {
+    "position": 4509,
+    "source_row": 2279993,
+    "key": "KUBCEEMXQZUPDQ",
+    "neighbors": [
+      {
+        "key": "DZGWFCGJZKJUFP",
+        "smiles": "Oc1ccc(cc1)CCN",
+        "formula": "C8H11NO",
+        "score": 0.7514463926824578,
+        "matches": 13,
+        "direct": 13
+      },
+      {
+        "key": "QIAFMBKCNZACKA",
+        "smiles": "OC(=O)CNC(=O)c1ccccc1",
+        "formula": "C9H9NO3",
+        "score": 0.5870068600485456,
+        "matches": 7,
+        "direct": 6
+      },
+      {
+        "key": "DKNWSYNQZKUICI",
+        "smiles": "NC12CC3CC(C1)CC(C2)C3",
+        "formula": "C10H17N",
+        "score": 0.5762715817813108,
+        "matches": 11,
+        "direct": 5
+      },
+      {
+        "key": "COLNVLDHVKWLRT",
+        "smiles": "OC(=O)[C@@H](N)Cc1ccccc1",
+        "formula": "C9H11NO2",
+        "score": 0.5644905930773583,
+        "matches": 9,
+        "direct": 9
+      }
+    ],
+    "truth_formula": "C10H15NO",
+    "formulas": [
+      "C10H15NO",
+      "C5H15N3O3",
+      "C4H16N5P"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 4819,
+    "source_row": 2448697,
+    "key": "XEMVQWDHRXAQNR",
+    "neighbors": [],
+    "truth_formula": "C44H70O18",
+    "formulas": [
+      "C51H66O13",
+      "C48H67FO14",
+      "C43H72N2O13P2"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2562,
+    "source_row": 1277019,
+    "key": "YUCUBMIVKFSCFE",
+    "neighbors": [
+      {
+        "key": "AHLPHDHHMVZTML",
+        "smiles": "OC(=O)[C@@H](N)CCCN",
+        "formula": "C5H12N2O2",
+        "score": 0.7322231223654825,
+        "matches": 13,
+        "direct": 10
+      },
+      {
+        "key": "RHGKLRLOHDJJDR",
+        "smiles": "OC(=O)[C@@H](N)CCCNC(=O)N",
+        "formula": "C6H13N3O3",
+        "score": 0.5106171257196371,
+        "matches": 13,
+        "direct": 9
+      },
+      {
+        "key": "ASEYQCQECHXIFA",
+        "smiles": "OC(=O)C(NC(=O)CC(O)CCCCCCCCCCCCCC)CCCCN",
+        "formula": "C23H46N2O4",
+        "score": 0.49998513155064245,
+        "matches": 26,
+        "direct": 20
+      },
+      {
+        "key": "HTPOIOUHGTWUOW",
+        "smiles": "OC(=O)[C@@H](N)CCCN=C(N)NC(=O)CCc1ccccc1",
+        "formula": "C15H22N4O3",
+        "score": 0.4476973659647598,
+        "matches": 17,
+        "direct": 14
+      }
+    ],
+    "truth_formula": "C22H42N2O3",
+    "formulas": [
+      "C22H42N2O3",
+      "C27H42O",
+      "C24H46OS"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 3246,
+    "source_row": 1633363,
+    "key": "AYPGKYCMSXMRJI",
+    "neighbors": [],
+    "truth_formula": "C20H26ClN3O3",
+    "formulas": [
+      "C20H26ClN3O3",
+      "C20H23F2N3O3",
+      "C21H21N5O3"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "C1CC1.O=C(NN1CCCC1=O)C1CCCN(C(=O)c2cccc(Cl)c2)C1"
+      ]
+    }
+  },
+  {
+    "position": 3972,
+    "source_row": 2006278,
+    "key": "SZZLWPQDROZMEG",
+    "neighbors": [
+      {
+        "key": "ADEBPBSSDYVVLD",
+        "smiles": "O(c1cc2c(cc1OC)CC(CC3CCN(CC3)Cc4ccccc4)C2=O)C",
+        "formula": "C24H29NO3",
+        "score": 0.6853719909085043,
+        "matches": 3,
+        "direct": 2
+      },
+      {
+        "key": "YJQZYXCXBBCEAQ",
+        "smiles": "OC(c1ccc(O)cc1)CNC(C)CCc2ccc(O)cc2",
+        "formula": "C18H23NO3",
+        "score": 0.4340740756354401,
+        "matches": 3,
+        "direct": 1
+      },
+      {
+        "key": "JTDBVAYGXJVBEC",
+        "smiles": "OC(=O)/C=C/C=C(COC(=O)C)\\C=C\\CCCCCCC",
+        "formula": "C17H26O4",
+        "score": 0.4151824499759407,
+        "matches": 3,
+        "direct": 3
+      },
+      {
+        "key": "USEPHSUDGWMHQX",
+        "smiles": "O=C([C@@H]1C(=O)NC(=O)[C@H]1C)[C@@H](NC(=O)C[C@H](NC(=O)/C=C/C=C/C=C/C)c2ccccc2)C(C)C",
+        "formula": "C27H33N3O5",
+        "score": 0.28806477811020753,
+        "matches": 4,
+        "direct": 3
+      }
+    ],
+    "truth_formula": "C20H23N5",
+    "formulas": [
+      "C19H27NO4",
+      "C20H23N5",
+      "C17H24FN5O"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "CC(CCc1ccc(O)cc1)NCC(O)c1ccc(O)cc1.CO"
+      ]
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 3494,
+    "source_row": 1761568,
+    "key": "HVELZGXJEVCSAE",
+    "neighbors": [
+      {
+        "key": "SGNXVBOIDPPRJJ",
+        "smiles": "O=C(C)C1=CCC[C@H]2N[C@@H]1CC2",
+        "formula": "C10H15NO",
+        "score": 0.6610890747665233,
+        "matches": 29,
+        "direct": 29
+      },
+      {
+        "key": "OKJCFMUGMSVJBG",
+        "smiles": "O[C@H]1CC[C@H]2[C@@H]3CC[C@H]4CC(=O)C=C[C@]4(C)[C@H]3CC[C@]12C",
+        "formula": "C19H28O2",
+        "score": 0.5596168636242078,
+        "matches": 26,
+        "direct": 26
+      },
+      {
+        "key": "DRLXVNRHGMULCY",
+        "smiles": "S(=O)(=O)(N(c1nc(c(c(n1)C(C)C)/C=C/[C@@H](O)C[C@@H](O)CC(O)=O)-c2ccc(F)cc2)C)C",
+        "formula": "C22H28FN3O6S",
+        "score": 0.5416567486813353,
+        "matches": 26,
+        "direct": 3
+      },
+      {
+        "key": "QSLJIVKCVHQPLV",
+        "smiles": "O[C@]1(C)CCC2C3CCC4CC(OC[C@]4(C)C3CC[C@]12C)=O",
+        "formula": "C19H30O3",
+        "score": 0.5292943064237602,
+        "matches": 26,
+        "direct": 26
+      }
+    ],
+    "truth_formula": "C17H18N2O3S",
+    "formulas": [
+      "C17H18N2O3S",
+      "C14H22N2O3S2",
+      "C14H19FN2O4S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "CC12CCC3CCN1C(C)(CC2)C(=O)S3.O=CNC(=O)S"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "COc1c(C)cc(S(=O)(=O)n2c(C)c(C)c(C)c2OC)n1F"
+      ]
+    }
+  },
+  {
+    "position": 3919,
+    "source_row": 1983891,
+    "key": "RZNKYAXXVTULOJ",
+    "neighbors": [
+      {
+        "key": "LAAYPPBQOSKYRF",
+        "smiles": "O1C(=O)C(N=C1CCCCCCC)=Cc2ccccc2",
+        "formula": "C17H21NO2",
+        "score": 0.319899023256922,
+        "matches": 3,
+        "direct": 3
+      },
+      {
+        "key": "NWBJYWHLCVSVIJ",
+        "smiles": "[nH]1cnc2ncnc(NCc3ccccc3)c12",
+        "formula": "C12H11N5",
+        "score": 0.29404481110116615,
+        "matches": 4,
+        "direct": 3
+      },
+      {
+        "key": "MYWUZJCMWCOHBA",
+        "smiles": "N(C)C(C)Cc1ccccc1",
+        "formula": "C10H15N",
+        "score": 0.2504969352169323,
+        "matches": 5,
+        "direct": 5
+      },
+      {
+        "key": "BWDGXQDVXMUNDT",
+        "smiles": "OC1C(OC(=O)C=C1)C(O)C(OC(=O)C)c2ccccc2",
+        "formula": "C15H16O6",
+        "score": 0.1863354493200961,
+        "matches": 3,
+        "direct": 3
+      }
+    ],
+    "truth_formula": "C9H11F2NO3",
+    "formulas": [
+      "C12H10FNO2",
+      "C9H11F2NO3",
+      "C12H13NOS"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 672,
+    "source_row": 344276,
+    "key": "IDJSXWFWTMXWCM",
+    "neighbors": [
+      {
+        "key": "PIJVFDBKTWXHHD",
+        "smiles": "O(c1ccc2N(C)[C@H]3N(C)CC[C@]3(c2c1)C)C(=O)NC",
+        "formula": "C15H21N3O2",
+        "score": 0.40869975932233893,
+        "matches": 14,
+        "direct": 8
+      },
+      {
+        "key": "YBJRYURJRZXQEU",
+        "smiles": "Oc1cc(cc2c1[C@H](C)CC[C@H]2[C@@H](C)CC/C=C(\\C)C=O)C(O)=O",
+        "formula": "C20H26O4",
+        "score": 0.38434038658863706,
+        "matches": 37,
+        "direct": 11
+      },
+      {
+        "key": "PJHHQGQQTSEDMC",
+        "smiles": "O(c1ccc2N(C)[C@H]3N(CC[C@]3(c2c1)C)C(=O)C)C(=O)NC",
+        "formula": "C16H21N3O3",
+        "score": 0.37498094332559284,
+        "matches": 21,
+        "direct": 19
+      },
+      {
+        "key": "HMCYNESTDVUAKN",
+        "smiles": "On1c(c(c(=O)c2ccccc12)C)C/C=C/CCCCCC",
+        "formula": "C19H25NO2",
+        "score": 0.3651537494823357,
+        "matches": 44,
+        "direct": 36
+      }
+    ],
+    "truth_formula": "C17H23N3O2",
+    "formulas": [
+      "C17H23N3O2",
+      "C14H24FN3O3",
+      "C14H27N3O2S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "CC(C)C1CCN(C)C1OSC(=O)C1N(C)CCN1C"
+      ]
+    },
+    "mist": {
+      "rank": 1,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "Cc1ccc(N2CCC(C(=O)N3CCC(N)C3)C2=O)cc1C"
+      ]
+    }
+  },
+  {
+    "position": 4879,
+    "source_row": 2484377,
+    "key": "ZSKDVJYWOHBGNI",
+    "neighbors": [],
+    "truth_formula": "C17H12O6",
+    "formulas": [
+      "C17H12O6",
+      "C14H16O6S",
+      "C17H13ClN2O2"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 2,
+      "top_25": [
+        "CC1C(=O)C(=O)c2c(O)cc(c(O)c2O)C(=O)C1[SH](C)C",
+        "Cc1cc(O)c2c(=O)c3cc(=O)c(cc3C)c(O)c(=O)c2c1O"
+      ]
+    }
+  },
+  {
+    "position": 1284,
+    "source_row": 632440,
+    "key": "OEJJWSLNTKFXJV",
+    "neighbors": [
+      {
+        "key": "NOTGFIUVDGNKRI",
+        "smiles": "P(O)(O)(OC[C@H]1O[C@@H](n2cnc(c2N)C(=O)N)[C@H](O)[C@@H]1O)=O",
+        "formula": "C9H15N4O8P",
+        "score": 0.26262548199985614,
+        "matches": 7,
+        "direct": 4
+      },
+      {
+        "key": "DRLXVNRHGMULCY",
+        "smiles": "S(=O)(=O)(N(c1nc(c(c(n1)C(C)C)/C=C/[C@@H](O)C[C@@H](O)CC(O)=O)-c2ccc(F)cc2)C)C",
+        "formula": "C22H28FN3O6S",
+        "score": 0.16200699014450298,
+        "matches": 5,
+        "direct": 0
+      }
+    ],
+    "truth_formula": "C15H17N3O3S2",
+    "formulas": [
+      "C15H17N3O3S2",
+      "C18H13N3O3S",
+      "C15H14FN3O4S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2165,
+    "source_row": 1075909,
+    "key": "YHIWKOSOXDHWMR",
+    "neighbors": [
+      {
+        "key": "QIAFMBKCNZACKA",
+        "smiles": "OC(=O)CNC(=O)c1ccccc1",
+        "formula": "C9H9NO3",
+        "score": 0.5444375663439247,
+        "matches": 6,
+        "direct": 6
+      },
+      {
+        "key": "WBYWAXJHAXSJNI",
+        "smiles": "OC(=O)/C=C/c1ccccc1",
+        "formula": "C9H8O2",
+        "score": 0.47182908517674993,
+        "matches": 16,
+        "direct": 16
+      },
+      {
+        "key": "NUCXYBYBUFRVSS",
+        "smiles": "O=C(N(C)CCN(C)C=O)c1ccccc1",
+        "formula": "C12H16N2O2",
+        "score": 0.3345746643010231,
+        "matches": 7,
+        "direct": 4
+      },
+      {
+        "key": "RNDLYWKBDRVWPS",
+        "smiles": "O=C(NCCN(CCNC(=O)c1ccccc1)C(=O)c2ccccc2)C",
+        "formula": "C20H23N3O3",
+        "score": 0.3318082470164997,
+        "matches": 11,
+        "direct": 5
+      }
+    ],
+    "truth_formula": "C21H25N3O2",
+    "formulas": [
+      "C21H25N3O2",
+      "C18H26FN3O3",
+      "C18H29N3O2S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "CN(C)C1(C(=O)c2ccccc2)N(C)CCCN1C(=O)c1ccccc1"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "CC(C)NC(=O)NC(CC(=O)N1CC[SH](C)CC1)c1ccccc1"
+      ]
+    }
+  },
+  {
+    "position": 2965,
+    "source_row": 1492943,
+    "key": "DQKXQSGTHWVTAD",
+    "neighbors": [
+      {
+        "key": "TVHAMVOINIHMEX",
+        "smiles": "O1C(CN2CCOCC2)CN(N)C1=O",
+        "formula": "C8H15N3O3",
+        "score": 0.6386395605202136,
+        "matches": 22,
+        "direct": 22
+      },
+      {
+        "key": "AIECUUXSLHXKBY",
+        "smiles": "O[C@@H]1CN2C(OC(NC(=O)/C=C/C)=CC=C12)=O",
+        "formula": "C11H12N2O4",
+        "score": 0.42177591749890536,
+        "matches": 20,
+        "direct": 20
+      },
+      {
+        "key": "ZYGHJZDHTFUPRJ",
+        "smiles": "o1c2ccccc2ccc1=O",
+        "formula": "C9H6O2",
+        "score": 0.38226901163821686,
+        "matches": 17,
+        "direct": 17
+      },
+      {
+        "key": "IZGBPAAEPVNBGA",
+        "smiles": "O[C@@]1(C)C(O)C[C@H]2[C@@H]3CC[C@H]4Cc5n[nH]cc5C[C@]4(C)[C@H]3CC[C@@]12C",
+        "formula": "C21H32N2O2",
+        "score": 0.3795825407685985,
+        "matches": 17,
+        "direct": 4
+      }
+    ],
+    "truth_formula": "C17H27NO3",
+    "formulas": [
+      "C17H27NO3",
+      "C12H27N3O5",
+      "C13H23N7O"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "COC.CON.O=C(N1CCOCC1)N1CCOCC1"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "c1cc2n(c1)NCCOC1CCN(N1)N1CCN(CC1)N2"
+      ]
+    }
+  },
+  {
+    "position": 2229,
+    "source_row": 1107962,
+    "key": "YZFDJZAITMYYIJ",
+    "neighbors": [
+      {
+        "key": "ASWVTGNCAZCNNR",
+        "smiles": "S(=O)(=O)(Nc1nc(cc(n1)C)C)c2ccc(N)cc2",
+        "formula": "C12H14N4O2S",
+        "score": 0.31249139361511946,
+        "matches": 21,
+        "direct": 9
+      },
+      {
+        "key": "KZNIFHPLKGYRTM",
+        "smiles": "o1c2cc(O)cc(O)c2c(=O)cc1-c3ccc(O)cc3",
+        "formula": "C15H10O5",
+        "score": 0.21104025532794105,
+        "matches": 5,
+        "direct": 4
+      },
+      {
+        "key": "UPXWHTDKUKIQQQ",
+        "smiles": "ClC1C[C@@]23NCC[C@@]2(CC(=O)C(OC)=C3OC)C14CC=C(OC)C4=O",
+        "formula": "C18H22ClNO5",
+        "score": 0.1693591742363675,
+        "matches": 10,
+        "direct": 5
+      },
+      {
+        "key": "SQVRNKJHWKZAKO",
+        "smiles": "OC(=O)[C@@]1(O)O[C@H]([C@H](NC(=O)C)[C@@H](O)C1)[C@H](O)[C@H](O)CO",
+        "formula": "C11H19NO9",
+        "score": 0.16634297331778464,
+        "matches": 11,
+        "direct": 8
+      }
+    ],
+    "truth_formula": "C15H14F2N2O4S",
+    "formulas": [
+      "C18H13FN2O3S",
+      "C15H14F2N2O4S",
+      "C15H11F3N2O5"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "Cc1sc(NC(=O)O)c(C)c1NC(=O)c1ccc(OC(F)F)cc1"
+      ]
+    }
+  },
+  {
+    "position": 3736,
+    "source_row": 1877680,
+    "key": "NDAHMSFENNOMIA",
+    "neighbors": [],
+    "truth_formula": "C18H21F3N4O",
+    "formulas": [
+      "C20H22N4O3",
+      "C18H21F3N4O",
+      "C18H26N2O4S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 584,
+    "source_row": 297918,
+    "key": "HEKCDRMBCIKRBC",
+    "neighbors": [
+      {
+        "key": "OZQCZEAFOVHVSC",
+        "smiles": "S(C)CC[C@H](NC(=O)Cc1ccccc1)C(O)=O",
+        "formula": "C13H17NO3S",
+        "score": 0.37270760942033054,
+        "matches": 18,
+        "direct": 9
+      },
+      {
+        "key": "PYUSHNKNPOHWEZ",
+        "smiles": "S(C)CC[C@@H](NC=O)C(O)=O",
+        "formula": "C6H11NO3S",
+        "score": 0.37203612689916393,
+        "matches": 11,
+        "direct": 9
+      },
+      {
+        "key": "KYHLUUHBVODNHU",
+        "smiles": "S(C)CC[C@H](NC(=O)CCc1ccccc1)C(O)=O",
+        "formula": "C14H19NO3S",
+        "score": 0.3622667733719913,
+        "matches": 25,
+        "direct": 14
+      },
+      {
+        "key": "DZGWFCGJZKJUFP",
+        "smiles": "Oc1ccc(cc1)CCN",
+        "formula": "C8H11NO",
+        "score": 0.3301805054501856,
+        "matches": 16,
+        "direct": 16
+      }
+    ],
+    "truth_formula": "C13H19N3O3S",
+    "formulas": [
+      "C13H19N3O3S",
+      "C16H15N3O3",
+      "C15H20FNO2S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "CNCc1ccc(CS(=O)(=O)CNC(=O)N2CC2)cc1"
+      ]
+    }
+  },
+  {
+    "position": 2129,
+    "source_row": 1057950,
+    "key": "XXKRUWWKOKZDHN",
+    "neighbors": [
+      {
+        "key": "MTDHILKWIRSIHB",
+        "smiles": "S(O)(OC[C@H]1O[C@@H](O)[C@H](N)[C@@H](O)[C@@H]1O)(=O)=O",
+        "formula": "C6H13NO8S",
+        "score": 0.7255821183048867,
+        "matches": 10,
+        "direct": 7
+      },
+      {
+        "key": "MBBOMCVGYCRMEA",
+        "smiles": "OCCc1c[nH]c2ccccc12",
+        "formula": "C10H11NO",
+        "score": 0.5343985124959412,
+        "matches": 14,
+        "direct": 4
+      },
+      {
+        "key": "UYPYRKYUKCHHIB",
+        "smiles": "[O-][N+](C)(C)C",
+        "formula": "C3H9NO",
+        "score": 0.49766962238439466,
+        "matches": 5,
+        "direct": 0
+      },
+      {
+        "key": "WPYNTQYMFOTKRF",
+        "smiles": "OC[C@H]1O[C@H](O[C@H]2[C@H](N)C[C@H](N)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](N)[C@@H]1O",
+        "formula": "C12H25N3O7",
+        "score": 0.4459454581690535,
+        "matches": 8,
+        "direct": 4
+      }
+    ],
+    "truth_formula": "C11H9N7O",
+    "formulas": [
+      "C11H9N7O",
+      "C13H10FN5",
+      "C10H14ClN5O"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "C=CN1CCN(C(=O)n2c(Cl)cnc2N)CC1"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 3101,
+    "source_row": 1563533,
+    "key": "XSFJVAJPIHIPKU",
+    "neighbors": [
+      {
+        "key": "GJFCONYVAUNLKB",
+        "smiles": "F[C@]12[C@@H](CCC3=CC(=O)C=C[C@]13C)[C@@H]4C[C@@H](C)[C@](O)(C(=O)CO)[C@@]4(C)C[C@@H]2O",
+        "formula": "C22H29FO5",
+        "score": 0.6244580106584093,
+        "matches": 50,
+        "direct": 43
+      },
+      {
+        "key": "BELDMZMZMDSPHK",
+        "smiles": "O[C@]12CC=CC(=O)[C@]1(C)[C@H]3CC[C@@]4(C)[C@@H](CC[C@@H]4[C@H](C)[C@@H]5OC(=O)C(C)=C(C)C5)[C@@H]3[C@@H]6O[C@H]26",
+        "formula": "C28H38O5",
+        "score": 0.5337330545924698,
+        "matches": 44,
+        "direct": 39
+      },
+      {
+        "key": "YBJRYURJRZXQEU",
+        "smiles": "Oc1cc(cc2c1[C@H](C)CC[C@H]2[C@@H](C)CC/C=C(\\C)C=O)C(O)=O",
+        "formula": "C20H26O4",
+        "score": 0.42401183365395645,
+        "matches": 44,
+        "direct": 33
+      },
+      {
+        "key": "KRKRNFJPWDGGGZ",
+        "smiles": "O(C)C(=O)C=1C(=O)[C@](OC=1/C=C/C)(C)/C=C/C=C/CC",
+        "formula": "C16H20O4",
+        "score": 0.4210500123986028,
+        "matches": 34,
+        "direct": 9
+      }
+    ],
+    "truth_formula": "C24H31FO6",
+    "formulas": [
+      "C24H31FO6",
+      "C27H30O5",
+      "C25H29F3O3"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 3,
+      "top_25": [
+        "CC1CC2C3CC=C4CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1(C)C(=O)C(=O)OCO",
+        "CC1CC2C3CC=C4CC(=O)C=CC4(C)C3(C)C(O)CC2(C)C1(F)C(=O)OCOC=O",
+        "CC1CC2C3CC=C4CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1(C)OCOC(=O)C=O"
+      ]
+    }
+  },
+  {
+    "position": 1381,
+    "source_row": 685341,
+    "key": "PGXATDZNEHYMLF",
+    "neighbors": [],
+    "truth_formula": "C13H19N3O3",
+    "formulas": [
+      "C13H19N3O3",
+      "C11H18F3N3O",
+      "C15H20FNO2"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 3073,
+    "source_row": 1550997,
+    "key": "UCMIRNVEIXFBKS",
+    "neighbors": [
+      {
+        "key": "JJMDCOVWQOJGCB",
+        "smiles": "OC(=O)CCCCN",
+        "formula": "C5H11NO2",
+        "score": 0.3628621784458879,
+        "matches": 3,
+        "direct": 1
+      },
+      {
+        "key": "FFFHZYDWPBMWHY",
+        "smiles": "SCCC(N)C(O)=O",
+        "formula": "C4H9NO2S",
+        "score": 0.24582446627601898,
+        "matches": 3,
+        "direct": 2
+      }
+    ],
+    "truth_formula": "C3H7NO2",
+    "formulas": [
+      "C3H7NO2"
+    ],
+    "raw": {
+      "rank": 1,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "NC[13CH2]C(=O)O"
+      ]
+    },
+    "edited": {
+      "rank": 1,
+      "draws": 36,
+      "candidates": 2,
+      "top_25": [
+        "NCCC(=O)O",
+        "CCNC(=O)O"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 212,
+    "source_row": 103559,
+    "key": "CCWWNZJMFULHCR",
+    "neighbors": [
+      {
+        "key": "YJWBWQWUHVXPNC",
+        "smiles": "O1c2cc3c4c(-c5cc(OC)c(OC)cc5CC4N(C)CC3)c2OC1",
+        "formula": "C20H21NO4",
+        "score": 0.5570762181453074,
+        "matches": 9,
+        "direct": 7
+      },
+      {
+        "key": "BCOOSBAZNPOHJV",
+        "smiles": "O=C(CC)C1=Nc2c([nH]c(=O)[nH]c2=O)NC1",
+        "formula": "C9H10N4O3",
+        "score": 0.5194195595559398,
+        "matches": 17,
+        "direct": 4
+      },
+      {
+        "key": "FJPPZXLPFIVZIE",
+        "smiles": "O(c1cc2c3c(-c4ccccc4C(=O)[C@H]3N(CC2)C(=O)C)c1OC)C",
+        "formula": "C20H19NO4",
+        "score": 0.42595131888352217,
+        "matches": 10,
+        "direct": 6
+      },
+      {
+        "key": "CBOQJANXLMLOSS",
+        "smiles": "Oc1ccc(cc1OCC)C=O",
+        "formula": "C9H10O3",
+        "score": 0.42379530097108176,
+        "matches": 14,
+        "direct": 2
+      }
+    ],
+    "truth_formula": "C19H15FN4O",
+    "formulas": [
+      "C19H15FN4O",
+      "C17H14N6O2",
+      "C22H14N4"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 2,
+      "top_25": [
+        "CCOC1=c2[nH]cc3cnc([nH]c4ccc2cn4)=CN=C(C=N1)C3=O",
+        "C1=c2ccc(cc2)=c2ccc(cn2)=c2ccc(cn2)=Nc2cccc1n2"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2902,
+    "source_row": 1461368,
+    "key": "VJKIZWMSJFYGTI",
+    "neighbors": [],
+    "truth_formula": "C45H77O14P",
+    "formulas": [
+      "C45H77O14P",
+      "C56H72O6S",
+      "C46H81O9PS2"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2374,
+    "source_row": 1183182,
+    "key": "CYHFCBVFHBCQHF",
+    "neighbors": [],
+    "truth_formula": "C35H50N2O5",
+    "formulas": [
+      "C35H50N2O5",
+      "C32H54N2O5S",
+      "C30H50N4O7"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 3,
+      "top_25": [
+        "CC(CCC(=O)NC(Cc1c[nH]c2ccccc12)C(=O)O)C1CCC2C3CC(O)C4CC(O)CCC4(C)C3CCC12C",
+        "CC(CCC(=O)NC(Cc1c[nH][nH]c1=O)C(=O)O)C1CCC2C3CC(O)C4CC(O)CCC4(C)C3CCC12C.NO",
+        "CC(CCC(=O)C(Cc1c[nH]c2ccccc12)NC(=O)O)C1CCC2C3CC(O)C4CC(O)CCC4(C)C3CCC12C"
+      ]
+    }
+  },
+  {
+    "position": 4345,
+    "source_row": 2196524,
+    "key": "FAYYTQMQTAKHRM",
+    "neighbors": [
+      {
+        "key": "BHQCQFFYRZLCQQ",
+        "smiles": "OC(=O)CC[C@@H](C)[C@H]1CC[C@H]2[C@H]3[C@H](C[C@H](O)[C@]12C)[C@@]4(C)CC[C@@H](O)C[C@H]4C[C@H]3O",
+        "formula": "C24H40O5",
+        "score": 0.8348784411454004,
+        "matches": 73,
+        "direct": 57
+      },
+      {
+        "key": "GVGJRXSJJHLPGZ",
+        "smiles": "O[C@@H]1C(=C)[C@@H]2C[C@]13CCC4[C@](C)(CCC[C@]4(C)C3CC2)C(O)=O",
+        "formula": "C20H30O3",
+        "score": 0.5804492846088334,
+        "matches": 32,
+        "direct": 30
+      },
+      {
+        "key": "XEQHVCXFKPCQNM",
+        "smiles": "OC(=O)[C@@]1(C)CCC[C@]2(C)C3CC[C@H]4C[C@]3(CCC12)C=C4CO",
+        "formula": "C20H30O3",
+        "score": 0.5659613168610701,
+        "matches": 30,
+        "direct": 29
+      },
+      {
+        "key": "LLEBFOGPKXFKIL",
+        "smiles": "OC(=O)C(NC(=O)CCC(C)C1CCC2C3C(CC(O)C12C)C4(C)CCC(O)CC4CC3O)CO",
+        "formula": "C27H45NO7",
+        "score": 0.5339991419546626,
+        "matches": 50,
+        "direct": 45
+      }
+    ],
+    "truth_formula": "C27H46O6",
+    "formulas": [
+      "C27H46O6",
+      "C24H50O6S",
+      "C26H46N2O3S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "CC(CCC(=O)O)C1CCC2C3C(O)CC4CC(O)CCC4(C)C3CC(O)C12C.OC1CC1"
+      ]
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "CC(CCC(=O)O)C1CCC2C3C(O)CC4CC(O)CCC4(C)C3CC(O)C12C.OC1CC1"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "CC(CCCC([O])C([O])CO)C1CCC2C3C(O)CC4CC(O)CCC4(C)C3CC(O)C12C"
+      ]
+    }
+  },
+  {
+    "position": 4537,
+    "source_row": 2293848,
+    "key": "LOUPRKONTZGTKE",
+    "neighbors": [
+      {
+        "key": "MVAWJSIDNICKHF",
+        "smiles": "Oc1ccc2[nH]cc(c2c1)CCNC(=O)C",
+        "formula": "C12H14N2O2",
+        "score": 0.18735203528217,
+        "matches": 5,
+        "direct": 1
+      }
+    ],
+    "truth_formula": "C20H24N2O2",
+    "formulas": [
+      "C20H24N2O2",
+      "C15H24N4O4",
+      "C18H28O3S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 391,
+    "source_row": 195040,
+    "key": "FAWIFMKBPCVJRO",
+    "neighbors": [
+      {
+        "key": "LLSJTZKYHAGGNT",
+        "smiles": "OCC(=C\\C=C\\C(O)=O)/C=C/CCCCCCC",
+        "formula": "C15H24O3",
+        "score": 0.29882901824247865,
+        "matches": 21,
+        "direct": 20
+      },
+      {
+        "key": "QPEJHSFTZVMSJH",
+        "smiles": "Oc1cc(N)cc(c1)C(O)=O",
+        "formula": "C7H7NO3",
+        "score": 0.24210999943757558,
+        "matches": 29,
+        "direct": 29
+      },
+      {
+        "key": "JTDBVAYGXJVBEC",
+        "smiles": "OC(=O)/C=C/C=C(COC(=O)C)\\C=C\\CCCCCCC",
+        "formula": "C17H26O4",
+        "score": 0.23925832032575467,
+        "matches": 20,
+        "direct": 17
+      },
+      {
+        "key": "SCJZQKFFYIGMCI",
+        "smiles": "O[C@@H]([C@H]1CCCC=C1)[C@@]23NC(=O)[C@H](CC)[C@@]2(OC3=O)C",
+        "formula": "C15H21NO4",
+        "score": 0.23109037799254448,
+        "matches": 24,
+        "direct": 16
+      }
+    ],
+    "truth_formula": "C14H15F2N5O2",
+    "formulas": [
+      "C16H16F3N3O",
+      "C14H17F4NO3",
+      "C13H17F4N3O2"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 2,
+      "top_25": [
+        "C1CCC1.FCc1ccc(CC(F)(F)F)cc1.O=c1[nH]oo1",
+        "FC(F)(F)Cc1ccccc1.O=C1NNNCc2ccc1cc2"
+      ]
+    }
+  },
+  {
+    "position": 1477,
+    "source_row": 732281,
+    "key": "QGNDCGCYKJIRMF",
+    "neighbors": [
+      {
+        "key": "DAEYIVCTQUFNTM",
+        "smiles": "OC(=O)[C@@H](NC(=O)c1ccc2c(c1O)C(O[C@H](C)C2)=O)Cc3ccccc3",
+        "formula": "C20H19NO6",
+        "score": 0.7431236813617249,
+        "matches": 7,
+        "direct": 2
+      },
+      {
+        "key": "ZSWYXBSEVUNDFU",
+        "smiles": "O=C(c1c[nH]c2ccccc12)[C@@H]3N[C@@H](C[C@]3(C)C=C)C=C(C)C",
+        "formula": "C20H24N2O",
+        "score": 0.5440624380650174,
+        "matches": 20,
+        "direct": 19
+      },
+      {
+        "key": "BUXRLJCGHZZYNE",
+        "smiles": "OC(c1ccc(N)c(c1)C#N)CNC(C)C",
+        "formula": "C12H17N3O",
+        "score": 0.3803417697448929,
+        "matches": 15,
+        "direct": 14
+      },
+      {
+        "key": "UBMPKJKGUQDHRM",
+        "smiles": "O(c1ccc(c2ccccc12)C(=O)c3cn(c4ccccc34)CCCCC)C",
+        "formula": "C25H25NO2",
+        "score": 0.3268579536373717,
+        "matches": 11,
+        "direct": 10
+      }
+    ],
+    "truth_formula": "C17H18N4O3",
+    "formulas": [
+      "C17H18N4O3",
+      "C19H19FN2O2",
+      "C15H17F3N4O"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "O=C(O)N1CCN(NC(=O)N(c2ccccc2)c2ccccc2)C1"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 4199,
+    "source_row": 2116798,
+    "key": "YXSQSVWHKZZWDD",
+    "neighbors": [
+      {
+        "key": "DLRVVLDZNNYCBX",
+        "smiles": "OC[C@H]1O[C@H](OC[C@H]2OC(O)[C@H](O)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@H]1O",
+        "formula": "C12H22O11",
+        "score": 0.44809325253286747,
+        "matches": 7,
+        "direct": 5
+      },
+      {
+        "key": "HEBKCHPVOIAQTA",
+        "smiles": "OC([C@@H](O)CO)[C@@H](O)CO",
+        "formula": "C5H12O5",
+        "score": 0.4148545379929135,
+        "matches": 6,
+        "direct": 6
+      },
+      {
+        "key": "HDTRYLNUVZCQOY",
+        "smiles": "O[C@@H]1[C@H](O[C@H](O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H](O)[C@H]1O)CO",
+        "formula": "C12H22O11",
+        "score": 0.41190990107895764,
+        "matches": 7,
+        "direct": 5
+      },
+      {
+        "key": "GUBGYTABKSRVRQ",
+        "smiles": "O[C@@H]1O[C@H](CO)[C@@H](O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H](O)[C@H]1O",
+        "formula": "C12H22O11",
+        "score": 0.41055917844199064,
+        "matches": 9,
+        "direct": 5
+      }
+    ],
+    "truth_formula": "C36H56O12",
+    "formulas": [
+      "C36H56O12",
+      "C37H52N4O8",
+      "C33H57FO13"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 1349,
+    "source_row": 665011,
+    "key": "OVUPXKXRKGROQE",
+    "neighbors": [
+      {
+        "key": "YCBKBUUDECGKKX",
+        "smiles": "Oc1cc2c(cc1OC)CCN3Cc4cc(OC)c(OC)cc4C[C@@H]23",
+        "formula": "C20H23NO4",
+        "score": 0.5770990174336852,
+        "matches": 35,
+        "direct": 15
+      },
+      {
+        "key": "BMCZTYDZHNTKPR",
+        "smiles": "Oc1cc2c(cc1OC)[C@@H]3N(CC2)Cc4c(ccc(OC)c4OC)C3",
+        "formula": "C20H23NO4",
+        "score": 0.43740595828254375,
+        "matches": 13,
+        "direct": 4
+      },
+      {
+        "key": "ZGJHFPBCIVRXAQ",
+        "smiles": "OCc1ccn2c1C(=O)CC2",
+        "formula": "C8H9NO2",
+        "score": 0.37129374831001044,
+        "matches": 29,
+        "direct": 27
+      },
+      {
+        "key": "JHYXBPPMXZIHKG",
+        "smiles": "Oc1ccc(cc1)C2COc3cc(O)ccc3C2=O",
+        "formula": "C15H12O4",
+        "score": 0.36148426820462276,
+        "matches": 32,
+        "direct": 23
+      }
+    ],
+    "truth_formula": "C16H19N3O2",
+    "formulas": [
+      "C16H19N3O2",
+      "C13H20FN3O3",
+      "C13H23N3O2S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "CON1CCC1.Cc1cnc2c(=O)c2n1.c1ccccc1"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 3,
+      "top_25": [
+        "Cc1cc2cc3c1CN(CC3)C(=O)CO2.Cc1cn[nH]c1",
+        "Cc1cc(C)cc(OCC(=O)N2CCc3[nH]ncc3C2)c1",
+        "Cc1ccc(OCC(=O)N2CCc3[nH]ncc3C2)cc1C"
+      ]
+    }
+  },
+  {
+    "position": 180,
+    "source_row": 89974,
+    "key": "BVPIPULZSZQWOC",
+    "neighbors": [
+      {
+        "key": "OGJPXUAPXNRGGI",
+        "smiles": "Fc1cc2c(=O)c(cn(c2cc1N3CCNCC3)CC)C(O)=O",
+        "formula": "C16H18FN3O3",
+        "score": 0.4263279287689132,
+        "matches": 13,
+        "direct": 3
+      },
+      {
+        "key": "ZEKZLJVOYLTDKK",
+        "smiles": "Fc1c(N2CCNC(C)C2)c(F)cc3c1n(cc(c3=O)C(O)=O)CC",
+        "formula": "C17H19F2N3O3",
+        "score": 0.4089827194348584,
+        "matches": 11,
+        "direct": 2
+      },
+      {
+        "key": "XUBOMFCQGDBHNK",
+        "smiles": "Fc1cc2c(=O)c(cn(c2c(OC)c1N3CCNC(C)C3)C4CC4)C(O)=O",
+        "formula": "C19H22FN3O4",
+        "score": 0.3775502241509544,
+        "matches": 9,
+        "direct": 1
+      },
+      {
+        "key": "YDGMGEXADBMOMJ",
+        "smiles": "OC(=O)[C@@H](N)CCCN=C(N)N(C)C",
+        "formula": "C8H18N4O2",
+        "score": 0.36794805868746094,
+        "matches": 7,
+        "direct": 2
+      }
+    ],
+    "truth_formula": "C11H15N3O2S2",
+    "formulas": [
+      "C13H16ClNO2S",
+      "C13H13ClFNO3",
+      "C11H12FN3O3S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 4746,
+    "source_row": 2404485,
+    "key": "TYIYMOAHACZAMQ",
+    "neighbors": [
+      {
+        "key": "UMCDODPBPQMWQP",
+        "smiles": "S(O)(Oc1ccc(cc1OC)CCC(O)=O)(=O)=O",
+        "formula": "C10H12O7S",
+        "score": 0.374282309130449,
+        "matches": 7,
+        "direct": 7
+      },
+      {
+        "key": "BOLQJTPHPSDZHR",
+        "smiles": "Oc1ccc(cc1OC)CCC(O)=O",
+        "formula": "C10H12O4",
+        "score": 0.3104927647798382,
+        "matches": 9,
+        "direct": 9
+      },
+      {
+        "key": "NAPRTQGTRSLKIA",
+        "smiles": "O[C@]1(COC(=O)C=Cc2ccc(O)c(O)c2)C[C@]34C[C@H]1CCC3[C@@]5(CCCC(C)(C)C5CC4)CO",
+        "formula": "C29H40O6",
+        "score": 0.29134287630587774,
+        "matches": 3,
+        "direct": 3
+      },
+      {
+        "key": "FXUGCPSWUXEJQN",
+        "smiles": "Oc1cc(ccc1O)C=CC(OC[C@H](Cc2ccc(O)c(OC)c2)C(Cc3ccc(O)c(OC)c3)COC(=O)C)=O",
+        "formula": "C31H34O10",
+        "score": 0.24180501855793166,
+        "matches": 4,
+        "direct": 4
+      }
+    ],
+    "truth_formula": "C20H20FNO4",
+    "formulas": [
+      "C20H20FNO4",
+      "C18H19N3O5",
+      "C18H17F2N5O"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "COc1cc(Cc2cn(C(=O)O)c(=O)[nH]2)ccc1ON.c1ccccc1"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "O=C(NC1NCOc2ccc3c(c2)C(N1)c1coc(c1)OCO3)C1CC1"
+      ]
+    }
+  },
+  {
+    "position": 108,
+    "source_row": 52403,
+    "key": "BAVTXSXALKJBRJ",
+    "neighbors": [],
+    "truth_formula": "C17H21N3O2",
+    "formulas": [
+      "C17H21N3O2",
+      "C14H22FN3O3",
+      "C14H25N3O2S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 1048,
+    "source_row": 520409,
+    "key": "LVFBCOAKDPNDOL",
+    "neighbors": [
+      {
+        "key": "DIVQKHQLANKJQO",
+        "smiles": "Oc1ccc(cc1OC)CCN",
+        "formula": "C9H13NO2",
+        "score": 0.43949513202392193,
+        "matches": 33,
+        "direct": 33
+      },
+      {
+        "key": "NDAUXUAQIAJITI",
+        "smiles": "OCc1cc(ccc1O)C(O)CNC(C)(C)C",
+        "formula": "C13H21NO3",
+        "score": 0.43816037780846645,
+        "matches": 31,
+        "direct": 27
+      },
+      {
+        "key": "LLSJTZKYHAGGNT",
+        "smiles": "OCC(=C\\C=C\\C(O)=O)/C=C/CCCCCCC",
+        "formula": "C15H24O3",
+        "score": 0.41920488323211413,
+        "matches": 30,
+        "direct": 28
+      },
+      {
+        "key": "IMKHDCBNRDRUEB",
+        "smiles": "O1C2(C)CCCC(C)(C)C2=CC1=O",
+        "formula": "C11H16O2",
+        "score": 0.41500953482655556,
+        "matches": 35,
+        "direct": 35
+      }
+    ],
+    "truth_formula": "C13H16N2O3S",
+    "formulas": [
+      "C13H16N2O3S",
+      "C13H13FN2O4",
+      "C16H12N2O3"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "COc1cc(CSn2cccn2)cc(OC)c1OC"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "COc1cc(C)c(S(=O)(=O)n2nccc2C)cc1C"
+      ]
+    }
+  },
+  {
+    "position": 4590,
+    "source_row": 2319644,
+    "key": "NLZCOTZRUWYPTP",
+    "neighbors": [],
+    "truth_formula": "C22H22O10",
+    "formulas": [
+      "C22H22O10",
+      "C23H18N4O6",
+      "C22H27BrN2O3"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 4019,
+    "source_row": 2029092,
+    "key": "UVZKVRWSYKNEDF",
+    "neighbors": [
+      {
+        "key": "VDPBOXNUGJUIBV",
+        "smiles": "o1c2cccc(OC)c2c(=O)c3c1cc(O)c(OC)c3O",
+        "formula": "C15H12O6",
+        "score": 0.26745783876349793,
+        "matches": 3,
+        "direct": 2
+      },
+      {
+        "key": "IHVRWFJGOIWMGC",
+        "smiles": "Oc1cc(cc(O)c1)/C=C/c2ccc(OC)cc2",
+        "formula": "C15H14O3",
+        "score": 0.24743244473987497,
+        "matches": 4,
+        "direct": 3
+      },
+      {
+        "key": "BHHGXPLMPWCGHP",
+        "smiles": "NCCc1ccccc1",
+        "formula": "C8H11N",
+        "score": 0.18998348585670444,
+        "matches": 3,
+        "direct": 3
+      },
+      {
+        "key": "RMLPZKRPSQVRAB",
+        "smiles": "P(Oc1cccc(c1)C)(Oc2cccc(c2)C)(Oc3cccc(c3)C)=O",
+        "formula": "C21H21O4P",
+        "score": 0.16505202737658237,
+        "matches": 5,
+        "direct": 2
+      }
+    ],
+    "truth_formula": "C18H16ClN3O",
+    "formulas": [
+      "C18H16ClN3O",
+      "C16H15N5OS",
+      "C18H15NO5"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 387,
+    "source_row": 191158,
+    "key": "DYUPDGSUEGHPKP",
+    "neighbors": [],
+    "truth_formula": "C19H22N2O2",
+    "formulas": [
+      "C19H22N2O2",
+      "C16H23FN2O3",
+      "C14H22F4N2O"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 648,
+    "source_row": 331654,
+    "key": "HWKSNXYBUBDYHY",
+    "neighbors": [
+      {
+        "key": "JEKMKNDURXDJAD",
+        "smiles": "o1ccc2c1C=C[C@@]3(C)[C@@H]4CC[C@@H]5C[C@]4(C[C@]5(O)CO)CC[C@H]23",
+        "formula": "C20H26O3",
+        "score": 0.2620087391738132,
+        "matches": 8,
+        "direct": 3
+      },
+      {
+        "key": "DIFCQUCKDCMGLZ",
+        "smiles": "OCC(/C)=C/CCC(/C)=C/CN[C@@H](CCC(O)=O)C(O)=O",
+        "formula": "C15H25NO5",
+        "score": 0.26200100241023205,
+        "matches": 11,
+        "direct": 5
+      },
+      {
+        "key": "JWAMITQWVNMVIW",
+        "smiles": "OC(=O)CC(CCC)C=1C(C)(C)C(CC2(CC=C(C)C)C=1OC(=O)C(C2=O)=C(O)CC(C)C)CC=C(C)C",
+        "formula": "C32H48O6",
+        "score": 0.22703893506851364,
+        "matches": 8,
+        "direct": 5
+      },
+      {
+        "key": "NFWKVWVWBFBAOV",
+        "smiles": "OC(=O)[C@]1(C)CCC[C@@]2(c3ccc(cc3CC[C@@H]12)C(C)C)C",
+        "formula": "C20H28O2",
+        "score": 0.21345432112170787,
+        "matches": 3,
+        "direct": 1
+      }
+    ],
+    "truth_formula": "C15H22BrN3O2",
+    "formulas": [
+      "C15H22BrN3O2",
+      "C14H18ClN5O2S",
+      "C15H18ClN3O5"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": 1,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "Cn1cc(Br)cc1C(=O)NC1CCCC1N1CCC(O)C1"
+      ]
+    }
+  },
+  {
+    "position": 723,
+    "source_row": 367384,
+    "key": "IQDIPDHSJRYJIK",
+    "neighbors": [
+      {
+        "key": "WWUJVTWKCIUWTB",
+        "smiles": "O1C2=C(C[C@]3(C)[C@@H](C)CCC4C(C)(C)CCC[C@]134)C(=O)C(N)=CC2=O",
+        "formula": "C21H29NO3",
+        "score": 0.6805520345515579,
+        "matches": 25,
+        "direct": 17
+      },
+      {
+        "key": "AZQJCMKZNJKNSU",
+        "smiles": "O1c2cc(cc(OC)c2OC1)C[C@@H]3NC[C@@H](N(C3)C(=O)C)Cc4ccccc4",
+        "formula": "C22H26N2O4",
+        "score": 0.3230544076723466,
+        "matches": 15,
+        "direct": 5
+      },
+      {
+        "key": "AIECUUXSLHXKBY",
+        "smiles": "O[C@@H]1CN2C(OC(NC(=O)/C=C/C)=CC=C12)=O",
+        "formula": "C11H12N2O4",
+        "score": 0.24621944101175475,
+        "matches": 19,
+        "direct": 11
+      },
+      {
+        "key": "NHMMAMIRMITGRD",
+        "smiles": "o1c2c(c(O)c(c(OC)c2C)C)c(=O)cc1-c3ccc(OC)cc3",
+        "formula": "C19H18O5",
+        "score": 0.1992553329299684,
+        "matches": 6,
+        "direct": 6
+      }
+    ],
+    "truth_formula": "C18H21N3O4",
+    "formulas": [
+      "C18H21N3O4",
+      "C19H19F2N3O",
+      "C20H22FNO3"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": 1,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "COc1cccc(N2CCN(C(=O)c3c[nH]c(=O)cc3OC)CC2)c1"
+      ]
+    }
+  },
+  {
+    "position": 4920,
+    "source_row": 2502418,
+    "key": "INUXWFRRIHHHCL",
+    "neighbors": [
+      {
+        "key": "BIABMEZBCHDPBV",
+        "smiles": "P(O)(OCC(OC(=O)CCCCCCCCCCCCCCC)COC(=O)CCCCCCCCCCCCCCC)(OCC(O)CO)=O",
+        "formula": "C38H75O10P",
+        "score": 0.48757661283520437,
+        "matches": 4,
+        "direct": 3
+      },
+      {
+        "key": "OPVZUEPSMJNLOM",
+        "smiles": "P(O)(O)(OCC(OC(=O)CCCCCCCC=CCCCCCCCC)COC(=O)CCCCCCCCCCCCCCC)=O",
+        "formula": "C37H71O8P",
+        "score": 0.3276489806723747,
+        "matches": 4,
+        "direct": 4
+      },
+      {
+        "key": "AHLPYLCGLGNGPF",
+        "smiles": "Oc1ccc(cc1)-c2cc3c4c(c5cc(OC)ccc5c3-c6ccc(OC)cc6)C(O[C@@H](c4c2)c7ccc(O)cc7)=O",
+        "formula": "C36H26O6",
+        "score": 0.15438902632956092,
+        "matches": 3,
+        "direct": 0
+      }
+    ],
+    "truth_formula": "C41H82NO10P",
+    "formulas": [
+      "C41H82NO10P",
+      "C48H77NO7",
+      "C40H83N3O7P2"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 1089,
+    "source_row": 543651,
+    "key": "MHWROHGGTAIXGH",
+    "neighbors": [
+      {
+        "key": "YKONWVIRECCMQE",
+        "smiles": "Oc1c(-n2nc3ccccc3n2)cc(cc1CC=C)C",
+        "formula": "C16H15N3O",
+        "score": 0.4662774531837027,
+        "matches": 34,
+        "direct": 19
+      },
+      {
+        "key": "IBRKLUSXDYATLG",
+        "smiles": "Oc1cc2c(cc1O)[C@@H](NCC2)C",
+        "formula": "C10H13NO2",
+        "score": 0.41650623552339716,
+        "matches": 19,
+        "direct": 18
+      },
+      {
+        "key": "CEIXWJHURKEBMQ",
+        "smiles": "O(c1cc2c(cc1OC)CCNC2)C",
+        "formula": "C11H15NO2",
+        "score": 0.40509223028548785,
+        "matches": 30,
+        "direct": 26
+      },
+      {
+        "key": "QFSIYRFDLATYCH",
+        "smiles": "Oc1ccc(cc1)Cc2nc([nH]c2Cc3ccc(OC)cc3)N",
+        "formula": "C18H19N3O2",
+        "score": 0.38229561354964353,
+        "matches": 40,
+        "direct": 16
+      }
+    ],
+    "truth_formula": "C14H14N6",
+    "formulas": [
+      "C14H14N6",
+      "C11H18N6S",
+      "C13H19ClN4"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "Cc1cc(CNc2ccncn2)ccc1-n1cncn1"
+      ]
+    }
+  },
+  {
+    "position": 1289,
+    "source_row": 635942,
+    "key": "OGGBSAJXFSZUPW",
+    "neighbors": [
+      {
+        "key": "SDDLEVPIDBLVHC",
+        "smiles": "Oc1ccc(cc1)C2(c3ccc(O)cc3)CCCCC2",
+        "formula": "C18H20O2",
+        "score": 0.5189428330071995,
+        "matches": 5,
+        "direct": 5
+      },
+      {
+        "key": "BNRNXUUZRGQAQC",
+        "smiles": "S(=O)(=O)(N1CCN(C)CC1)c2ccc(OCC)c(c2)-c3[nH]c4c(nn(c4c(=O)n3)C)CCC",
+        "formula": "C22H30N6O4S",
+        "score": 0.3022682855695993,
+        "matches": 5,
+        "direct": 0
+      },
+      {
+        "key": "SPCJQQBYWVGMQG",
+        "smiles": "Oc1cc(Oc2cc(cc(O)c2)C)cc(c1)C",
+        "formula": "C14H14O3",
+        "score": 0.229564796573379,
+        "matches": 4,
+        "direct": 1
+      },
+      {
+        "key": "URFCJEUYXNAHFI",
+        "smiles": "Oc1cc(O)c2c(OC(c3ccccc3)CC2=O)c1",
+        "formula": "C15H12O4",
+        "score": 0.1972774328775086,
+        "matches": 7,
+        "direct": 4
+      }
+    ],
+    "truth_formula": "C16H22N2O3S",
+    "formulas": [
+      "C16H22N2O3S",
+      "C19H18N2O3",
+      "C13H26N2O3S2"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 4758,
+    "source_row": 2409476,
+    "key": "UFKTZIXVYHGAES",
+    "neighbors": [
+      {
+        "key": "CBQYNPHHHJTCJS",
+        "smiles": "OC12c3ccccc3NC1N(C)CC2",
+        "formula": "C11H14N2O",
+        "score": 0.39351783397273266,
+        "matches": 3,
+        "direct": 0
+      },
+      {
+        "key": "GXFOBPWUVXXUIF",
+        "smiles": "O1c2c-3c4c(cc2OC1)CCN(C)[C@@H]4Cc5cc(OC)ccc-35",
+        "formula": "C19H19NO3",
+        "score": 0.35530018966000565,
+        "matches": 3,
+        "direct": 0
+      },
+      {
+        "key": "YJWBWQWUHVXPNC",
+        "smiles": "O1c2cc3c4c(-c5cc(OC)c(OC)cc5CC4N(C)CC3)c2OC1",
+        "formula": "C20H21NO4",
+        "score": 0.34932269249090425,
+        "matches": 3,
+        "direct": 0
+      },
+      {
+        "key": "UVDQDNQWGQFIAO",
+        "smiles": "O1c2c-3c4c(cc2OC1)CCN(C)C4Cc5c-3ccc(OC)c5OC",
+        "formula": "C20H21NO4",
+        "score": 0.34807876026162876,
+        "matches": 6,
+        "direct": 0
+      }
+    ],
+    "truth_formula": "C16H20N2O",
+    "formulas": [
+      "C13H24N2OS",
+      "C14H24O4",
+      "C13H21FN2O2"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 4250,
+    "source_row": 2142626,
+    "key": "AEDDIBAIWPIIBD",
+    "neighbors": [],
+    "truth_formula": "C19H18O11",
+    "formulas": [
+      "C26H14O6",
+      "C23H18O6S",
+      "C14H18N2O13"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2017,
+    "source_row": 994637,
+    "key": "WNSNWIWUNAIFQF",
+    "neighbors": [
+      {
+        "key": "VEYYWZRYIYDQJM",
+        "smiles": "OC(=O)C(NC(=O)C)CCCCN",
+        "formula": "C8H16N2O3",
+        "score": 0.471056792419924,
+        "matches": 14,
+        "direct": 14
+      },
+      {
+        "key": "ZXMUJXQVKSZAHF",
+        "smiles": "OC(=O)[C@@H](NC(=O)Cc1ccccc1)CCCCN",
+        "formula": "C14H20N2O3",
+        "score": 0.4221539846157692,
+        "matches": 9,
+        "direct": 8
+      },
+      {
+        "key": "JDWQKEDNYPBKTN",
+        "smiles": "O[C@@H]1O[C@@H](CC[C@@H]1NC(=O)C[C@H]([N+]#[C-])C)CNC(=O)C[C@H]([N+]#[C-])C",
+        "formula": "C16H24N4O4",
+        "score": 0.33217785883321077,
+        "matches": 30,
+        "direct": 25
+      },
+      {
+        "key": "KDXKERNSBIXSRK",
+        "smiles": "OC(=O)C(N)CCCCN",
+        "formula": "C6H14N2O2",
+        "score": 0.32718359138661585,
+        "matches": 4,
+        "direct": 4
+      }
+    ],
+    "truth_formula": "C13H26N4O4S",
+    "formulas": [
+      "C13H26N4O4S",
+      "C18H23FN2O3",
+      "C18H26N2O2S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2923,
+    "source_row": 1472142,
+    "key": "YCBRTSYWJMECAH",
+    "neighbors": [],
+    "truth_formula": "C26H56P+",
+    "formulas": [
+      "C25H53NO2",
+      "C24H53N3O",
+      "C21H49N7"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 994,
+    "source_row": 496138,
+    "key": "LICZFQPHOLOIIG",
+    "neighbors": [
+      {
+        "key": "YYDKVVVFFQFPQC",
+        "smiles": "O(c1ccc2[nH]c3c(c2c1)C[C@@H]4[N@@+]5([O-])C/C([C@H](C[C@@H]35)[C@@H]4C(OC)=O)=C/C)C",
+        "formula": "C21H24N2O4",
+        "score": 0.34857539604048415,
+        "matches": 46,
+        "direct": 44
+      },
+      {
+        "key": "YCBKBUUDECGKKX",
+        "smiles": "Oc1cc2c(cc1OC)CCN3Cc4cc(OC)c(OC)cc4C[C@@H]23",
+        "formula": "C20H23NO4",
+        "score": 0.244418547430663,
+        "matches": 25,
+        "direct": 22
+      },
+      {
+        "key": "JRPWTYGKVNMSIR",
+        "smiles": "OCC(C)CCC[C@H](C)[C@H]1c2cc(cc(O)c2[C@H](C)CC1)C(O)=O",
+        "formula": "C20H30O4",
+        "score": 0.24003729207809762,
+        "matches": 17,
+        "direct": 17
+      },
+      {
+        "key": "ICJJPTZLMALYBH",
+        "smiles": "OCC1=CC(=O)C2=C(C)C[C@@H](OC(=O)Cc3ccc(O)cc3)[C@H]4[C@H](C)C(O[C@@H]4[C@@H]12)=O",
+        "formula": "C23H24O7",
+        "score": 0.2219516097672203,
+        "matches": 30,
+        "direct": 15
+      }
+    ],
+    "truth_formula": "C19H18F3N3O2",
+    "formulas": [
+      "C19H18F3N3O2",
+      "C22H17F2N3O",
+      "C19H16FN7O"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 945,
+    "source_row": 471808,
+    "key": "KVBXAZVWHFNKSJ",
+    "neighbors": [
+      {
+        "key": "WPVFJKSGQUFQAP",
+        "smiles": "OCC(OCn1cnc2c(=O)nc([nH]c12)N)COC(=O)[C@@H](N)C(C)C",
+        "formula": "C14H22N6O5",
+        "score": 0.7984080375845307,
+        "matches": 8,
+        "direct": 6
+      },
+      {
+        "key": "MVMSCBBUIHUTGJ",
+        "smiles": "P(O)(OCC1OC(n2cnc3c2[nH]c(nc3=O)N)C(O)C1O)(OP(O)(OC4OC(CO)C(O)C(O)C4O)=O)=O",
+        "formula": "C16H25N5O16P2",
+        "score": 0.7707425878098171,
+        "matches": 3,
+        "direct": 3
+      },
+      {
+        "key": "HDOVUKNUBWVHOX",
+        "smiles": "O(Cn1cnc2c1[nH]c(nc2=O)N)CCOC(=O)[C@@H](N)C(C)C",
+        "formula": "C13H20N6O4",
+        "score": 0.7650912342025838,
+        "matches": 10,
+        "direct": 6
+      },
+      {
+        "key": "NHZMQXZHNVQTQA",
+        "smiles": "OCc1cnc(c(O)c1CN)C",
+        "formula": "C8H12N2O2",
+        "score": 0.7496720329627772,
+        "matches": 7,
+        "direct": 7
+      }
+    ],
+    "truth_formula": "C13H13F4N3O",
+    "formulas": [
+      "C13H13F4N3O",
+      "C15H14FN3O3",
+      "C16H12F3N3"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "Nc1[nH]c(=O)c2nc1C(C1C(CF)C1C1C(F)C1F)C2F"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 4905,
+    "source_row": 2496796,
+    "key": "FYJGEHHLYUAEHD",
+    "neighbors": [],
+    "truth_formula": "C44H77O10P",
+    "formulas": [
+      "C44H77O10P",
+      "C46H72N2O9",
+      "C48H77O5PS"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 3,
+      "top_25": [
+        "CCCCCC=CCC=CCC=CCCCCCCC(=O)OCC(COP(=O)(O)OCC(O)CO)OC(=O)CCCCCCCC=CCC=CCCCCC",
+        "CCCCCC=CCC=CCC=CCCCCCCCC(=O)OCC(COP(=O)(O)OCC(O)CO)OC(=O)CCCCCCC=CCC=CCCCCC",
+        "CCCCCC=CCC=CCC=CCCCCCCCCC(=O)OCC(COP(=O)(O)OCC(O)CO)OC(=O)CCCCCC=CCC=CCCCCC"
+      ]
+    }
+  },
+  {
+    "position": 2431,
+    "source_row": 1208984,
+    "key": "GRJLXWBXDGYECL",
+    "neighbors": [
+      {
+        "key": "CXMIZBYDTIGEEV",
+        "smiles": "OCC=1c2ccncc2[C@@H](C)C=1",
+        "formula": "C10H11NO",
+        "score": 0.5746748991634875,
+        "matches": 28,
+        "direct": 28
+      },
+      {
+        "key": "MBBOMCVGYCRMEA",
+        "smiles": "OCCc1c[nH]c2ccccc12",
+        "formula": "C10H11NO",
+        "score": 0.5654733398712647,
+        "matches": 41,
+        "direct": 41
+      },
+      {
+        "key": "APJYDQYYACXCRM",
+        "smiles": "[nH]1cc(c2ccccc12)CCN",
+        "formula": "C10H12N2",
+        "score": 0.5244479135100146,
+        "matches": 36,
+        "direct": 36
+      },
+      {
+        "key": "NCIKQJBVUNUXLW",
+        "smiles": "[nH]1cc(c2ccccc12)CCNC",
+        "formula": "C11H14N2",
+        "score": 0.5190278775850724,
+        "matches": 38,
+        "direct": 37
+      }
+    ],
+    "truth_formula": "C18H22N4O2",
+    "formulas": [
+      "C18H22N4O2",
+      "C20H23FN2O",
+      "C15H26N4O2S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "CC(=O)NC1(C)CCN1C(=O)c1[nH]c(-c2cccc(C)c2)nc1C"
+      ]
+    }
+  },
+  {
+    "position": 1448,
+    "source_row": 718586,
+    "key": "PZFNQEUKYGCNBU",
+    "neighbors": [
+      {
+        "key": "ZSWYXBSEVUNDFU",
+        "smiles": "O=C(c1c[nH]c2ccccc12)[C@@H]3N[C@@H](C[C@]3(C)C=C)C=C(C)C",
+        "formula": "C20H24N2O",
+        "score": 0.5224948255660914,
+        "matches": 8,
+        "direct": 7
+      },
+      {
+        "key": "WQTYIKZACFUZJB",
+        "smiles": "O=C(c1c[nH]c2ccccc12)[C@H]3N=C(C)C[C@]3(C)C=C",
+        "formula": "C17H18N2O",
+        "score": 0.38529007581738434,
+        "matches": 8,
+        "direct": 7
+      },
+      {
+        "key": "BUXRLJCGHZZYNE",
+        "smiles": "OC(c1ccc(N)c(c1)C#N)CNC(C)C",
+        "formula": "C12H17N3O",
+        "score": 0.38384995225622043,
+        "matches": 7,
+        "direct": 6
+      },
+      {
+        "key": "UBMPKJKGUQDHRM",
+        "smiles": "O(c1ccc(c2ccccc12)C(=O)c3cn(c4ccccc34)CCCCC)C",
+        "formula": "C25H25NO2",
+        "score": 0.31432127107415814,
+        "matches": 4,
+        "direct": 4
+      }
+    ],
+    "truth_formula": "C18H20N4O2",
+    "formulas": [
+      "C18H20N4O2",
+      "C15H24N4O2S",
+      "C20H21FN2O"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "C=CC1(C)CC(C)=NC(C(=O)c2c[nH]c3ccccc23)=NN1.C=O"
+      ]
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 2,
+      "top_25": [
+        "O=C(c1cccc2cc[nH]c12)N1CCCC(n2[nH]ccc2=O)CC1",
+        "CC1=NC(=O)N1C1CCCN(C(=O)c2cccc3cc[nH]c23)CC1"
+      ]
+    }
+  },
+  {
+    "position": 4143,
+    "source_row": 2089550,
+    "key": "XQUGJIFOYBNDBQ",
+    "neighbors": [],
+    "truth_formula": "C18H28O3",
+    "formulas": [
+      "C18H28O3",
+      "C14H24N6O",
+      "C16H25FN4"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "CNCN.CNn1ccccc1=O.c1cn2c(n1)CCC2"
+      ]
+    }
+  },
+  {
+    "position": 1120,
+    "source_row": 554440,
+    "key": "MNSHCAUDSAYQBT",
+    "neighbors": [
+      {
+        "key": "NSSZSHIFBOBUKY",
+        "smiles": "O[C@@]1(C)CC(O[C@@H]2Cc3c(O[C@H]12)cc(O)cc3O)=O",
+        "formula": "C13H14O6",
+        "score": 0.4837151942541924,
+        "matches": 10,
+        "direct": 9
+      },
+      {
+        "key": "XHCICOLGLYLOAA",
+        "smiles": "O(C)C1=Cc2ccnc3cc4cc(OC)c(OC)cc4c(c23)C1=O",
+        "formula": "C19H15NO4",
+        "score": 0.2137701520121735,
+        "matches": 9,
+        "direct": 8
+      },
+      {
+        "key": "HKSZLNNOFSGOKW",
+        "smiles": "O(C)C1C(NC)CC2OC1(n3c4c(c5c(c6c7ccccc7n2c46)C(=O)NC5)c8ccccc38)C",
+        "formula": "C28H26N4O3",
+        "score": 0.2004908195500481,
+        "matches": 5,
+        "direct": 1
+      }
+    ],
+    "truth_formula": "C15H17ClN2O3S",
+    "formulas": [
+      "C15H17ClN2O3S",
+      "C15H14ClFN2O4",
+      "C15H14F2N2O3S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2065,
+    "source_row": 1020852,
+    "key": "XBZKNHCENZEQFR",
+    "neighbors": [
+      {
+        "key": "BOLQJTPHPSDZHR",
+        "smiles": "Oc1ccc(cc1OC)CCC(O)=O",
+        "formula": "C10H12O4",
+        "score": 0.36221711170675297,
+        "matches": 3,
+        "direct": 3
+      }
+    ],
+    "truth_formula": "C16H25NO3S",
+    "formulas": [
+      "C16H25NO3S",
+      "C19H21NO3",
+      "C13H29NO3S2"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 2,
+      "top_25": [
+        "CCC.COc1cc(CCC(=O)O)ccc1N1CCCS1",
+        "CCCc1c(=O)cc2[nH]c(O)cccccccc1cc2OC"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 2,
+      "top_25": [
+        "CC(C)(Cc1ccccc1)NC(=O)CS(=O)(=O)C(C)(C)C",
+        "CCC(C)(C)S(=O)(=O)CC(=O)NC(C)(C)c1ccccc1"
+      ]
+    }
+  },
+  {
+    "position": 254,
+    "source_row": 126438,
+    "key": "CPIWUHSTLNKLHE",
+    "neighbors": [
+      {
+        "key": "VNFFERABYLYUPG",
+        "smiles": "O=C(N(CCNC=O)CCN(CC)C(=O)c1ccccc1)c2ccccc2",
+        "formula": "C21H25N3O3",
+        "score": 0.583011738614334,
+        "matches": 4,
+        "direct": 2
+      },
+      {
+        "key": "VKDBKPFDLHNSMR",
+        "smiles": "O=C(N(CCNC(=O)C)CCN(C)C(=O)C)c1ccccc1",
+        "formula": "C16H23N3O3",
+        "score": 0.5670864079035173,
+        "matches": 4,
+        "direct": 2
+      },
+      {
+        "key": "CJGIGGLKQJCAHE",
+        "smiles": "OCCN(CCN(CCNC(=O)C)C(=O)c1ccccc1)C(=O)C",
+        "formula": "C17H25N3O4",
+        "score": 0.5211310247468288,
+        "matches": 6,
+        "direct": 4
+      },
+      {
+        "key": "RNDLYWKBDRVWPS",
+        "smiles": "O=C(NCCN(CCNC(=O)c1ccccc1)C(=O)c2ccccc2)C",
+        "formula": "C20H23N3O3",
+        "score": 0.4959067924061171,
+        "matches": 7,
+        "direct": 3
+      }
+    ],
+    "truth_formula": "C15H23FN2O2S",
+    "formulas": [
+      "C15H23FN2O2S",
+      "C15H26N2OS2",
+      "C13H22N4O3S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 1811,
+    "source_row": 891467,
+    "key": "UJTPJCHFZXXYSM",
+    "neighbors": [
+      {
+        "key": "VLJSLKGPFCCILF",
+        "smiles": "Oc1cc(OC)cc2c1C(=O)C=3C(C(=O)C(C)=CC=3O)=C2O",
+        "formula": "C16H12O6",
+        "score": 0.5979550658848306,
+        "matches": 20,
+        "direct": 3
+      },
+      {
+        "key": "BGEBZHIAGXMEMV",
+        "smiles": "o1ccc2c(OC)c3ccc(oc3cc12)=O",
+        "formula": "C12H8O4",
+        "score": 0.5024641478499661,
+        "matches": 21,
+        "direct": 8
+      },
+      {
+        "key": "JEZNLIICYHTXFL",
+        "smiles": "Clc1c(O)c2c(cc1OC)C(=O)c3cc(cc(OC)c3C2=O)C",
+        "formula": "C17H13ClO5",
+        "score": 0.4816705175735936,
+        "matches": 23,
+        "direct": 9
+      },
+      {
+        "key": "QXHDYMUPPXAMPQ",
+        "smiles": "OCCc1ccc(N)cc1",
+        "formula": "C8H11NO",
+        "score": 0.3994945702394018,
+        "matches": 7,
+        "direct": 1
+      }
+    ],
+    "truth_formula": "C16H11N3O2S2",
+    "formulas": [
+      "C16H11N3O2S2",
+      "C13H15N3O2S3",
+      "C13H12FN3O3S2"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 4925,
+    "source_row": 2504709,
+    "key": "JOFTYVPERBCMPJ",
+    "neighbors": [
+      {
+        "key": "HZKFHDXTSAYOSN",
+        "smiles": "OC=1C(=O)C(c2ccccc2)=C(O)C(=O)C=1c3ccccc3",
+        "formula": "C18H12O4",
+        "score": 0.5034719275995788,
+        "matches": 7,
+        "direct": 6
+      },
+      {
+        "key": "KZNIFHPLKGYRTM",
+        "smiles": "o1c2cc(O)cc(O)c2c(=O)cc1-c3ccc(O)cc3",
+        "formula": "C15H10O5",
+        "score": 0.3500774084967574,
+        "matches": 3,
+        "direct": 1
+      },
+      {
+        "key": "KVOJTUXGYQVLAJ",
+        "smiles": "o1c2cc(O)c(O)cc2c(cc1=O)C",
+        "formula": "C10H8O4",
+        "score": 0.3445703787124247,
+        "matches": 5,
+        "direct": 2
+      },
+      {
+        "key": "JVXZRQGOGOXCEC",
+        "smiles": "o1c2cc(O)c(O)c(O)c2c(=O)cc1-c3ccc(O)cc3",
+        "formula": "C15H10O6",
+        "score": 0.24684574339604962,
+        "matches": 3,
+        "direct": 1
+      }
+    ],
+    "truth_formula": "C19H14O5",
+    "formulas": [
+      "C19H14O5",
+      "C19H15ClN2O",
+      "C14H15ClN4O3"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "O=c1c(O)c(-c2ccccc2)c(O)c(O)c(-c2ccccc2)c1O"
+      ]
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 3796,
+    "source_row": 1918991,
+    "key": "IMVWGCIUSSJUAA",
+    "neighbors": [],
+    "truth_formula": "C14H10N4O5",
+    "formulas": [
+      "C12H9F3N4O3",
+      "C14H10F4N2O2",
+      "C16H11FN2O4"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 4544,
+    "source_row": 2298873,
+    "key": "LVRFTAZAXQPQHI",
+    "neighbors": [],
+    "truth_formula": "C6H12O3",
+    "formulas": [
+      "C4H4O5",
+      "C4H5ClN2O",
+      "C3H5N2O2P"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 857,
+    "source_row": 434058,
+    "key": "KAVGGKMPMRLKBM",
+    "neighbors": [],
+    "truth_formula": "C13H16N2O2S",
+    "formulas": [
+      "C13H16N2O2S",
+      "C16H12N2O2",
+      "C13H13FN2O3"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2175,
+    "source_row": 1079531,
+    "key": "YJJSMOIJNUEVLL",
+    "neighbors": [
+      {
+        "key": "HXEACLLIILLPRG",
+        "smiles": "OC(=O)[C@H]1NCCCC1",
+        "formula": "C6H11NO2",
+        "score": 0.8832513063456161,
+        "matches": 11,
+        "direct": 11
+      },
+      {
+        "key": "ZKMNUMMKYBVTFN",
+        "smiles": "O=C(Nc1c(cccc1C)C)[C@H]2N(CCCC2)CCC",
+        "formula": "C17H26N2O",
+        "score": 0.4956778214606786,
+        "matches": 15,
+        "direct": 13
+      },
+      {
+        "key": "LEBVLXFERQHONN",
+        "smiles": "O=C(Nc1c(cccc1C)C)C2N(CCCC2)CCCC",
+        "formula": "C18H28N2O",
+        "score": 0.4842080284525115,
+        "matches": 15,
+        "direct": 13
+      },
+      {
+        "key": "DTHNYYHRVAAUBE",
+        "smiles": "O(c1ccc(cc1)C[C@H](NC(=O)CN)C(=O)Nc2ccc-3c(c2)Cc4ccccc-34)C",
+        "formula": "C25H25N3O3",
+        "score": 0.28902636491077216,
+        "matches": 5,
+        "direct": 5
+      }
+    ],
+    "truth_formula": "C15H20N2O2",
+    "formulas": [
+      "C15H20N2O2",
+      "C12H24N2O2S",
+      "C12H21FN2O3"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2368,
+    "source_row": 1179821,
+    "key": "COHUFMBRBUPZPA",
+    "neighbors": [
+      {
+        "key": "HKODIGSRFALUTA",
+        "smiles": "O[C@@]1(C)C(OCC2=CCN3CC[C@@H](OC(=O)C(C[C@H]1C)=CC)[C@@H]23)=O",
+        "formula": "C18H25NO5",
+        "score": 0.5182872583630782,
+        "matches": 11,
+        "direct": 7
+      },
+      {
+        "key": "QXHDYMUPPXAMPQ",
+        "smiles": "OCCc1ccc(N)cc1",
+        "formula": "C8H11NO",
+        "score": 0.4713910561411156,
+        "matches": 17,
+        "direct": 16
+      },
+      {
+        "key": "COLNVLDHVKWLRT",
+        "smiles": "OC(=O)[C@@H](N)Cc1ccccc1",
+        "formula": "C9H11NO2",
+        "score": 0.430205211391133,
+        "matches": 18,
+        "direct": 18
+      },
+      {
+        "key": "JTDBVAYGXJVBEC",
+        "smiles": "OC(=O)/C=C/C=C(COC(=O)C)\\C=C\\CCCCCCC",
+        "formula": "C17H26O4",
+        "score": 0.3820422188116227,
+        "matches": 26,
+        "direct": 25
+      }
+    ],
+    "truth_formula": "C18H23NO6",
+    "formulas": [
+      "C18H23NO6",
+      "C15H27NO6S",
+      "C19H21F2NO3"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 4332,
+    "source_row": 2190168,
+    "key": "DOFJNFPSMUCECH",
+    "neighbors": [
+      {
+        "key": "OKGLROPOZIVCCZ",
+        "smiles": "o1cc(c(=O)cc1/C=C/CCCCCCCCC(O)=O)C(=O)NC(=O)C[C@H](C)C(O)=O",
+        "formula": "C22H29NO8",
+        "score": 0.17923877542338573,
+        "matches": 6,
+        "direct": 0
+      },
+      {
+        "key": "YJRLSCDUYLRBIZ",
+        "smiles": "Oc1cc(c(c(OC)c1)C(=O)c2c(O)cc(cc2O)C)C(OC)=O",
+        "formula": "C17H16O7",
+        "score": 0.15504177210828055,
+        "matches": 6,
+        "direct": 2
+      }
+    ],
+    "truth_formula": "C20H20O8",
+    "formulas": [
+      "C17H24O8S",
+      "C20H21ClN2O4",
+      "C25H21ClO2"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 399,
+    "source_row": 197208,
+    "key": "FCASANQBGCTFCC",
+    "neighbors": [
+      {
+        "key": "BUXRLJCGHZZYNE",
+        "smiles": "OC(c1ccc(N)c(c1)C#N)CNC(C)C",
+        "formula": "C12H17N3O",
+        "score": 0.6504021988312332,
+        "matches": 25,
+        "direct": 25
+      },
+      {
+        "key": "SNICXCGAKADSCV",
+        "smiles": "n1cccc(c1)[C@H]2N(C)CCC2",
+        "formula": "C10H14N2",
+        "score": 0.5258376406252993,
+        "matches": 13,
+        "direct": 13
+      },
+      {
+        "key": "QZAYGJVTTNCVMB",
+        "smiles": "Oc1ccc2[nH]cc(c2c1)CCN",
+        "formula": "C10H12N2O",
+        "score": 0.50820142576928,
+        "matches": 12,
+        "direct": 12
+      },
+      {
+        "key": "WBYWAXJHAXSJNI",
+        "smiles": "OC(=O)/C=C/c1ccccc1",
+        "formula": "C9H8O2",
+        "score": 0.4761223853523864,
+        "matches": 17,
+        "direct": 17
+      }
+    ],
+    "truth_formula": "C18H18N4O2",
+    "formulas": [
+      "C18H18N4O2",
+      "C20H19FN2O",
+      "C15H22N4O2S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2314,
+    "source_row": 1154064,
+    "key": "ZYRLYKIMCHWPTB",
+    "neighbors": [],
+    "truth_formula": "C19H26N4O2",
+    "formulas": [
+      "C19H26N4O2",
+      "C16H30N4O2S",
+      "C21H27FN2O"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2472,
+    "source_row": 1229997,
+    "key": "IYGKIJUHLXBVCF",
+    "neighbors": [
+      {
+        "key": "FMTRVMMVJVNHSF",
+        "smiles": "OC1C(=O)C=C(C)CCC2C(CC(C)C(CO)C=C1C)C=C2C",
+        "formula": "C20H30O3",
+        "score": 0.7693391935245776,
+        "matches": 59,
+        "direct": 59
+      },
+      {
+        "key": "NOWZBRLFRHWZOY",
+        "smiles": "O=C1CC(/C)=C/CCC(/C)=C/CC1=C(C)C",
+        "formula": "C15H22O",
+        "score": 0.6952981917474877,
+        "matches": 50,
+        "direct": 50
+      },
+      {
+        "key": "YASMMIMUTMLXNP",
+        "smiles": "O[C@H]1CC[C@]2(C)C=3CC[C@]4(C)[C@H](CC[C@@]4(C)C=3C(=O)C[C@H]2C1(C)C(O)=O)[C@H](C)CCC=C(C)C",
+        "formula": "C30H46O4",
+        "score": 0.6777234501763671,
+        "matches": 53,
+        "direct": 53
+      },
+      {
+        "key": "DNJVYWXIDISQRD",
+        "smiles": "o1ccc2c1CC[C@@]3(C)[C@@H]4CC[C@H]5C[C@]4(C[C@]5(O)CO)CC[C@H]23",
+        "formula": "C20H28O3",
+        "score": 0.668001600478381,
+        "matches": 60,
+        "direct": 60
+      }
+    ],
+    "truth_formula": "C28H36O7",
+    "formulas": [
+      "C28H36O7",
+      "C23H36N2O9",
+      "C25H40O7S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "CC=C1C=CC(=Cc2cc(C)cc(C=C3CCC(=O)C=C3C)c2O)CC(=O)CC1.OCO.OCO"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "CC(=O)OC1CC2C3(C)CCC(Oc4ccoc4)C(C)(C)C3CCC2(C)C1(C(=O)O)c1ccoc1"
+      ]
+    }
+  },
+  {
+    "position": 4735,
+    "source_row": 2399820,
+    "key": "STKUCSFEBXPTAY",
+    "neighbors": [
+      {
+        "key": "YTTRPBWEMMPYSW",
+        "smiles": "OC(=O)[C@@H](N)CC(=O)N[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1NC(=O)C",
+        "formula": "C12H21N3O8",
+        "score": 0.20802313732168765,
+        "matches": 4,
+        "direct": 4
+      }
+    ],
+    "truth_formula": "C31H42O17",
+    "formulas": [
+      "C31H42O17",
+      "C37H44Cl2O8",
+      "C31H47BrN2O10"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 3,
+      "top_25": [
+        "CC=C1C(OCCc2ccc(CO)cc2)OC=C(C(=O)OC)C1CC(=O)OC1OC(CO)C(O)C(O)C1O.OC1C2OC(O2)C(O)C1O",
+        "CC=C1C2OC=C(C(=O)OC)C1CC(=O)OCC1OC(Oc3ccc(cc3)CCO2)C(O)C(O)C1O.CO.OC1C2OC(O2)C(O)C1O",
+        "CC=C1C(OCC2OC(OC3OC(CO)C(O)C(O)C3O)C(O)C(O)C2O)OC=C(C(=O)OC)C1CC(=O)OCCc1ccc(O)cc1"
+      ]
+    }
+  },
+  {
+    "position": 2325,
+    "source_row": 1157915,
+    "key": "AEHJMNVBLRLZKK",
+    "neighbors": [
+      {
+        "key": "SMWKBCJXGQHOBQ",
+        "smiles": "N1[C@H](CCC[C@@H]1C)CCCCC=CCCCCCCCCC",
+        "formula": "C21H41N",
+        "score": 0.16953322065971962,
+        "matches": 5,
+        "direct": 5
+      },
+      {
+        "key": "MQXBADSGHYCSEG",
+        "smiles": "N1[C@H](CCC[C@@H]1C)CCC=CCCCCCCCCCCC",
+        "formula": "C21H41N",
+        "score": 0.16831403950247584,
+        "matches": 5,
+        "direct": 5
+      },
+      {
+        "key": "GRWFGVWFFZKLTI",
+        "smiles": "CC1(C)[C@@H]2C[C@H]1CC=C2C",
+        "formula": "C10H16",
+        "score": 0.1638339254327643,
+        "matches": 5,
+        "direct": 5
+      },
+      {
+        "key": "WTARULDDTDQWMU",
+        "smiles": "CC1(C)[C@@H]2C[C@H]1CCC2=C",
+        "formula": "C10H16",
+        "score": 0.15647425225147535,
+        "matches": 5,
+        "direct": 5
+      }
+    ],
+    "truth_formula": "C18H14Cl4F3NO3",
+    "formulas": [
+      "C13H14Cl3N5O7S",
+      "C15H13Cl2N7O2S3",
+      "C12H14Cl2N5O8PS"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 4886,
+    "source_row": 2488238,
+    "key": "AIHLFBCFZUPLMI",
+    "neighbors": [
+      {
+        "key": "ZSLZBFCDCINBPY",
+        "smiles": "S(CCNC(=O)CCNC(=O)[C@H](O)C(C)(C)COP(O)(OP(O)(OC[C@H]1O[C@@H](n2cnc3c(ncnc23)N)[C@H](O)[C@@H]1OP(O)(O)=O)=O)=O)C(=O)C",
+        "formula": "C23H38N7O17P3S",
+        "score": 0.3293805883303701,
+        "matches": 3,
+        "direct": 2
+      },
+      {
+        "key": "IACOAKYXFIWAQN",
+        "smiles": "S(O)(Oc1ccc(cc1OC)CC(O)=O)(=O)=O",
+        "formula": "C9H10O7S",
+        "score": 0.2588766495718502,
+        "matches": 3,
+        "direct": 3
+      },
+      {
+        "key": "MIMULQQHBAZGER",
+        "smiles": "S(O)(Oc1cc(ccc1O)CCC(O)=O)(=O)=O",
+        "formula": "C9H10O7S",
+        "score": 0.2588766495718502,
+        "matches": 3,
+        "direct": 3
+      }
+    ],
+    "truth_formula": "C26H26N3O10P",
+    "formulas": [
+      "C24H29NO13S",
+      "C27H26ClN3O9",
+      "C26H26N3O10P"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 3312,
+    "source_row": 1663176,
+    "key": "CHMLCXSRTYZTHV",
+    "neighbors": [
+      {
+        "key": "QIQDCIJEJHRPQK",
+        "smiles": "O[C@@]1(O[C@]2(C)[C@H]3[C@]4(O[C@@]2(O[C@]4(O[C@@]13O)C)C)C)C",
+        "formula": "C12H18O6",
+        "score": 0.18120824690443904,
+        "matches": 3,
+        "direct": 1
+      }
+    ],
+    "truth_formula": "C14H20FN3O3S",
+    "formulas": [
+      "C15H15F4N3O",
+      "C16H18F3NO3",
+      "C17H16FN3O3"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2692,
+    "source_row": 1348966,
+    "key": "WWEDBAHOPWNDRR",
+    "neighbors": [
+      {
+        "key": "BHQCQFFYRZLCQQ",
+        "smiles": "OC(=O)CC[C@@H](C)[C@H]1CC[C@H]2[C@H]3[C@H](C[C@H](O)[C@]12C)[C@@]4(C)CC[C@@H](O)C[C@H]4C[C@H]3O",
+        "formula": "C24H40O5",
+        "score": 0.3918139947932186,
+        "matches": 48,
+        "direct": 46
+      },
+      {
+        "key": "FMTRVMMVJVNHSF",
+        "smiles": "OC1C(=O)C=C(C)CCC2C(CC(C)C(CO)C=C1C)C=C2C",
+        "formula": "C20H30O3",
+        "score": 0.38872211254429506,
+        "matches": 35,
+        "direct": 35
+      },
+      {
+        "key": "ZXERDUOLZKYMJM",
+        "smiles": "O[C@H]1CC2[C@@H](CC)[C@@H](O)C3C4CCC([C@H](C)CCC(O)=O)[C@@]4(C)CCC3[C@@]2(C)CC1",
+        "formula": "C26H44O4",
+        "score": 0.35385963399112264,
+        "matches": 46,
+        "direct": 46
+      },
+      {
+        "key": "JWWGJCYJMFMMOZ",
+        "smiles": "O[C@H]1C[C@]2(CC=C1C)[C@H](CC[C@@H]2C)[C@@H](C)CC/C=C(/C)C=O",
+        "formula": "C20H32O2",
+        "score": 0.35247317356555913,
+        "matches": 38,
+        "direct": 37
+      }
+    ],
+    "truth_formula": "C29H48O9",
+    "formulas": [
+      "C32H45NO6",
+      "C29H49NO6S",
+      "C26H50ClNO8"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 2,
+      "top_25": [
+        "CC1=CC(=O)C(C)=CC(O)CCC(C)=CC(=O)C=C(C)CCC(=O)N(CO)CC=C(C)CC(=O)CC(C)=CC1",
+        "CC(CCC(=O)n1c2c(c3c1C(=O)C3)C(O)C2)C1CCC2C3C(O)CC4CC(O)CCC4(C)C3CC(O)C12C"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 2,
+      "top_25": [
+        "CC(CC(O)C(O)CO)=NSC(=O)CC(C)C1CCC2C3C(O)CC4CC(O)CCC4(C)C3CCC12C",
+        "CC(O)C(O)CC(=O)NCSC(=O)CC(C)C1CCC2C3C(O)CC4CC(O)CCC4(C)C3CCC12C"
+      ]
+    }
+  },
+  {
+    "position": 4018,
+    "source_row": 2028219,
+    "key": "UUZCDECNMLERSA",
+    "neighbors": [
+      {
+        "key": "JYVDPDXIGMUAAC",
+        "smiles": "Oc1cccc(c1C(O)=O)CCCCc2ccc3OCOc3c2",
+        "formula": "C18H18O5",
+        "score": 0.6101497550790442,
+        "matches": 4,
+        "direct": 1
+      },
+      {
+        "key": "VQMSRUREDGBWKT",
+        "smiles": "OC(=O)c1ccnc2ccccc12",
+        "formula": "C10H7NO2",
+        "score": 0.5723336478409256,
+        "matches": 3,
+        "direct": 0
+      },
+      {
+        "key": "IGMNYECMUMZDDF",
+        "smiles": "Oc1ccc(O)cc1CC(O)=O",
+        "formula": "C8H8O4",
+        "score": 0.512288805581421,
+        "matches": 3,
+        "direct": 0
+      },
+      {
+        "key": "WXTMDXOMEHJXQO",
+        "smiles": "Oc1ccc(O)cc1C(O)=O",
+        "formula": "C7H6O4",
+        "score": 0.505550254360571,
+        "matches": 3,
+        "direct": 0
+      }
+    ],
+    "truth_formula": "C22H21NO6",
+    "formulas": [
+      "C22H21NO6",
+      "C23H17N5O2",
+      "C22H22ClN3O2"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 1075,
+    "source_row": 536681,
+    "key": "MECCSUDRJLTBJQ",
+    "neighbors": [],
+    "truth_formula": "C23H33N5O",
+    "formulas": [
+      "C23H33N5O",
+      "C20H34FN5O2",
+      "C22H37NO5"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 1368,
+    "source_row": 678534,
+    "key": "PDDVNLYRNMSXJZ",
+    "neighbors": [],
+    "truth_formula": "C16H21N7O",
+    "formulas": [
+      "C16H21N7O",
+      "C18H22FN5",
+      "C19H22FN3O"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 0,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 2068,
+    "source_row": 1021146,
+    "key": "XCDJOSHCANYMQP",
+    "neighbors": [
+      {
+        "key": "DBJPZCJQDRPOME",
+        "smiles": "O=C1N[C@@H](CC(C)C)C(=O)N[C@H]1C",
+        "formula": "C9H16N2O2",
+        "score": 0.5441974212095876,
+        "matches": 9,
+        "direct": 8
+      },
+      {
+        "key": "VKDBKPFDLHNSMR",
+        "smiles": "O=C(N(CCNC(=O)C)CCN(C)C(=O)C)c1ccccc1",
+        "formula": "C16H23N3O3",
+        "score": 0.5048024683174166,
+        "matches": 5,
+        "direct": 2
+      },
+      {
+        "key": "VNFFERABYLYUPG",
+        "smiles": "O=C(N(CCNC=O)CCN(CC)C(=O)c1ccccc1)c2ccccc2",
+        "formula": "C21H25N3O3",
+        "score": 0.46136944883555786,
+        "matches": 6,
+        "direct": 3
+      },
+      {
+        "key": "PCZOHLXUXFIOCF",
+        "smiles": "O[C@@H]1C[C@H](OC(=O)C1)CC[C@@H]2[C@@H]3C(C=C[C@@H]2C)=C[C@H](C)C[C@@H]3OC(=O)[C@@H](C)CC",
+        "formula": "C24H36O5",
+        "score": 0.3561705597730411,
+        "matches": 28,
+        "direct": 11
+      }
+    ],
+    "truth_formula": "C18H27N5O2",
+    "formulas": [
+      "C18H27N5O2",
+      "C20H28FN3O",
+      "C15H31N5O2S"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 1,
+      "top_25": [
+        "CN(C(=O)c1ccccc1)C1CCN1.CN1C(=O)NCCN2CCC21"
+      ]
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    }
+  },
+  {
+    "position": 1339,
+    "source_row": 659780,
+    "key": "OSYWWZDWOZKPCV",
+    "neighbors": [
+      {
+        "key": "NTYJJOPFIAHURM",
+        "smiles": "[nH]1cc(nc1)CCN",
+        "formula": "C5H9N3",
+        "score": 0.4910367077244006,
+        "matches": 10,
+        "direct": 9
+      },
+      {
+        "key": "FELGMEQIXOGIFQ",
+        "smiles": "O=C1c2c(n(c3ccccc23)C)CCC1Cn4ccnc4C",
+        "formula": "C18H19N3O",
+        "score": 0.3872386306829414,
+        "matches": 6,
+        "direct": 1
+      },
+      {
+        "key": "ZQISRDCJNBUVMM",
+        "smiles": "OC[C@@H](N)Cc1nc[nH]c1",
+        "formula": "C6H11N3O",
+        "score": 0.3351636955618949,
+        "matches": 8,
+        "direct": 6
+      },
+      {
+        "key": "JGSARLDLIJGVTE",
+        "smiles": "S1C(C)(C)[C@@H](N2C(=O)[C@@H](NC(=O)Cc3ccccc3)[C@@H]12)C(O)=O",
+        "formula": "C16H18N2O4S",
+        "score": 0.18084799413646158,
+        "matches": 11,
+        "direct": 10
+      }
+    ],
+    "truth_formula": "C13H15N7",
+    "formulas": [
+      "C13H15N7",
+      "C12H17F2N5",
+      "C12H20ClN5"
+    ],
+    "raw": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "edited": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 0,
+      "top_25": []
+    },
+    "mist": {
+      "rank": null,
+      "draws": 36,
+      "candidates": 2,
+      "top_25": [
+        "Cn1cnc(CNc2ncnc3c2ncn3C2CC2)c1",
+        "C.CCl.CNCc1ncnc2c1ncn2C1CC1"
+      ]
+    }
+  }
+]

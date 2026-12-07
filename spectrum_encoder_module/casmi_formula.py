@@ -35,6 +35,9 @@ ADDUCT_MASS = {
     "[M+Cl]-": atom_mass("Cl") + ELECTRON,
     "[M+CH2O2-H]-": atom_mass("C") + 2 * atom_mass("H") + 2 * atom_mass("O") - PROTON,
 }
+WATER_MASS = 2 * atom_mass("H") + atom_mass("O")
+ADDUCT_MASS.update({"[M-H2O+H]+": PROTON - WATER_MASS, "[M-2H2O+H]+": PROTON - 2 * WATER_MASS,
+                    "[M-H2O-H]-": -PROTON - WATER_MASS})
 
 
 @lru_cache(maxsize=65536)
@@ -61,13 +64,21 @@ def formula_mass(formula):
     return sum(atom_mass(atom) * count for atom, count in counts.items())
 
 
-def formula_catalogue(training):
+def formula_catalogue(training, *, row_indices=None):
+    columns = ["molecular_formula"]
+    if row_indices is None:
+        with pq.ParquetFile(training) as source:
+            return _catalogue(source.iter_batches(batch_size=131072, columns=columns))
+    from .finetune_data import _project_rows
+    return _catalogue(_project_rows(training, row_indices, columns))
+
+
+def _catalogue(batches):
     frequencies = Counter()
-    with pq.ParquetFile(training) as source:
-        for batch in source.iter_batches(batch_size=131072, columns=["molecular_formula"]):
-            for entry in pc.value_counts(batch.column(0)).to_pylist():
-                if entry["values"]:
-                    frequencies[entry["values"]] += entry["counts"]
+    for batch in batches:
+        for entry in pc.value_counts(batch.column(0)).to_pylist():
+            if entry["values"]:
+                frequencies[entry["values"]] += entry["counts"]
     supported = Counter()
     for formula, count in frequencies.items():
         parsed = parse_formula(formula)
@@ -163,7 +174,7 @@ def _fragment_score(formula, peaks):
     return matched / sum(intensity for _, intensity, _ in peaks)
 
 
-def infer_formulas(rows, catalogue, limit):
+def infer_formulas(rows, catalogue, limit, *, external_index=None):
     by_adduct = defaultdict(list)
     estimated = []
     for row in rows:
@@ -222,5 +233,17 @@ def infer_formulas(rows, catalogue, limit):
         selected.append({"formula": formula, "score": score, "mass_error_ppm": error, "peak_support": support,
                          "training_formula_readings": frequencies[formula], "neutral_mass": formula_mass(formula)})
     selected.sort(key=lambda item: (-item["score"], item["mass_error_ppm"], item["formula"]))
-    return {"neutral_mass": mass, "adduct_mass_span_ppm": uncertainty, "formula_candidates": selected[:limit],
+    candidates = selected[:limit]
+    if external_index is not None:
+        additional = {formula for center in centers for formula in external_index.near(center, window)}
+        additional.difference_update(item["formula"] for item in candidates)
+        external_stats = {formula: mass_and_prior(formula) for formula in additional if supports_formula(formula)}
+        external_ranked = sorted(external_stats, key=lambda formula: (-external_stats[formula][1], formula))[:8]
+        for formula in external_ranked:
+            error, likelihood, _ = external_stats[formula]
+            support = _fragment_score(formula, peaks)
+            candidates.append({"formula": formula, "score": 0.46 * likelihood + 0.42 * support,
+                               "mass_error_ppm": error, "peak_support": support, "training_formula_readings": frequencies[formula],
+                               "neutral_mass": formula_mass(formula), "external_proposal": True})
+    return {"neutral_mass": mass, "adduct_mass_span_ppm": uncertainty, "formula_candidates": candidates,
             "mass_matched_hypotheses": len(formulas)}

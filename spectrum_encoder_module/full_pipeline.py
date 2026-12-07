@@ -220,7 +220,8 @@ def _reference_fingerprint(smiles):
 
 
 def _load_decoder(config, graph_batch_size):
-    decoder = MSGPTDecoder(config["device"])
+    checkpoint = config.get("decoder_checkpoint")
+    decoder = MSGPTDecoder(config["device"], checkpoint["path"] if checkpoint is not None else None)
     backend = config["compile_backend"]
     if "generation" in config:
         decoder.enable_cached_generation(
@@ -346,6 +347,7 @@ def _decode_batches(connection, config, progress, decoder, workers):
     batch_size = config["decoder_batch_size"]
     samples = config["samples"]
     normalize = normalize_competition_sample if "competition_scoring" in config else normalize_sample
+    pending_only = " AND candidates IS NULL" if config.get("pending_candidates_only") else ""
     pending = deque()
     in_flight = {}
     executor = (
@@ -355,7 +357,7 @@ def _decode_batches(connection, config, progress, decoder, workers):
     with executor as pool:
         while remaining:
             batch = connection.execute(
-                "SELECT id, formula, fingerprint FROM decoder_inputs WHERE id > ? ORDER BY id LIMIT ?",
+                f"SELECT id, formula, fingerprint FROM decoder_inputs WHERE id > ?{pending_only} ORDER BY id LIMIT ?",
                 (last_id, batch_size),
             ).fetchall()
             ids, formulas, packed = zip(*batch)
@@ -550,7 +552,7 @@ def run_pipeline(data, checkpoint, database, *, max_rows=None, threshold=0.20, s
                  batch_size=16, seed=42, compile_backend="inductor", cached_generation=True,
                  reuse_candidates=False, decoder_batch_size=32, cuda_graph=False,
                  staged=False, encode_only=False, oracle_only=False, prefix_attention=False, ranking_workers=0,
-                 competition=False, expected_rows=None, allow_negative=True):
+                 competition=False, expected_rows=None, allow_negative=True, decoder_checkpoint=None):
     """Evaluate selected rows with resumable batches. Oracle-only runs accept checkpoint=None."""
     device = resolve_device("cuda")
     staged = staged or oracle_only or competition
@@ -587,7 +589,7 @@ def run_pipeline(data, checkpoint, database, *, max_rows=None, threshold=0.20, s
         stop = total if max_rows is None else min(max_rows, total)
         config = {
             "data": _file_identity(data),
-            "decoder_checkpoint": _file_identity(MODEL_DIR / "ms_gpt_mlm.pt"),
+            "decoder_checkpoint": _file_identity(decoder_checkpoint or MODEL_DIR / "ms_gpt_mlm.pt"),
             "source_rows": total, "target_rows": stop, "samples": samples,
             "batch_size": batch_size, "seed": seed, "device": device,
             "gpu": torch.cuda.get_device_name(), "torch": str(torch.__version__),
@@ -698,6 +700,7 @@ def main():
     parser = argparse.ArgumentParser(description="Evaluate MIST and frozen MS-GPT on held-out CASMI readings.")
     parser.add_argument("--data", type=Path, required=True)
     parser.add_argument("--checkpoint", type=Path, required=True)
+    parser.add_argument("--decoder-checkpoint", type=Path)
     parser.add_argument("--database", type=Path, required=True, help="Resumable per-reading SQLite results")
     parser.add_argument("--summary", type=Path, required=True)
     parser.add_argument("--expected-rows", type=int, default=5000)
@@ -722,7 +725,7 @@ def main():
             compile_backend=args.compile_backend, cached_generation=args.generation != "uncached",
             cuda_graph=args.generation.startswith("cuda_graph"), prefix_attention=args.generation == "cuda_graph_prefix",
             encode_only=args.encode_only, ranking_workers=args.ranking_workers,
-            allow_negative=not args.legacy_positive_only,
+            allow_negative=not args.legacy_positive_only, decoder_checkpoint=args.decoder_checkpoint,
         )
     except (ValueError, FileNotFoundError) as error:
         parser.error(str(error))

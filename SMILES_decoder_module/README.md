@@ -26,3 +26,8 @@ Invoke-WebRequest -Uri 'https://huggingface.co/datamol-io/safe-gpt/resolve/3d5fa
 ```
 
 The CPU environment is sufficient for this test. With a CUDA-enabled PyTorch installation, `--device auto` uses the GPU when available. The script uses the upstream architecture and tokenizer loader and loads the checkpoint with `weights_only=True`.
+## Joint CASMI fingerprint adaptation
+
+Run `python -m SMILES_decoder_module.casmi_joint --output <run-directory>` from the repository root. The experiment uses an existing Fragment MIST checkpoint, the released-style decoder fine-tuned on predicted fingerprints, and the saved inferred-formula holdout. It first mines generated compounds with the same formula and different connectivity from training spectra. Then it updates a fingerprint residual head on frozen MIST features and the decoder’s fingerprint conditioning projections.
+
+The decoder sees continuous probabilities on the strongest fingerprint bits plus 16 weighted summary tokens covering all bits. Training combines token cross-entropy, a fingerprint overlap loss, and a preference for the bits that distinguish the true structure from a mined isomer. Validation selects checkpoints by the number of exact structures recovered at a fixed draw budget, with mean reciprocal rank breaking ties. The same-budget inferred-formula comparison uses a separate 144-molecule cohort and writes molecule-level MRR@25 to `scores.json`.

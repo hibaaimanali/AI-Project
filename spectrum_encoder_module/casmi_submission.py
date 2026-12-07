@@ -33,7 +33,7 @@ from .wide_native_lock import run_lock
 
 SCHEMA = ("molecule_id", "smiles")
 INPUT_COLUMNS = ("molecule_id", "spectrum_id", "precursor_mz", "adduct", "ionization_mode",
-                 "ms2_mzs", "ms2_normalized_intensities")
+                 "ms2_mzs", "ms2_normalized_intensities", "instrument_type", "collision_energy_ev")
 OFFICIAL_OVERVIEW = "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/overview"
 OFFICIAL_RULES = "https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra/rules"
 OFFICIAL_METRIC = "https://www.kaggle.com/code/metric/casmi-mean-reciprocal-rank"
@@ -123,7 +123,7 @@ def _decode(connection, args, decoder):
         return
     last = connection.execute("SELECT MIN(id) FROM decoder_inputs WHERE candidates IS NULL").fetchone()[0] - 1
     config = {"decoder_batch_size": args.batch_size, "samples": args.samples, "seed": args.seed,
-              "competition_scoring": True}
+              "competition_scoring": True, "pending_candidates_only": True}
     progress = {"unique_decoder_inputs": total, "decoded_inputs": completed, "last_input_id": last}
     for ids, candidates in _decode_batches(connection, config, progress, decoder, args.workers):
         with connection:
@@ -135,10 +135,10 @@ def _decode(connection, args, decoder):
 
 
 @lru_cache(maxsize=16384)
-def _candidate_attributes(smiles):
+def _candidate_attributes(smiles, competition_key=None):
     with rdBase.BlockLogs():
         molecule = Chem.MolFromSmiles(smiles)
-        key = connectivity_key(smiles)
+        key = competition_key or connectivity_key(smiles)
         if molecule is None or not key:
             return None
         Chem.RemoveStereochemistry(molecule)
@@ -146,7 +146,7 @@ def _candidate_attributes(smiles):
         return key, float(exact_mass), MORGAN.GetFingerprintAsNumPy(molecule).astype(bool)
 
 
-def _rank(connection, molecule_id, packed, hypotheses, references, structures):
+def _rank(connection, molecule_id, packed, hypotheses, references, structures, *, use_cached_competition_keys=False):
     binary = np.unpackbits(packed, axis=1).astype(bool)
     formula_scores = {item["formula"]: item["score"] for item in hypotheses["formula_candidates"]}
     mass = hypotheses["neutral_mass"]
@@ -158,7 +158,8 @@ def _rank(connection, molecule_id, packed, hypotheses, references, structures):
             smiles = candidate["smiles"]
             if not smiles or ";" in smiles:
                 continue
-            info = _candidate_attributes(smiles)
+            cached_key = candidate.get("competition_key") if use_cached_competition_keys else None
+            info = _candidate_attributes(smiles, cached_key)
             if info is None:
                 continue
             key, exact_mass, fingerprint = info
@@ -315,15 +316,32 @@ def run(args):
     all_packed, available = _fingerprints(fp_path, len(rows))
     print(f"CASMI_INPUTS {len(ids)} molecules, {len(rows)} spectra, {available.sum()} usable fingerprints", flush=True)
     packed_by_molecule = {key: all_packed[positions][available[positions]] for key, positions in by_molecule.items()}
+    decoder_checkpoint = getattr(args, "decoder_checkpoint", None) or MODEL_DIR / "ms_gpt_mlm.pt"
     settings = {"test_sha256": _sha(args.data), "training_sha256": _sha(args.training),
                 "sample_sha256": _sha(args.sample) if args.sample and args.sample.is_file() else None,
                 "fingerprints_sha256": _sha(fp_path), "encoder_sha256": _sha(args.checkpoint),
-                "decoder_sha256": _sha(MODEL_DIR / "ms_gpt_mlm.pt"), "formula_limit": args.formulas,
+                "decoder_sha256": _sha(decoder_checkpoint), "formula_limit": args.formulas,
                 "fingerprints_per_molecule": args.representatives, "seed": args.seed, "samples_per_prompt": args.samples,
                 "decoder_batch_size": args.batch_size, "rdkit": rdBase.rdkitVersion, "device": "cuda",
                 "ranking": "spectral-library-and-mass-v1"}
     if args.generation != "cuda_graph_prefix":
         settings["generation"] = args.generation
+    formula_checkpoint = getattr(args, "formula_checkpoint", None)
+    formula_source = getattr(args, "formula_source", None) or ("mist" if formula_checkpoint else "heuristic")
+    formula_checkpoint = formula_checkpoint if formula_source == "mist" else None
+    if formula_source == "buddy":
+        from .buddy_formula import DEFAULT_BUDDY_DATA, model_identity
+
+        buddy_data = getattr(args, "buddy_data_dir", None) or DEFAULT_BUDDY_DATA
+        settings["formula_ranker"] = model_identity(buddy_data)
+    if formula_checkpoint:
+        settings["formula_ranker"] = {
+            "checkpoint_sha256": _sha(formula_checkpoint),
+            "backbone_sha256": _sha(args.formula_backbone),
+            "metadata_sha256": _sha(args.formula_metadata),
+            "prior_sha256": _sha(args.formula_priors) if args.formula_priors else None,
+            "prior_weight": args.formula_prior_weight,
+        }
     formula_manifest = args.output / "formula_hypotheses.json"
     if formula_manifest.exists():
         saved = json.loads(formula_manifest.read_text(encoding="utf-8"))
@@ -332,12 +350,40 @@ def run(args):
         formulas = saved["molecules"]
     else:
         catalogue = formula_catalogue(args.training)
+        if formula_source == "buddy":
+            from .buddy_formula import annotate, infer_buddy_formulas
+
+            buddy_evidence = annotate(rows, buddy_data)
+        if formula_checkpoint:
+            from .casmi_formula_priors import FormulaMassIndex, load_formula_support
+            from .casmi_fragment_mist import MoleculeFormulaRanker
+            support = load_formula_support(args.formula_priors) if args.formula_priors else {}
+            external_index = FormulaMassIndex(support) if args.formula_priors else None
+            rank_formulas = MoleculeFormulaRanker(formula_checkpoint, args.formula_backbone, args.formula_metadata,
+                                                  torch.device("cuda"))
         formulas = {}
         for index, molecule_id in enumerate(ids, start=1):
-            formulas[molecule_id] = infer_formulas([rows[i] for i in by_molecule[molecule_id]], catalogue, args.formulas + 8)
+            positions = by_molecule[molecule_id]
+            readings = [rows[i] for i in positions]
+            limit = args.formulas + 8
+            if formula_source == "buddy":
+                hypotheses = infer_buddy_formulas(readings, [buddy_evidence[i] for i in positions],
+                                                 catalogue, limit, args.formulas)
+            else:
+                hypotheses = infer_formulas(readings, catalogue, max(24, limit) if formula_checkpoint else limit,
+                                            external_index=external_index if formula_checkpoint else None)
+            if formula_checkpoint:
+                ranked = hypotheses["formula_candidates"][:limit]
+                if hypotheses["neutral_mass"] is not None:
+                    ranked = rank_formulas(readings, hypotheses, limit, support, args.formula_prior_weight)
+                hypotheses["formula_candidates"] = ranked
+            formulas[molecule_id] = hypotheses
             if index % 50 == 0:
                 print(f"Inferred measured-mass hypotheses for {index:,}/{len(ids):,} molecules", flush=True)
         write_json(formula_manifest, {"settings": settings, "molecules": formulas})
+        if formula_checkpoint:
+            del rank_formulas
+            torch.cuda.empty_cache()
 
     out_db = args.output / "decoder_inputs.sqlite"
     representative = {molecule_id: _representatives(packed_by_molecule[molecule_id], args.representatives)
@@ -363,11 +409,15 @@ def run(args):
         for pass_index in range(2):
             if connection.execute("SELECT 1 FROM decoder_inputs WHERE candidates IS NULL LIMIT 1").fetchone():
                 if decoder is None:
-                    decoder = _load_decoder({"device": "cuda", "compile_backend": "eager", "generation": args.generation},
+                    decoder = _load_decoder({"device": "cuda", "compile_backend": "eager",
+                                             "generation": args.generation,
+                                             "decoder_checkpoint": {"path": decoder_checkpoint}},
                                             args.batch_size)
                 _decode(connection, args, decoder)
+            print(f"Ranking structures for {len(ids):,} molecules (pass {pass_index + 1})", flush=True)
             candidates = {molecule_id: _rank(connection, molecule_id, packed_by_molecule[molecule_id], formulas[molecule_id],
-                                             reference_matches.get(molecule_id, ()), structures[molecule_id])
+                                             reference_matches.get(molecule_id, ()), structures[molecule_id],
+                                             use_cached_competition_keys=True)
                           for molecule_id in ids}
             short = [molecule_id for molecule_id in ids
                      if sum(row["mass_error_ppm"] <= 20 for row in candidates[molecule_id]) < 5]
@@ -392,15 +442,23 @@ def run(args):
     temporary.replace(result)
     write_json(args.output / "ranked_candidates.json", candidates)
     report = {"submission": str(result.resolve()), "submission_sha256": _sha(result), **verified, "settings": settings,
+              "formula_source": formula_source,
               "test_spectra": len(rows), "decoded_prompts": decoded, "prompts": prompts, "decoding_draws": prompts * args.samples,
               "candidate_within_15_ppm": sum(any(row["mass_error_ppm"] <= 15 for row in candidates[i]) for i in ids),
-              "first_candidate_within_15_ppm": sum(candidates[i][0]["mass_error_ppm"] <= 15 for i in ids),
+              "first_candidate_within_15_ppm": sum(1 for i in ids if candidates[i][0]["mass_error_ppm"] <= 15),
               "molecules_with_spectral_library_matches": len(reference_matches),
               "first_candidate_with_library_cosine_at_least_0_70": sum(
-                  candidates[i][0].get("library_cosine", 0.0) >= 0.70 for i in ids),
-              "method": "Neutral adduct-corrected measured masses; official training formula counts and de novo formulas; fragment support; "
-                        "MS-GPT generation and retrieval of mass-compatible structures and training spectra; joint candidate ranking.",
+                  1 for i in ids if candidates[i][0].get("library_cosine", 0.0) >= 0.70),
+              "method": f"{formula_source} formula ranking, Morgan fingerprint conditioning, MS-GPT generation, "
+                        "spectral-library retrieval, and joint candidate ranking.",
               "official_sources": [OFFICIAL_OVERVIEW, OFFICIAL_RULES, OFFICIAL_METRIC], "seconds": monotonic() - began}
+    if formula_source == "buddy":
+        report["molecules_with_buddy_formulas"] = sum(item["formula_source"] == "buddy" for item in formulas.values())
+        report["molecules_with_formula_fallback"] = sum(
+            item["formula_source"] == "heuristic_fallback" or
+            any(candidate.get("formula_source") == "heuristic_fallback" for candidate in item["formula_candidates"])
+            for item in formulas.values()
+        )
     write_json(args.output / "submission_report.json", report)
     print(f"Verified {verified['rows']} molecules and {verified['candidate_count']:,} candidates in {result}", flush=True)
 
@@ -411,6 +469,15 @@ def main():
         parser.add_argument(f"--{name}", required=True, type=Path)
     parser.add_argument("--sample", type=Path)
     parser.add_argument("--fingerprints", type=Path)
+    parser.add_argument("--decoder-checkpoint", type=Path)
+    parser.add_argument("--formula-source", choices=("buddy", "mist", "heuristic"),
+                        help="Formula ranker. Uses BUDDY when local assets are present, or the heuristic otherwise.")
+    parser.add_argument("--buddy-data-dir", type=Path, help="Folder containing the pretrained BUDDY ranking assets")
+    parser.add_argument("--formula-checkpoint", type=Path, help="Enable learned Fragment MIST formula ranking")
+    parser.add_argument("--formula-backbone", type=Path, help="Native MIST base checkpoint for the formula ranker")
+    parser.add_argument("--formula-metadata", type=Path, help="Encoder metadata JSON containing the adduct mapping")
+    parser.add_argument("--formula-priors", type=Path, help="Optional offline formula-only catalog index")
+    parser.add_argument("--formula-prior-weight", type=float, default=0.0, help="Maximum catalog bonus in logit units")
     parser.add_argument("--samples", type=int, default=24)
     parser.add_argument("--formulas", type=int, default=5)
     parser.add_argument("--representatives", type=int, default=3)
@@ -419,6 +486,25 @@ def main():
     parser.add_argument("--generation", choices=("cuda_graph_prefix", "cached"), default="cuda_graph_prefix")
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
+    mist_options = any((args.formula_checkpoint, args.formula_backbone, args.formula_metadata, args.formula_priors))
+    if args.formula_source is None:
+        if mist_options:
+            args.formula_source = "mist"
+        elif args.buddy_data_dir:
+            args.formula_source = "buddy"
+        else:
+            local_data = Path(__file__).resolve().parent / "artifacts" / "pretrained_tools" / "buddy_data"
+            args.formula_source = "buddy" if local_data.is_dir() else "heuristic"
+    if args.buddy_data_dir and args.formula_source != "buddy":
+        parser.error("--buddy-data-dir requires the BUDDY formula source")
+    if mist_options and args.formula_source != "mist":
+        parser.error("Fragment MIST formula options require --formula-source mist")
+    if args.formula_source == "mist" and not all(
+        (args.formula_checkpoint, args.formula_backbone, args.formula_metadata)
+    ):
+        parser.error("Formula ranking requires --formula-checkpoint, --formula-backbone and --formula-metadata")
+    if not math.isfinite(args.formula_prior_weight) or args.formula_prior_weight < 0:
+        parser.error("--formula-prior-weight must be finite and nonnegative")
     if min(args.samples, args.formulas, args.representatives, args.batch_size) < 1 or args.workers < 0:
         parser.error("Positive sample, formula, fingerprint and batch counts are required")
     args.output.mkdir(parents=True, exist_ok=True)

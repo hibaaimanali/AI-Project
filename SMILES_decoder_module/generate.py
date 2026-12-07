@@ -95,10 +95,10 @@ def normalize_sample(sequence):
 class MSGPTDecoder:
     """Load the existing MS-GPT assets once and decode binary fingerprints."""
 
-    def __init__(self, device):
+    def __init__(self, device, checkpoint=None):
         source = HERE / ".upstream" / "src"
         tokenizer_dir = HERE / ".tokenizer"
-        checkpoint = MODEL_DIR / "ms_gpt_mlm.pt"
+        checkpoint = Path(checkpoint) if checkpoint is not None else MODEL_DIR / "ms_gpt_mlm.pt"
         config_path = MODEL_DIR / "mlm_pretraining.yaml"
         for required in (source / "ms_gpt", tokenizer_dir / "tokenizer.json", checkpoint, config_path):
             if not required.exists():
@@ -123,21 +123,39 @@ class MSGPTDecoder:
             raise ValueError(f"Expected MS-GPT to use {FP_BITS}-bit fingerprints")
         self.max_len = model_config["max_seq_len"]
         self.tokenizer = load_molecule_tokenizer(str(tokenizer_dir))
+        weights = torch.load(checkpoint, map_location="cpu", weights_only=True, mmap=True)
+        rank = None
+        self.soft_fingerprints = weights.get("architecture") == "ms_gpt_soft_fingerprint"
+        if self.soft_fingerprints:
+            weights = weights["model"]
+        if weights.get("architecture") == "ms_gpt_factorized":
+            model_config = weights["model_config"]
+            rank = weights["ffn_rank"]
+            weights = weights["model"]
         model = ConditionalMoleculeLanguageModel(vocab_size=len(self.tokenizer), **model_config)
-        weights = torch.load(checkpoint, map_location="cpu", weights_only=True)
+        if rank is not None:
+            if __package__:
+                from .factorized import install_factors
+            else:
+                from factorized import install_factors
+            install_factors(model, rank)
         model.load_state_dict(normalize_mlm_checkpoint_state_dict(weights))
         del weights
         self.model = model.to(device).eval()
         self.generate_tokens = self.model.generate
+        if self.soft_fingerprints:
+            self.enable_cached_generation("eager")
 
-    def enable_cached_generation(self, backend, *, cuda_graph=False, graph_batch_size=None, prefix_attention=False):
+    def enable_cached_generation(self, backend, *, cuda_graph=False, graph_batch_size=None, prefix_attention=False,
+                                 cast_graph_weights=True):
         from .cached_generation import CachedGeneration
 
         if cuda_graph and self.device != "cuda":
             raise ValueError("CUDA graph decoding requires a CUDA device.")
         self.generate_tokens = CachedGeneration(
             self.model, backend, cuda_graph=cuda_graph, graph_batch_size=graph_batch_size,
-            prefix_attention=prefix_attention,
+            prefix_attention=prefix_attention, soft_fingerprints=self.soft_fingerprints,
+            cast_graph_weights=cast_graph_weights,
         )
 
     def supports_formula(self, formula):
@@ -162,9 +180,9 @@ class MSGPTDecoder:
             if not self.supports_formula(formula):
                 raise ValueError(f"The model does not support this molecular formula: {formula}")
         fp_tensor = torch.as_tensor(fingerprints, dtype=torch.float32, device=self.device)
-        if (not formulas or fp_tensor.shape != (len(formulas), FP_BITS)
-                or not ((fp_tensor == 0) | (fp_tensor == 1)).all()):
-            raise ValueError(f"Expected one binary {FP_BITS}-bit fingerprint per formula")
+        valid = (fp_tensor >= 0) & (fp_tensor <= 1) if self.soft_fingerprints else (fp_tensor == 0) | (fp_tensor == 1)
+        if not formulas or fp_tensor.shape != (len(formulas), FP_BITS) or not valid.all():
+            raise ValueError(f"Expected one valid {FP_BITS}-bit fingerprint per formula")
         formula_tensor = torch.as_tensor(
             np.stack([self.formula_str_to_vec(formula) for formula in formulas]), device=self.device,
         )
@@ -201,6 +219,7 @@ def main():
     parser.add_argument("--smiles", default=EXAMPLE_SMILES, help="Reference SMILES (default: acetaminophen)")
     parser.add_argument("--samples", type=int, default=8, help="Number of generation attempts")
     parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--checkpoint", type=Path, help="Override the released MS-GPT checkpoint")
     parser.add_argument("--device", choices=("auto", "cpu", "cuda"), default="auto")
     args = parser.parse_args()
     if args.samples < 1:
@@ -212,7 +231,7 @@ def main():
         if device == "cpu":
             torch.set_num_threads(min(4, torch.get_num_threads()))
         torch.manual_seed(args.seed)
-        decoder = MSGPTDecoder(device)
+        decoder = MSGPTDecoder(device, args.checkpoint)
         reference = decoder.molecule_data(args.smiles)
         if reference is None:
             parser.error("Could not normalize the reference structure")
