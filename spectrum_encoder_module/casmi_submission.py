@@ -291,9 +291,29 @@ def verify_csv(path, ids):
             "valid_smiles_and_unique_tautomer_connectivity": True, "exact_sample_order": True}
 
 
+def _formula_source(args):
+    explicit = getattr(args, "formula_source", None)
+    if explicit:
+        return explicit
+    if any(getattr(args, name, None) for name in
+           ("formula_checkpoint", "formula_backbone", "formula_metadata", "formula_priors")):
+        return "mist"
+    if getattr(args, "buddy_data_dir", None):
+        return "buddy"
+    local_data = Path(__file__).resolve().parent / "artifacts" / "pretrained_tools" / "buddy_data"
+    return "buddy" if local_data.is_dir() else "heuristic"
+
+
 def run(args):
     began = monotonic()
     result = args.output / "submission.csv"
+    formula_source = _formula_source(args)
+    buddy_settings = None
+    if formula_source == "buddy":
+        from .buddy_formula import DEFAULT_BUDDY_DATA, model_identity
+
+        buddy_data = getattr(args, "buddy_data_dir", None) or DEFAULT_BUDDY_DATA
+        buddy_settings = model_identity(buddy_data)
     if rdBase.rdkitVersion != RDKIT_VERSION:
         raise RuntimeError(f"Kaggle's CASMI metric uses RDKit {RDKIT_VERSION}; loaded {rdBase.rdkitVersion}")
     with pq.ParquetFile(args.data) as source:
@@ -327,13 +347,9 @@ def run(args):
     if args.generation != "cuda_graph_prefix":
         settings["generation"] = args.generation
     formula_checkpoint = getattr(args, "formula_checkpoint", None)
-    formula_source = getattr(args, "formula_source", None) or ("mist" if formula_checkpoint else "heuristic")
     formula_checkpoint = formula_checkpoint if formula_source == "mist" else None
-    if formula_source == "buddy":
-        from .buddy_formula import DEFAULT_BUDDY_DATA, model_identity
-
-        buddy_data = getattr(args, "buddy_data_dir", None) or DEFAULT_BUDDY_DATA
-        settings["formula_ranker"] = model_identity(buddy_data)
+    if buddy_settings:
+        settings["formula_ranker"] = buddy_settings
     if formula_checkpoint:
         settings["formula_ranker"] = {
             "checkpoint_sha256": _sha(formula_checkpoint),
@@ -443,6 +459,7 @@ def run(args):
     write_json(args.output / "ranked_candidates.json", candidates)
     report = {"submission": str(result.resolve()), "submission_sha256": _sha(result), **verified, "settings": settings,
               "formula_source": formula_source,
+              "fingerprint_source": "provided_cache" if args.fingerprints else "custom_raw_peak_encoder",
               "test_spectra": len(rows), "decoded_prompts": decoded, "prompts": prompts, "decoding_draws": prompts * args.samples,
               "candidate_within_15_ppm": sum(any(row["mass_error_ppm"] <= 15 for row in candidates[i]) for i in ids),
               "first_candidate_within_15_ppm": sum(1 for i in ids if candidates[i][0]["mass_error_ppm"] <= 15),
@@ -487,14 +504,7 @@ def main():
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
     mist_options = any((args.formula_checkpoint, args.formula_backbone, args.formula_metadata, args.formula_priors))
-    if args.formula_source is None:
-        if mist_options:
-            args.formula_source = "mist"
-        elif args.buddy_data_dir:
-            args.formula_source = "buddy"
-        else:
-            local_data = Path(__file__).resolve().parent / "artifacts" / "pretrained_tools" / "buddy_data"
-            args.formula_source = "buddy" if local_data.is_dir() else "heuristic"
+    args.formula_source = _formula_source(args)
     if args.buddy_data_dir and args.formula_source != "buddy":
         parser.error("--buddy-data-dir requires the BUDDY formula source")
     if mist_options and args.formula_source != "mist":

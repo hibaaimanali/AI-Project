@@ -1,0 +1,19 @@
+{
+  "molecules": 100,
+  "mrr_at_25": 0.105,
+  "exact_at_25": 11,
+  "exact_at_1": 10,
+  "draws": 3600,
+  "encoder": "D:\\Habib\\7th Sem\\AI\\Project\\AI-Project\\spectrum_encoder_module\\artifacts\\mist_msg_aug.ckpt",
+  "threshold": 0.2,
+  "true_formula_in_top_3": 93,
+  "formula_fingerprint_sources": {
+    "formula_conditioned_mist": 244,
+    "raw_peak_fallback": 53
+  },
+  "fallback_reasons": {
+    "unsupported_adduct": 48,
+    "no_assigned_fragments": 5
+  },
+  "molecules_with_conditioned_fingerprint": 83
+}

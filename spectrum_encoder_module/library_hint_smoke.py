@@ -38,7 +38,7 @@ def query_spectrum(row):
     return (mz, weight, precursor) if len(mz) >= 4 else None
 
 
-def training_matches(path, rows, excluded):
+def training_matches(path, rows, excluded, *, max_neighbors=4, min_score=0.50):
     queries = [query_spectrum(row) for row in rows]
     by_adduct = defaultdict(list)
     for i, (row, query) in enumerate(zip(rows, queries, strict=True)):
@@ -76,17 +76,19 @@ def training_matches(path, rows, excluded):
                         if np.array_equal(query[0], mz) and np.array_equal(query[1], weights):
                             continue
                         score, pairs = alignment(query, ref)
-                        if score < 0.50 or len(pairs) < 4 or sum(match[3] == 0 for match in pairs) < 2:
+                        if score < min_score or len(pairs) < 4 or sum(match[3] == 0 for match in pairs) < 2:
+                            continue
+                        group = matches[query_id]
+                        if len(group) == max_neighbors and score < min(item[0] for item in group.values()):
                             continue
                         key = connectivity_key(smiles)
                         if not key or key in excluded:
                             continue
-                        group = matches[query_id]
                         if key in group and score <= group[key][0]:
                             continue
                         formula = batch.column(4)[index].as_py()
                         group[key] = (score, smiles, canonical_formula(formula), ref, pairs)
-                        if len(group) > 4:
+                        if len(group) > max_neighbors:
                             del group[min(group, key=lambda key: group[key][0])]
     return queries, matches
 
