@@ -1,7 +1,7 @@
 """Generate the official molecule-level CASMI CSV from unlabeled spectra."""
 
 import argparse
-from collections import defaultdict
+from collections import Counter, defaultdict
 from contextlib import closing
 import csv
 from functools import lru_cache
@@ -108,9 +108,9 @@ def _state(connection, settings):
     connection.execute("CREATE TABLE IF NOT EXISTS prompts (molecule_id TEXT, input_id INTEGER, PRIMARY KEY(molecule_id,input_id))")
 
 
-def _insert_prompts(connection, molecule_id, formulas, fingerprints):
+def _insert_prompts(connection, molecule_id, formulas, fingerprints, *, conditioned=None):
     for formula in formulas:
-        for fingerprint in fingerprints:
+        for fingerprint in fingerprints if conditioned is None else conditioned[formula]:
             connection.execute("INSERT OR IGNORE INTO decoder_inputs(formula,fingerprint) VALUES (?,?)", (formula, fingerprint))
             identifier = connection.execute("SELECT id FROM decoder_inputs WHERE formula=? AND fingerprint=?",
                                             (formula, fingerprint)).fetchone()[0]
@@ -146,8 +146,11 @@ def _candidate_attributes(smiles, competition_key=None):
         return key, float(exact_mass), MORGAN.GetFingerprintAsNumPy(molecule).astype(bool)
 
 
-def _rank(connection, molecule_id, packed, hypotheses, references, structures, *, use_cached_competition_keys=False):
+def _rank(connection, molecule_id, packed, hypotheses, references, structures, *,
+          use_cached_competition_keys=False, conditioned=None):
     binary = np.unpackbits(packed, axis=1).astype(bool)
+    by_formula = (None if conditioned is None else
+                  {formula: np.unpackbits(values, axis=1).astype(bool) for formula, values in conditioned.items()})
     formula_scores = {item["formula"]: item["score"] for item in hypotheses["formula_candidates"]}
     mass = hypotheses["neutral_mass"]
     unique = {}
@@ -164,7 +167,8 @@ def _rank(connection, molecule_id, packed, hypotheses, references, structures, *
                 continue
             key, exact_mass, fingerprint = info
             ppm = abs(mass - exact_mass) / mass * 1e6 if mass else 1e6
-            agreement = _similarities(fingerprint, binary) if len(binary) else np.zeros(1)
+            fingerprints = binary if by_formula is None else by_formula[conditional_formula]
+            agreement = _similarities(fingerprint, fingerprints) if len(fingerprints) else np.zeros(1)
             formula = candidate["formula"]
             evidence = formula_scores.get(formula, 0.0)
             exact_prompt = conditional_formula == formula
@@ -202,7 +206,8 @@ def _rank(connection, molecule_id, packed, hypotheses, references, structures, *
         ppm = abs(mass - exact_mass) / mass * 1e6
         if ppm > 20:
             continue
-        matches = _similarities(fingerprint, binary) if len(binary) else np.zeros(1)
+        fingerprints = binary if by_formula is None else by_formula[formula]
+        matches = _similarities(fingerprint, fingerprints) if len(fingerprints) else np.zeros(1)
         agreement = 0.65 * matches.mean() + 0.35 * matches.max()
         record = unique.setdefault(key, {"key": key, "smiles": smiles, "formula": formula,
                                          "mass_error_ppm": ppm, "base_score": 0.0,
@@ -304,6 +309,63 @@ def _formula_source(args):
     return "buddy" if local_data.is_dir() else "heuristic"
 
 
+def _conditioned_fingerprints(rows, by_molecule, formulas, checkpoint, device, batch_size=64):
+    """Encode measured readings separately for every ranked formula hypothesis."""
+    from .casmi_formula import parse_formula
+    from .data import FORMULA_COLUMN
+    from .mist_encoder import MistEncoder
+
+    payload = torch.load(checkpoint, map_location="cpu", weights_only=True, mmap=True)
+    if payload.get("architecture") != "mist_student":
+        raise ValueError("Formula-conditioned inference requires a distilled MIST student checkpoint")
+    threshold = float(payload["selection"]["validation"]["threshold"])
+    if not 0 < threshold < 1:
+        raise ValueError("MIST checkpoint has an invalid fingerprint threshold")
+    encoder = MistEncoder(checkpoint, device, payload=payload)
+    del payload
+    groups = {key: {item["formula"]: [] for item in hypotheses["formula_candidates"]}
+              for key, hypotheses in formulas.items()}
+    skipped = Counter()
+    features, destinations = [], []
+
+    def flush():
+        if features:
+            predictions = encoder.predict(features) >= threshold
+            for bits, destination in zip(predictions, destinations, strict=True):
+                if bits.any():
+                    destination.append(np.packbits(bits))
+                else:
+                    skipped["empty_fingerprint"] += 1
+            features.clear()
+            destinations.clear()
+
+    for key, hypotheses in groups.items():
+        for formula, destination in hypotheses.items():
+            counts = parse_formula(formula)
+            # Limit the heavy-element enumeration used by both adduct assignment paths.
+            if not counts or math.prod(count + 1 for element, count in counts.items()
+                                       if element != "H") > 250_000:
+                skipped["subformula_space_limit"] += len(by_molecule[key])
+                continue
+            for position in by_molecule[key]:
+                feature, reason = encoder.featurize({**rows[position], FORMULA_COLUMN: formula})
+                if feature is None:
+                    skipped[reason] += 1
+                    continue
+                features.append(feature)
+                destinations.append(destination)
+                if len(features) == batch_size:
+                    flush()
+    flush()
+    packed = {key: {formula: np.asarray(bits, dtype=np.uint8).reshape(-1, FP_BITS // 8)
+                    for formula, bits in hypotheses.items()} for key, hypotheses in groups.items()}
+    stats = {"parameters": encoder.parameter_count, "threshold": threshold,
+             "encoded_reading_formula_pairs": sum(len(bits) for group in packed.values() for bits in group.values()),
+             "formula_only_hypotheses": sum(not len(bits) for group in packed.values() for bits in group.values()),
+             "skipped_reading_formula_pairs": dict(sorted(skipped.items()))}
+    return packed, stats
+
+
 def run(args):
     began = monotonic()
     result = args.output / "submission.csv"
@@ -330,20 +392,27 @@ def run(args):
         by_molecule[row["molecule_id"]].append(index)
     sample = sample_ids(args.sample) if args.sample and args.sample.is_file() else []
     ids = sample if set(sample) == set(by_molecule) else list(by_molecule)
-    fp_path = args.fingerprints or args.output / "competition_fingerprints.npz"
-    if not fp_path.exists():
-        predict(args.data, args.checkpoint, fp_path, torch.device("cuda"))
-    all_packed, available = _fingerprints(fp_path, len(rows))
-    print(f"CASMI_INPUTS {len(ids)} molecules, {len(rows)} spectra, {available.sum()} usable fingerprints", flush=True)
-    packed_by_molecule = {key: all_packed[positions][available[positions]] for key, positions in by_molecule.items()}
+    conditioned_mist = getattr(args, "conditioned_mist", False)
+    fp_path = None
+    if not conditioned_mist:
+        fp_path = args.fingerprints or args.output / "competition_fingerprints.npz"
+        if not fp_path.exists():
+            predict(args.data, args.checkpoint, fp_path, torch.device("cuda"))
+        all_packed, available = _fingerprints(fp_path, len(rows))
+        print(f"CASMI_INPUTS {len(ids)} molecules, {len(rows)} spectra, {available.sum()} usable fingerprints", flush=True)
+        packed_by_molecule = {key: all_packed[positions][available[positions]] for key, positions in by_molecule.items()}
     decoder_checkpoint = getattr(args, "decoder_checkpoint", None) or MODEL_DIR / "ms_gpt_mlm.pt"
     settings = {"test_sha256": _sha(args.data), "training_sha256": _sha(args.training),
                 "sample_sha256": _sha(args.sample) if args.sample and args.sample.is_file() else None,
-                "fingerprints_sha256": _sha(fp_path), "encoder_sha256": _sha(args.checkpoint),
+                "fingerprints_sha256": _sha(fp_path) if fp_path is not None else None,
+                "encoder_sha256": _sha(args.checkpoint),
                 "decoder_sha256": _sha(decoder_checkpoint), "formula_limit": args.formulas,
                 "fingerprints_per_molecule": args.representatives, "seed": args.seed, "samples_per_prompt": args.samples,
                 "decoder_batch_size": args.batch_size, "rdkit": rdBase.rdkitVersion, "device": "cuda",
                 "ranking": "spectral-library-and-mass-v1"}
+    if conditioned_mist:
+        settings["fingerprint_conditioning"] = "per_formula_mist_student_v1"
+        print(f"CASMI_INPUTS {len(ids)} molecules, {len(rows)} spectra", flush=True)
     if args.generation != "cuda_graph_prefix":
         settings["generation"] = args.generation
     formula_checkpoint = getattr(args, "formula_checkpoint", None)
@@ -402,8 +471,20 @@ def run(args):
             torch.cuda.empty_cache()
 
     out_db = args.output / "decoder_inputs.sqlite"
-    representative = {molecule_id: _representatives(packed_by_molecule[molecule_id], args.representatives)
-                      for molecule_id in ids}
+    conditioned, conditioned_prompts, mist_stats = {}, {}, None
+    if conditioned_mist:
+        conditioned, mist_stats = _conditioned_fingerprints(rows, by_molecule, formulas, args.checkpoint, "cuda")
+        print(f"Distilled MIST encoded {mist_stats['encoded_reading_formula_pairs']:,} reading/formula pairs "
+              f"at threshold {mist_stats['threshold']:g}", flush=True)
+        packed_by_molecule = {
+            key: np.concatenate(list(group.values())) if group else np.empty((0, FP_BITS // 8), dtype=np.uint8)
+            for key, group in conditioned.items()
+        }
+        conditioned_prompts = {key: {formula: _representatives(bits, args.representatives)
+                                     for formula, bits in group.items()} for key, group in conditioned.items()}
+        torch.cuda.empty_cache()
+    representative = {key: _representatives(bits, args.representatives) for key, bits in packed_by_molecule.items()
+                      if not conditioned_mist}
     reference_matches = spectral_matches(args.training,
                                          {key: [rows[i] for i in positions] for key, positions in by_molecule.items()})
     structures_by_formula = _training_structures(args.training, formulas)
@@ -421,7 +502,7 @@ def run(args):
             for molecule_id in ids:
                 candidates = formulas[molecule_id]["formula_candidates"]
                 _insert_prompts(connection, molecule_id, [item["formula"] for item in candidates[:args.formulas]],
-                                representative[molecule_id])
+                                representative.get(molecule_id), conditioned=conditioned_prompts.get(molecule_id))
         for pass_index in range(2):
             if connection.execute("SELECT 1 FROM decoder_inputs WHERE candidates IS NULL LIMIT 1").fetchone():
                 if decoder is None:
@@ -433,7 +514,7 @@ def run(args):
             print(f"Ranking structures for {len(ids):,} molecules (pass {pass_index + 1})", flush=True)
             candidates = {molecule_id: _rank(connection, molecule_id, packed_by_molecule[molecule_id], formulas[molecule_id],
                                              reference_matches.get(molecule_id, ()), structures[molecule_id],
-                                             use_cached_competition_keys=True)
+                                             use_cached_competition_keys=True, conditioned=conditioned.get(molecule_id))
                           for molecule_id in ids}
             short = [molecule_id for molecule_id in ids
                      if sum(row["mass_error_ppm"] <= 20 for row in candidates[molecule_id]) < 5]
@@ -442,7 +523,8 @@ def run(args):
             with connection:
                 for molecule_id in short:
                     more = formulas[molecule_id]["formula_candidates"][args.formulas:]
-                    _insert_prompts(connection, molecule_id, [item["formula"] for item in more], representative[molecule_id])
+                    _insert_prompts(connection, molecule_id, [item["formula"] for item in more],
+                                    representative.get(molecule_id), conditioned=conditioned_prompts.get(molecule_id))
         prompts, decoded = connection.execute("SELECT COUNT(*),COUNT(candidates) FROM decoder_inputs").fetchone()
     empty = [molecule_id for molecule_id in ids if not candidates[molecule_id]]
     if empty:
@@ -476,6 +558,10 @@ def run(args):
             any(candidate.get("formula_source") == "heuristic_fallback" for candidate in item["formula_candidates"])
             for item in formulas.values()
         )
+    if mist_stats is not None:
+        report.update(fingerprint_source="formula_conditioned_mist_student", mist=mist_stats)
+        if decoder is not None:
+            report["decoder_parameters"] = sum(parameter.numel() for parameter in decoder.model.parameters())
     write_json(args.output / "submission_report.json", report)
     print(f"Verified {verified['rows']} molecules and {verified['candidate_count']:,} candidates in {result}", flush=True)
 
@@ -486,6 +572,8 @@ def main():
         parser.add_argument(f"--{name}", required=True, type=Path)
     parser.add_argument("--sample", type=Path)
     parser.add_argument("--fingerprints", type=Path)
+    parser.add_argument("--conditioned-mist", action="store_true",
+                        help="Assign peaks and encode a distilled MIST fingerprint for every inferred formula")
     parser.add_argument("--decoder-checkpoint", type=Path)
     parser.add_argument("--formula-source", choices=("buddy", "mist", "heuristic"),
                         help="Formula ranker. Uses BUDDY when local assets are present, or the heuristic otherwise.")
@@ -505,6 +593,8 @@ def main():
     args = parser.parse_args()
     mist_options = any((args.formula_checkpoint, args.formula_backbone, args.formula_metadata, args.formula_priors))
     args.formula_source = _formula_source(args)
+    if args.conditioned_mist and args.fingerprints:
+        parser.error("--conditioned-mist cannot use a precomputed reading-level fingerprint file")
     if args.buddy_data_dir and args.formula_source != "buddy":
         parser.error("--buddy-data-dir requires the BUDDY formula source")
     if mist_options and args.formula_source != "mist":
