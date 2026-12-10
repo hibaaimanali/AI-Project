@@ -25,6 +25,7 @@ from SMILES_decoder_module.generate import MODEL_DIR
 from .casmi_formula import formula_catalogue, infer_formulas
 from .casmi_library import spectral_matches
 from .casmi_scoring import RANK_LIMIT, RDKIT_VERSION, connectivity_key
+from .casmi_structure_catalog import CATALOG_CUTOFF, CATALOG_FORMULAS, catalog_entries, merge_catalog, rank_catalog
 from .finetune_data import write_json
 from .full_pipeline import _decode_batches, _load_decoder
 from .raw_inference import predict
@@ -309,7 +310,8 @@ def _formula_source(args):
     return "buddy" if local_data.is_dir() else "heuristic"
 
 
-def _conditioned_fingerprints(rows, by_molecule, formulas, checkpoint, device, batch_size=64):
+def _conditioned_fingerprints(rows, by_molecule, formulas, checkpoint, device, batch_size=64, *,
+                              catalog_fingerprints=None):
     """Encode measured readings separately for every ranked formula hypothesis."""
     from .casmi_formula import parse_formula
     from .data import FORMULA_COLUMN
@@ -330,12 +332,17 @@ def _conditioned_fingerprints(rows, by_molecule, formulas, checkpoint, device, b
 
     def flush():
         if features:
-            predictions = encoder.predict(features) >= threshold
-            for bits, destination in zip(predictions, destinations, strict=True):
+            probabilities = encoder.predict(features)
+            for p, (destination, catalog_destination) in zip(probabilities, destinations, strict=True):
+                bits = p >= threshold
                 if bits.any():
                     destination.append(np.packbits(bits))
                 else:
                     skipped["empty_fingerprint"] += 1
+                if catalog_destination is not None:
+                    catalog_bits = p > CATALOG_CUTOFF
+                    if catalog_bits.any():
+                        catalog_destination.append(np.packbits(catalog_bits))
             features.clear()
             destinations.clear()
 
@@ -353,7 +360,8 @@ def _conditioned_fingerprints(rows, by_molecule, formulas, checkpoint, device, b
                     skipped[reason] += 1
                     continue
                 features.append(feature)
-                destinations.append(destination)
+                catalog_destination = catalog_fingerprints[key].get(formula) if catalog_fingerprints is not None else None
+                destinations.append((destination, catalog_destination))
                 if len(features) == batch_size:
                     flush()
     flush()
@@ -393,6 +401,7 @@ def run(args):
     sample = sample_ids(args.sample) if args.sample and args.sample.is_file() else []
     ids = sample if set(sample) == set(by_molecule) else list(by_molecule)
     conditioned_mist = getattr(args, "conditioned_mist", False)
+    structure_catalog = getattr(args, "structure_catalog", None)
     fp_path = None
     if not conditioned_mist:
         fp_path = args.fingerprints or args.output / "competition_fingerprints.npz"
@@ -413,6 +422,11 @@ def run(args):
     if conditioned_mist:
         settings["fingerprint_conditioning"] = "per_formula_mist_student_v1"
         print(f"CASMI_INPUTS {len(ids)} molecules, {len(rows)} spectra", flush=True)
+    if structure_catalog is not None:
+        if not conditioned_mist:
+            raise ValueError("Catalog retrieval needs formula-conditioned MIST scores")
+        settings["structure_catalog"] = {"sha256": _sha(structure_catalog), "fingerprint_cutoff": CATALOG_CUTOFF,
+                                         "formula_limit": CATALOG_FORMULAS, "ranking": "tanimoto_then_interleave_v1"}
     if args.generation != "cuda_graph_prefix":
         settings["generation"] = args.generation
     formula_checkpoint = getattr(args, "formula_checkpoint", None)
@@ -472,8 +486,16 @@ def run(args):
 
     out_db = args.output / "decoder_inputs.sqlite"
     conditioned, conditioned_prompts, mist_stats = {}, {}, None
+    catalog_ranked = {}
     if conditioned_mist:
-        conditioned, mist_stats = _conditioned_fingerprints(rows, by_molecule, formulas, args.checkpoint, "cuda")
+        retrieval_fingerprints = None
+        if structure_catalog is not None:
+            retrieval_fingerprints = {
+                key: {item["formula"]: [] for item in value["formula_candidates"][:CATALOG_FORMULAS]}
+                for key, value in formulas.items()
+            }
+        conditioned, mist_stats = _conditioned_fingerprints(
+            rows, by_molecule, formulas, args.checkpoint, "cuda", catalog_fingerprints=retrieval_fingerprints)
         print(f"Distilled MIST encoded {mist_stats['encoded_reading_formula_pairs']:,} reading/formula pairs "
               f"at threshold {mist_stats['threshold']:g}", flush=True)
         packed_by_molecule = {
@@ -483,6 +505,14 @@ def run(args):
         conditioned_prompts = {key: {formula: _representatives(bits, args.representatives)
                                      for formula, bits in group.items()} for key, group in conditioned.items()}
         torch.cuda.empty_cache()
+        if retrieval_fingerprints is not None:
+            entries = catalog_entries(structure_catalog, {f for group in retrieval_fingerprints.values() for f in group})
+            catalog_ranked = {
+                key: rank_catalog(entries, group, formulas[key]["neutral_mass"])
+                for key, group in retrieval_fingerprints.items()
+            }
+            print(f"Catalog retrieval at {CATALOG_CUTOFF:g}: "
+                  f"{sum(bool(ranked) for ranked in catalog_ranked.values()):,}/{len(ids):,} molecules", flush=True)
     representative = {key: _representatives(bits, args.representatives) for key, bits in packed_by_molecule.items()
                       if not conditioned_mist}
     reference_matches = spectral_matches(args.training,
@@ -526,6 +556,8 @@ def run(args):
                     _insert_prompts(connection, molecule_id, [item["formula"] for item in more],
                                     representative.get(molecule_id), conditioned=conditioned_prompts.get(molecule_id))
         prompts, decoded = connection.execute("SELECT COUNT(*),COUNT(candidates) FROM decoder_inputs").fetchone()
+    if structure_catalog is not None:
+        candidates = {key: merge_catalog(ranked, catalog_ranked[key]) for key, ranked in candidates.items()}
     empty = [molecule_id for molecule_id in ids if not candidates[molecule_id]]
     if empty:
         print(f"Using training-library fallback for {len(empty)} molecules", flush=True)
@@ -562,6 +594,15 @@ def run(args):
         report.update(fingerprint_source="formula_conditioned_mist_student", mist=mist_stats)
         if decoder is not None:
             report["decoder_parameters"] = sum(parameter.numel() for parameter in decoder.model.parameters())
+    if structure_catalog is not None:
+        report["structure_catalog"] = {
+            "fingerprint_cutoff": CATALOG_CUTOFF, "formula_limit": CATALOG_FORMULAS,
+            "molecules_with_ranked_candidates": sum(bool(ranked) for ranked in catalog_ranked.values()),
+            "molecules_with_submitted_catalog_candidates": sum(
+                any("catalog_rank" in row for row in ranked) for ranked in candidates.values()),
+            "submitted_catalog_candidates": sum("catalog_rank" in row for ranked in candidates.values() for row in ranked),
+        }
+        write_json(args.output / "catalog_ranked_candidates.json", catalog_ranked)
     write_json(args.output / "submission_report.json", report)
     print(f"Verified {verified['rows']} molecules and {verified['candidate_count']:,} candidates in {result}", flush=True)
 
@@ -574,6 +615,8 @@ def main():
     parser.add_argument("--fingerprints", type=Path)
     parser.add_argument("--conditioned-mist", action="store_true",
                         help="Assign peaks and encode a distilled MIST fingerprint for every inferred formula")
+    parser.add_argument("--structure-catalog", type=Path,
+                        help="Offline COCONUT and PubChemLite index for direct fingerprint retrieval")
     parser.add_argument("--decoder-checkpoint", type=Path)
     parser.add_argument("--formula-source", choices=("buddy", "mist", "heuristic"),
                         help="Formula ranker. Uses BUDDY when local assets are present, or the heuristic otherwise.")
@@ -595,6 +638,8 @@ def main():
     args.formula_source = _formula_source(args)
     if args.conditioned_mist and args.fingerprints:
         parser.error("--conditioned-mist cannot use a precomputed reading-level fingerprint file")
+    if args.structure_catalog and not args.conditioned_mist:
+        parser.error("--structure-catalog requires --conditioned-mist")
     if args.buddy_data_dir and args.formula_source != "buddy":
         parser.error("--buddy-data-dir requires the BUDDY formula source")
     if mist_options and args.formula_source != "mist":

@@ -121,8 +121,12 @@ class NativeSpectrumMist(nn.Module):
         pairwise = self.pairwise_featurizer(self.pairwise_adapter(torch.cat((phase.sin(), phase.cos(), scalars), dim=-1)))
         return tokens.transpose(0, 1), pairwise, padding
 
-    def forward(self, batch, *, return_peaks=False):
+    def forward(self, batch, *, return_peaks=False, fingerprint_context=None):
         tokens, pairwise, padding = self._spectral_tokens(*batch)
+        if fingerprint_context is not None:
+            # Give the spectrum summary token the partial fingerprint before attention.
+            tokens = tokens.clone()
+            tokens[0] = tokens[0] + fingerprint_context
         for index, block in enumerate(self.blocks):
             tokens, pairwise = block(tokens, pairwise_features=pairwise, src_key_padding_mask=padding)
             if self.attention_residuals:

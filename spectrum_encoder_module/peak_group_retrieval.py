@@ -3,7 +3,7 @@
 from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
-from itertools import batched
+from itertools import batched, islice
 import json
 import re
 
@@ -75,16 +75,18 @@ def alignment(query, reference):
 
 
 class ReferenceLibrary:
-    def __init__(self, path, excluded, *, workers=1):
+    def __init__(self, path, excluded, *, workers=1, additional=(), record_limit=None):
         self.references = []
         self.postings = defaultdict(list)
-        chunks = ((entries, excluded) for entries in batched(json_records(path), 128))
+        records = islice(json_records(path), record_limit)
+        chunks = ((entries, excluded) for entries in batched(records, 128))
         if workers == 1:
             self.references.extend(ref for chunk in map(self.reference_chunk, chunks) for ref in chunk)
         else:
             with ProcessPoolExecutor(max_workers=workers) as pool:
                 results = pool.map(self.reference_chunk, chunks, chunksize=1, buffersize=2 * workers)
                 self.references.extend(ref for chunk in results for ref in chunk)
+        self.references.extend(additional)
         if not self.references:
             raise ValueError("No usable annotated GNPS spectra")
         for i, (_, _, _, adduct, spectrum) in enumerate(self.references):
